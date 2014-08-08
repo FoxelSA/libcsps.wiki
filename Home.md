@@ -17,9 +17,13 @@ The links below gives example of libcsps simple topologies. It provide simple ex
 
 [Example of libcsps topology](Topology example)
 
-## Dependencies and compilation
+## Dependencies
 
-The libcsps require the GNU gcc compiler and make to build the binaries. The documentation is generate using doxygen through make.
+Documentation is build using doxygen : 
+
+* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
+
+## Compilation
 
 To build the binaries using make, use the command : 
 
