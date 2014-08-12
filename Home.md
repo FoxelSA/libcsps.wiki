@@ -4,7 +4,7 @@ libcsps, for crossed signal positioning system library, is designed to take adva
 
 ## Presentation
 
-Presentation of the libcsps library is not aviable yet. The documentation will be accessible at initial release (v0.1). Read the [development logs](Development) to have access to added features and early documentation.
+Presentation of the libcsps library is not aviable yet. The documentation will be accessible at initial release (v0.1) scheduled on september 2014. Read the [development logs](Development) to have access to added features and early documentation.
 
 ## Development
 
