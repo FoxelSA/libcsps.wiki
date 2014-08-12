@@ -1,4 +1,4 @@
-## Overview - libcsps alpha 0.1 (master)
+## Overview - libcsps beta 0.1 (master)
 
 libcsps, for crossed signal positioning system library, is designed to take advantage of intertial mesurment performed by the Eyesis4PI camera, including GPS device, IMU device and the camera sensors, in order to precisely reconstruct its motion by crossing those different signals. That motion reconstruction is then used for the computation of the environment in three dimensions.
 
