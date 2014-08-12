@@ -2,7 +2,7 @@
 
 This page gives access to development history. It gives the added features according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 
-**Beta 0.1 - Release 0.1 (v0.1) scheduled on september 2014**
+**Beta 0.1 - Current (master)**
 
 Document : [Topology example](Topology example) <br>
 Document : [General architecture](General architecture) <br>
