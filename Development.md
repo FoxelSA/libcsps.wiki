@@ -4,15 +4,15 @@ This page gives access to development history. It gives the added features accor
 
 **Logs - Beta 0.1 - Not released**
 
-Document : [General architecture](General architecture)
-Document : [Extraction modules](Extraction modules)
-Document : [Stream modules](Stream modules)
-Document : [Topology example](Topology example)
-Addition : [csps-gps-modde](csps-gps-modde)
-Addition : [csps-imu-modde](csps-imu-modde)
-Addition : [csps-cam-modde](csps-cam-modde)
-Addition : [csps-gps-modrs](csps-gps-modrs)
-Addition : [csps-imu-modrd](csps-imu-modrd)
-Addition : [csps-imu-modfi](csps-imu-modfi)
-Addition : [csps-imu-modaa](csps-imu-modaa)
-Addition : [csps-imu-modga](csps-imu-modga)
+Document : [Topology example](Topology example) <br>
+Document : [General architecture](General architecture) <br>
+Document : [Extraction modules](Extraction modules) <br>
+Addition : [csps-gps-modde](csps-gps-modde) <br>
+Addition : [csps-imu-modde](csps-imu-modde) <br>
+Addition : [csps-cam-modde](csps-cam-modde) <br>
+Document : [Stream modules](Stream modules) <br>
+Addition : [csps-gps-modrs](csps-gps-modrs) <br>
+Addition : [csps-imu-modrd](csps-imu-modrd) <br>
+Addition : [csps-imu-modfi](csps-imu-modfi) <br>
+Addition : [csps-imu-modaa](csps-imu-modaa) <br>
+Addition : [csps-imu-modga](csps-imu-modga) <br>
