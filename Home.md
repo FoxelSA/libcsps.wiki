@@ -12,6 +12,10 @@ The libcsps has not been released. The master branch contains the beta 0.1 versi
 
 ## Dependencies
 
+The libcsps comes with the following dependencies : 
+
+* __libinter 0.1 (v0.1)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)> (provided as sub-module)
+
 Documentation is build using doxygen : 
 
 * __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
