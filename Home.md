@@ -4,18 +4,7 @@ libcsps, for crossed signal positioning system library, is designed to take adva
 
 ## Presentation
 
-The following page gives access to the presentations of libcsps library and to more detailed documentation of its different parts. The following links are related to the library architecture : 
-
-[General architecture of libcsps](General architecture)
-
-The following links gives access to the presentation of the modules implemented in the libcsps library : 
-
-[Extraction modules of libcsps](Extraction modules) <br>
-[Stream modules of libcsps](Stream modules)
-
-The links below gives example of libcsps simple topologies. It provide simple extraction and stream modules topology providing typical libcsps results : 
-
-[Example of libcsps topology](Topology example)
+Presentation of the libcsps library is not aviable yet. The documentation will be accessible at initial release (v0.1). Read the [development logs](Development) to have access to added features and early documentation.
 
 ## Development
 
