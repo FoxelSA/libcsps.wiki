@@ -17,6 +17,10 @@ The links below gives example of libcsps simple topologies. It provide simple ex
 
 [Example of libcsps topology](Topology example)
 
+## Development
+
+The libcsps has not been released. The master branch contains the beta 0.1 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+
 ## Dependencies
 
 Documentation is build using doxygen : 
