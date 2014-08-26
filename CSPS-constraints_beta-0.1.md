@@ -19,3 +19,5 @@ This section is devoted to constraints applied on streams. The streams, that can
 
 
 ## Module constraints
+
+This section gives the constraints related the the module engaged in the CSPS library.
