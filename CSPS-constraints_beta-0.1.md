@@ -8,7 +8,7 @@ This section is devoted to constraints applied on streams. The streams, that can
 
 The first constraints is about the streams synchronization component : 
 
-    Synchronization constraint
+ Synchronization constraint
 
 	Any stream own a synchronization component that stores CSPS
 	timestamps. Each atomic value stored in an other component
