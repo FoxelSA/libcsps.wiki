@@ -17,19 +17,17 @@ This section is devoted to constraints applied on streams. The streams, that can
     synchronization component has to be identical to the number of stored 
     value in any other component of the considered stream.
 
+    Device related constraint : 
+
+    A given stream is related to a device, physical or virtual. This relation
+    is materialized by a descriptor structure in the CSPS library.
 
 ## Module constraints
 
-This section gives the constraints related to the extraction and stream modules engaged in the CSPS library in separate subsections.
-
-### Extraction modules
-
-### Stream modules
-
-    Device relation constraint : 
-
-    For a g
+This section gives the constraints related to the extraction and stream modules engaged in the CSPS library.
 
     Interface constraint : 
+
+    A given module can consider multiple input stream 
 
     
