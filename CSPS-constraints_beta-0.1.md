@@ -13,7 +13,7 @@ The first constraints is about the streams synchronization component :
 	Any stream own a synchronization component that stores CSPS
 	timestamps. Each atomic value stored in an other component
 	of the considered stream has to correspond to the timestamp
-	stored at the same offset in the synchronization component.```
+	stored at the same offset in the synchronization component.
 
 
 ## Modules constraints
