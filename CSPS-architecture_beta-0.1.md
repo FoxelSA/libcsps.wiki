@@ -8,11 +8,11 @@ The streams are initiated through extraction modules, that are specific to a giv
 
 The libcsps modules have a common generic architecture materialized by modules. A module recieve streams as input and export its results into an output stream. A module can recieve more than one stream as input that are related to different physical or virtual devices.
 
+Each module is related to a specific device, that can be a physical device providing measures or a virtual device responsible of signals crossing.
+
 ### Extraction modules
 
 The extraction modules are the frontend of the libcsps. They have the responsibility to read physical device logs, in their specific format, to engage an initial stream. The streams that come out of those modules carry usually raw data that stream modules have to process in order to correct and cross them.
-
-Each module is related to a specific device, that can be a physical device providing measures or a virtual device responsible of signals crossing.
 
 ### Stream modules
 
