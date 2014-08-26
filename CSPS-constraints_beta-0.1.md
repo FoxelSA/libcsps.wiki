@@ -14,7 +14,7 @@ This section is devoted to constraints applied on streams. The streams, that can
 
 **Device related constraint :**
 
-_A given stream is related to a device, physical or virtual. This relation is materialized by a descriptor structure and the topology of the stream _components.
+<div class="special">A given stream is related to a device, physical or virtual. This relation is materialized by a descriptor structure and the topology of the stream components.</div>
 
 ## Module constraints
 
