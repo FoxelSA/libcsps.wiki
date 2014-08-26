@@ -2,7 +2,7 @@
 
 The concept of streams is the central point of CSPS library and the devices have a close relationship with this concept. This pages gives a presentation of the implemented devices and their role and the stream they can handle through CSPS modules.
 
-<math>\frac{2}{3}</math>
+<math><mfrac><mrow><mi>d</mi><mi>f</mi></mrow><mrow><mi>d</mi><mi>z</mi></mrow></mfrac><mo>=</mo><mn>0</mn></math>
 
 ## Devices streams
 
