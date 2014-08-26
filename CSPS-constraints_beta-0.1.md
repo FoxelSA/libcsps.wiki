@@ -17,6 +17,7 @@ This section is devoted to constraints applied on streams. The streams, that can
     synchronization component has to be identical to the number of stored 
     value in any other component of the considered stream.
 
+
     Device related constraint : 
 
     A given stream is related to a device, physical or virtual. This relation
