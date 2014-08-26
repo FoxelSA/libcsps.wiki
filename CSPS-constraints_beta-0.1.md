@@ -20,6 +20,16 @@ This section is devoted to constraints applied on streams. The streams, that can
 
 ## Module constraints
 
-This section gives the constraints related to the extraction and stream modules engaged in the CSPS library.
+This section gives the constraints related to the extraction and stream modules engaged in the CSPS library in separate subsections.
+
+### Extraction modules
+
+### Stream modules
+
+    Device relation constraint : 
+
+    For a g
 
     Interface constraint : 
+
+    
