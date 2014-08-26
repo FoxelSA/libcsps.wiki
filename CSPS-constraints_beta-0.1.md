@@ -8,11 +8,10 @@ This section is devoted to constraints applied on streams. The streams, that can
 
     Synchronization constraint
 
-    Any stream own a synchronization component that stores CSPS
-    timestamps. Each atomic value stored in an other component
-    of the considered stream has to correspond to the timestamp
-    value stored at the same offset in the synchronization
-    component.
+    Any stream own a synchronization component that stores CSPS timestamps.
+    Each atomic value stored in an other component of the considered stream 
+    has to correspond to the timestamp value stored at the same offset in 
+    the synchronization component.
 
     In other word, the number of timestamp values stored in the 
     synchronization component has to be identical to the number
