@@ -6,7 +6,7 @@ The streams are initiated through extraction modules, that are specific to a giv
 
 ## Modules architecture
 
-The libcsps modules have a common generic architecture. A module recieve streams as input and export its results into an output stream. A module can recieve more than one stream as input that are related to different physical or virtual devices.
+The libcsps modules have a common generic architecture materialized by modules. A module recieve streams as input and export its results into an output stream. A module can recieve more than one stream as input that are related to different physical or virtual devices.
 
 ### Extraction modules
 
