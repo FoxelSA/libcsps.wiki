@@ -6,7 +6,7 @@ The CSPS library has to handle different type of incoming information and has th
 
 This section is devoted to constraints applied on streams. The streams, that can carry many components, have to follow the constraints defined here.
 
-    Synchronization constraint
+    Synchronization constraint : 
 
     Any stream own a synchronization component that stores CSPS timestamps.
     Each atomic value stored in an other component of the considered stream 
@@ -21,3 +21,5 @@ This section is devoted to constraints applied on streams. The streams, that can
 ## Module constraints
 
 This section gives the constraints related to the extraction and stream modules engaged in the CSPS library.
+
+    Interface constraint : 
