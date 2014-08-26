@@ -4,5 +4,6 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.1 - Current (master)**
 
-Document : [CSPS architecture](CSPS architecture_beta 0.1) <br>
-Document : [CSPS constraints](CSPS constraints_beta 0.1)
+Document : [CSPS Streams and devices](CSPS Streams and devices_beta 0.1) <br>
+Document : [CSPS constraints](CSPS constraints_beta 0.1) <br>
+Document : [CSPS architecture](CSPS architecture_beta 0.1)
