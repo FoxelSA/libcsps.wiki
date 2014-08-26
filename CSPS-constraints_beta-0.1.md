@@ -24,6 +24,6 @@ This section gives the constraints related to the extraction and stream modules 
 
 > **Interface constraint**
 
-> A given module can consider multiple input streams, each related to a specific device and can engage only one output stream.
+> A given module can consider multiple input stream, each related to a specific device and can engage only one output stream.
 
     
