@@ -12,6 +12,8 @@ The libcsps modules have a common generic architecture materialized by modules. 
 
 The extraction modules are the frontend of the libcsps. They have the responsibility to read physical device logs, in their specific format, to engage an initial stream. The streams that come out of those modules carry usually raw data that stream modules have to process in order to correct and cross them.
 
+Each module is related to a specific device, that can be a physical device providing measures or a virtual device responsible of signals crossing.
+
 ### Stream modules
 
 The stream modules can perform specific task on specific streams that can be provided by an extraction modules or an other stream module. Each module of this type has to perform a specific and well identifed task.
