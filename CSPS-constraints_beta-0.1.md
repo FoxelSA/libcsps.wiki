@@ -11,7 +11,7 @@ This section is devoted to constraints applied on streams. The streams, that can
 > In other word, the number of timestamp values stored in the synchronization component has to be identical to the number of stored value in any other component of the considered stream.
 
 <dl>
-<dt>**Device related constraint :**</dt>
+<dt>Device related constraint :</dt><dt></dt>
 
 <dd>A given stream is related to a device, physical or virtual. This relation is materialized by a descriptor structure and the topology of the stream components.</dd>
 </dl>
