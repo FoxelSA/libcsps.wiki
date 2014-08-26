@@ -6,7 +6,7 @@ The CSPS library has to handle different type of incoming information and has th
 
 This section is devoted to constraints applied on streams. The streams, that can carry many components, have to follow the constraints defined here.
 
-'''Synchronization constraint :'''
+**Synchronization constraint :**
 
     Any stream own a synchronization component that stores CSPS timestamps.
     Each atomic value stored in an other component of the considered stream 
@@ -16,9 +16,8 @@ This section is devoted to constraints applied on streams. The streams, that can
     In other word, the number of timestamp values stored in the 
     synchronization component has to be identical to the number of stored 
     value in any other component of the considered stream. 
-<br>
 
-    Device related constraint : 
+**Device related constraint :**
 
     A given stream is related to a device, physical or virtual. This relation
     is materialized by a descriptor structure in the CSPS library.
