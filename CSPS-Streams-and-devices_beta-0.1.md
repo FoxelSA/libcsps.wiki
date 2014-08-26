@@ -8,7 +8,9 @@ Physical devices are understood as physical measurement units. As a results, phy
 
 ### Camera devices
 
+Camera devices are responsible of two type of initial streams. The fisrt stream, more technical, is the link between time and camera image recording.
 
+The second type of stream initiated by camera devices, much more complicated, are visual odometry component that are camera postioning and orientation through time. 
 
 ## Virtual devices
 
