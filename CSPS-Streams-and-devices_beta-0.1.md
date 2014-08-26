@@ -2,6 +2,8 @@
 
 The concept of streams is the central point of CSPS library and the devices have a close relationship with this concept. This pages gives a presentation of the implemented devices and their role and the stream they can handle through CSPS modules.
 
+<MATH>&int;_a_^b^{f(x)<over>1+x} dx</MATH>
+
 ## Devices streams
 
 Streams are vectors of unidimensional array, that are called stream components, that stores physical quantities according to time. As mentioned in the CSPS constraints page, each stream have to carry a component that stores the timestamp related to the quantities stored in the other components.
