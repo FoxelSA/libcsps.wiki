@@ -12,7 +12,7 @@ This section is devoted to constraints applied on streams. The streams, that can
 
 > In other word, the number of timestamp values stored in the synchronization component has to be identical to the number of stored value in any other component of the considered stream.
 
-<br> &nbsp;
+The next constraint links any stream to a specific physical or virtual device : 
 
 > **Device related constraint**
 
@@ -20,10 +20,10 @@ This section is devoted to constraints applied on streams. The streams, that can
 
 ## Module constraints
 
-This section gives the constraints related to the extraction and stream modules engaged in the CSPS library.
+This section gives the constraints related to the extraction and stream modules engaged in the CSPS library. Starting with the constraint on stream interface : 
 
-    Interface constraint : 
+> **Interface constraint**
 
-    A given module can consider multiple input stream 
+> A given module can consider multiple input streams, each related to a specific device and can engage only one output stream.
 
     
