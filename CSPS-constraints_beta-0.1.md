@@ -20,7 +20,7 @@ The next constraint links any stream to a specific physical or virtual device :
 
 ## Module constraints
 
-This section gives the constraints related to the extraction and stream modules engaged in the CSPS library. Starting with the constraint on stream interface : 
+This section gives the constraints related to the extraction and stream modules engaged in the CSPS library. Starting with the constraint on streams interface : 
 
 > **Interface constraint**
 
