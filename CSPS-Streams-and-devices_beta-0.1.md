@@ -8,6 +8,7 @@ Streams are vectors of unidimensional array, that are called stream components, 
 
 ### GPS stream
 
+A GPS stream has to carry absolute earth attached position and altitude. Moreover, compacted informations on measure quality is also necessary for CSPS GPS signal processing.
 
 
 ## Physical devices
