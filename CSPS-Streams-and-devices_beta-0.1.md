@@ -1,23 +1,24 @@
 ## Overview
 
 The concept of streams is the central point of CSPS library and the devices have a close relationship with this concept. This pages gives a presentation of the implemented devices and their role and the stream they can handle through CSPS modules.
-
-  <math>
-    <mrow>
-      <mi>a</mi>
-      <mo>⁢</mo>
-      <msup>
-        <mi>x</mi>
-        <mn>2</mn>
-      </msup>
-      <mo>+</mo>
-      <mi>b</mi>
-      <mo>⁢</mo>
-      <mi>x</mi>
-      <mo>+</mo>
-      <mi>c</mi>
-    </mrow>
-  </math>
+    <math xmlns="http://www.w3.org/1998/Math/MathML">
+       <mrow>
+          <mi>A</mi>
+          <mo>=</mo>
+          <mfenced open="[" close="]">
+             <mtable>
+                <mtr>
+                   <mtd><mi>x</mi></mtd>
+                   <mtd><mi>y</mi></mtd>
+                </mtr>
+                <mtr>
+                   <mtd><mi>z</mi></mtd>
+                   <mtd><mi>w</mi></mtd>
+                </mtr>
+             </mtable>
+         </mfenced>
+      </mrow>
+   </math>
 
 ## Devices streams
 
