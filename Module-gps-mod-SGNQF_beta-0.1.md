@@ -7,5 +7,5 @@ This GPS stream related module is devoted to positioning measures filtering usin
 This stream module wait a GPS stream as input. Typically, this module is used just after GPS data extraction in order to remove bad signal due to satellite loss caused by objets, building or tunnels. After filtering, the module create GPS output stream, keeping quality information of conserved measures. This following image gives a sketch of the module nomenclature : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-SGNQF.png?raw=true" width="192"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/gps-mod-SGNQF.png?raw=true" width="192"> 
 </p>
