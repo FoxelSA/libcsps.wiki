@@ -8,4 +8,4 @@ The input stream of this extraction module is device-specific. The output stream
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-DSIDE.png?raw=true" width="192"> 
-</p> 
+</p>
