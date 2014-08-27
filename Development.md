@@ -4,6 +4,7 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.1 - Current (master)**
 
+Addition : [Module imu-mod-SGNDN](Module imu-mod-SGNDN_beta 0.1) <br>
 Addition : [Module imu-mod-SGSFR](Module imu-mod-SGSFR_beta 0.1) <br>
 Addition : [Module gps-mod-SGNQF](Module gps-mod-SGNQF_beta 0.1) <br>
 Addition : [Module imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.1) <br>
