@@ -26,4 +26,6 @@ The module reads three information about each GPS measure and determine if measu
     Removed : 7 (Manual input mode)
     Removed : 8 (Simulation mode)
 
-    
+After fix filtering, the number of satellite used for the measure is considered. The filter reject every measure that was performed used less than six satellites.
+
+Finally, the horizontal dilution of position (HDOP) is considered. Each measure that comes with a dilution greater than 4.00 are removed by the filter.
