@@ -4,13 +4,13 @@ This GPS stream related module is devoted to positioning measures filtering usin
 
 ## Module nomenclature
 
-This stream module wait a GPS stream as input. Typically, this module is used just after GPS data extraction in order to remove bad signal due to satellite loss caused by objets, building or tunnels. A GPS stream is given as module output after filtering. This following image gives a sketch of the module nomenclature : 
+This stream module wait a physical stream and an integer unitary stream as input. Typically, this module is used just after GPS data extraction in order to remove bad signal due to satellite loss caused by objets, buildings or tunnels. A physical stream and an integer unitary stream are given as module output. This following image gives a sketch of the module nomenclature : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/gps-mod-SGNQF.png?raw=true" width="192"> 
 </p>
 
-Because module output is a GPS stream, quality informations of kept measures are preserved for subsequent modules.
+The physical stream has to carry GPS geoposition quantities when the unitary stream has to contain the compacted information on GPS signal quality. The quality informations of kept GPS measures are preserved for subsequent modules.
 
 ## Module operation
 
