@@ -19,3 +19,7 @@ The sampling frequency reduction algorithm operates through signal accumulation 
 where _[]_ designate the integer part. For a given _j_ the frequency reduced sample _r(j)_ of **r** is computed as follow : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;r(j) = (1/f) &sum;(k = u,v) s(k);
+
+with
+
+&nbsp;&nbsp;&nbsp;&nbsp;u = (j-1) * f and v = (j * f) - 1
