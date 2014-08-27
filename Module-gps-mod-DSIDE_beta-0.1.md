@@ -16,4 +16,4 @@ The extraction module simply extract data from the devices logs. Signal quality 
 
 The module has to know the incoming device type in order to reads the provided logs. The GPS extraction module is able to consider the following GPS devices : 
 
-[LS20031 GPS reciever](https://www.sparkfun.com/products/8975)
+* [LS20031 GPS reciever](https://www.sparkfun.com/products/8975)
