@@ -16,7 +16,7 @@ Because CSPS library as to handle earth positioning, the considered physical qua
 
 The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The physical stream is then able to carry wide range of information such as positions, velocities, accelerations, angular velocities and so on.
 
-### GPS specific stream
+### GPS stream
 
 A GPS stream has to carry absolute earth attached position and altitude. Moreover, compacted informations on measure quality is also necessary for CSPS GPS signal processing. Following the CSPS constraints, a synchronization component is also carried by the GPS stream.
 
