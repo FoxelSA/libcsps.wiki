@@ -4,6 +4,7 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.1 - Current (master)**
 
+Addition : [Module imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.1) <br>
 Addition : [Module gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.1) <br>
 Document : [CSPS devices](CSPS devices_beta 0.1) <br>
 Document : [CSPS streams](CSPS streams_beta 0.1) <br>
