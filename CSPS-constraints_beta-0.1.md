@@ -18,12 +18,4 @@ The next constraint links any stream to a specific physical or virtual device :
 
 > A given stream is related to a device, physical or virtual. This relation is materialized by a descriptor structure and the topology of the stream components.
 
-## Module constraints
-
-This section gives the constraints related to the extraction and stream modules engaged in the CSPS library. Starting with the constraint on streams interface : 
-
-> **Interface constraint**
-
-> A given module can consider multiple input stream, each related to a specific device and can engage only one output stream.
-
     
