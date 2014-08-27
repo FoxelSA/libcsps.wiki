@@ -19,14 +19,14 @@ The module reads three information about each GPS measure and determine if measu
 | Decision | Fix | Description |
 |----------|-----|-------------|
 | Removed  | 0   | Invalid     |
-    Kept    : 1 (GPS fix (SPS))
-    Kept    : 2 (DGPS fix)
-    Kept    : 3 (PPS fix)
-    Kept    : 4 (Real Time Kinematic)
-    Kept    : 5 (Float RTK)
-    Removed : 6 (estimated (dead reckoning) (2.3 feature))
-    Removed : 7 (Manual input mode)
-    Removed : 8 (Simulation mode)
+| Kept     | 1   | GPS fix (SPS) |
+| Kept     | 2   | DGPS fix |
+| Kept     | 3   | PPS fix |
+| Kept     | 4   | Real Time Kinematic |
+| Kept     | 5   | Float RTK  |
+| Removed  | 6   | Estimated (dead reckoning) (2.3 feature) |
+| Removed  | 7   | Manual input mode |
+| Removed  | 8   | Simulation mode |
 
     Removed : 0 (invalid)
     Kept    : 1 (GPS fix (SPS))
