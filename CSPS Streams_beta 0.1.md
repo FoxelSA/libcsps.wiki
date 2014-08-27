@@ -23,3 +23,5 @@ A GPS stream has to carry absolute earth attached position and altitude. Moreove
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/streams/gps-stream.png?raw=true" width="192"> 
 </p>
+
+Latitude and longitude components are double precision floating point angles, in degrees, that stores the angular positions according to world geodetic system. The altitude component stores, in double precision, the height above geoid in meters. 
