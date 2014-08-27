@@ -16,16 +16,6 @@ Because CSPS library as to handle earth positioning, the considered physical qua
 
 The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The physical stream is then able to carry wide range of information such as positions, velocities, accelerations, angular velocities and so on.
 
-### GPS stream
-
-A GPS stream has to carry absolute earth attached position and altitude. Moreover, compacted informations on measure quality is also necessary for CSPS GPS signal processing. Following the CSPS constraints, a synchronization component is also carried by the GPS stream.
-
-<p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/streams/gps-stream.png?raw=true" width="192"> 
-</p>
-
-Latitude and longitude components are double precision floating point angles, in degrees, that stores the angular positions according to world geodetic system. The altitude component stores, in double precision, the height above geoid in meters.
-
 ### Integer unitary stream
 
 Integer unitary streams are designed to carry single quantities that are time related. The component that is stored by the the stream with the synchronization component is able to store integer values such as timestamps or tags.
