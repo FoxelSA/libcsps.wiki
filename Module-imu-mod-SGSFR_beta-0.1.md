@@ -22,7 +22,7 @@ where _[]_ designate the integer part. For a given _j_, the frequency reduced sa
 
 with
 
-&nbsp;&nbsp;&nbsp;&nbsp;u = (j-1) * f
+&nbsp;&nbsp;&nbsp;&nbsp;u = (j-1) * f <br>
 &nbsp;&nbsp;&nbsp;&nbsp;v = (j * f) - 1
 
 Using this reduction algorithm, if the input signal length is not a multiple of _f_, the last incomplete segment is simply not considered.
