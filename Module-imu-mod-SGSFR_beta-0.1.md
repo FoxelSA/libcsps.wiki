@@ -14,4 +14,4 @@ The module input consists in two physical stream that carry IMU gyroscopic veloc
 
 The sampling frequency reduction algorithm operates through signal accumulation and averaging. For a given signal **s** = { s(i) } with _i_ going from 1 to _n_ and _s(i)_ the signal sample at time _i_, the frequency reducted sample r(j) is computed as follow : 
 
-    r(j) = &sum;
+&nbsp;&nbsp;&nbsp;&nbsp;r(j) = &sum;
