@@ -10,4 +10,8 @@ The module waits two physical streams that stores IMU sensor gyroscopic velociti
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-SGNDN.png?raw=true" width="192"> 
 </p>
 
+The output signals are provided with the same sampling rate and length.
+
 ## Module operation
+
+Currently, the implemented noise reduction algorithm is the total variation with iterative clipping algorithm. Each stream component are treated separately by the module.
