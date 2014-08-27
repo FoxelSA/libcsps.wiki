@@ -10,7 +10,7 @@ While this module is an extraction module, it has to handle extraction of inform
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/gps-mod-DSIDE.png?raw=true" width="192"> 
 </p>
 
-The extraction module simply extract data from the devices logs. Signal quality is not taken into account and bad GPS measures are not removed.
+The _x_ and _y_ component of the physical stream store respectively latitude and longitude in degrees. The _z_ component contains the height above sea level in meters. The integer unitary stream stores compacted information on measure reliability such as fix, satellite count and dilution of position.
 
 ## Module operation
 
