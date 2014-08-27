@@ -2,7 +2,7 @@
 
 This GPS stream related module is devoted to positioning measures filtering using quality informations provided by the device itself. Information on satellite count, horizontal dilution of position and measure fix are considered to determine measure quality. Measures that are below the defined threshold are simply removed.
 
-\\2^2\\
+\\\2^2\\\
 
 ## Module nomenclature
 
