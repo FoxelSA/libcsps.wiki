@@ -16,7 +16,6 @@ Because module output is a GPS stream, quality informations of kept measures are
 
 The module reads three information about each GPS measure and determine if measure has to be kept or removed. The first information is the measure fix. The following table gives the filtering decision according to fix value : 
 
-table{border:1px solid black; text-align:center;}.
 | Decision | Fix | Description |
 |----------|-----|-------------|
 | Removed  | 0 | Invalid |
