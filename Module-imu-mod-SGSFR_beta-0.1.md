@@ -11,3 +11,4 @@ The module input consists in two physical stream that carry IMU gyroscopic veloc
 </p>
 
 ## Module operation
+
