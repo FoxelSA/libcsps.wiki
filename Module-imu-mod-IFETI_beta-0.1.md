@@ -22,4 +22,10 @@ where **u** is a unit vector, **&omega;** being the angular velocity vector. The
 
 Because earth selft-alignment is based on an automatically detected inertial still range, the initial condition can be defined anywhere according to time. As a result, numerical integration have to be peformed according to time direction from initial condition and also against time flow from those same condition. Two simple explicit numerical scheme are considered for unit vectors component integration : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;u&ordf;(i+1) - u&ordf;(i) = h &#402;(**u**(i),t(i))
+&nbsp;&nbsp;&nbsp;&nbsp;u&ordf;(i+1) - u&ordf;(i) = h &#402;(**&omega;**,**u**(i),t(i))
+
+for time direction integration and : 
+
+&nbsp;&nbsp;&nbsp;&nbsp;u&ordf;(i) - u&ordf;(i-1) = h &#402;(**&omega;**,**u**(i),t(i))
+
+for integration against time flow.
