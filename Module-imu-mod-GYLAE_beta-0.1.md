@@ -1,0 +1,17 @@
+## Overview
+
+This module is devoted to gravity less vector extraction from IMU device measures. In order to perform gravity component removal, translational acceleration has to be considered as well as camera attached time integrated frame.
+
+## Module nomenclature
+
+This stream module waits four input physical streams. The first stream has to provide translationnal acceleration obtained through IMU sensors. The three other physical streams have to carry time integrated components of the three vectors that define the camera attached frame. The nomenclature of the module is shown on the following image : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-GYLAE.png?raw=true" width="192"> 
+</p>
+
+The module provides a single physical stream that carry the three components of the gravity-less extracted acceleration.
+
+## Module operation
+
+The IMU earth self-alignment procedure that is considered as initial condition for frame integration allow to know the direction of the gravity over time. A simple substraction is performed for now.
