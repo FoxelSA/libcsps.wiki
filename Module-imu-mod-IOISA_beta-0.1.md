@@ -13,3 +13,5 @@ This stream module takes four input streams and create four phyiscal streams. Tw
 The three output physical streams stores each the three components of one unit vector that are considered as initial condition during frame time integration. The unit vectors components are stored twice to gives low-timestamp and high-timestamp that was defined by the considered inertial still range.
 
 ## Module operation
+
+The earth self-alignment procedure is based on the well-known coarse alignment method (Inertial Navigation Systems with Geodetic Applications, Jekeli, de Gruyter). A procedure is added in order to obtain an orthogonal basis, necessary for frame time integration initial conditions.
