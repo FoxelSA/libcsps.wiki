@@ -16,5 +16,5 @@ Three physical stream are initiated by the module. Each one stores the three com
 
 The IMU gyroscope sensor provides angular velocities according to devices defined axis. The considered equation of motion, usually called Poisson relation, is given by : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;d(u)/dt = &omega; &times; u
+&nbsp;&nbsp;&nbsp;&nbsp;d(**u**)/dt = &omega; &times; **u**
 
