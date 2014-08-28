@@ -11,6 +11,7 @@ Addition : [Module imu-mod-ISRAD](Module imu-mod-ISRAD_beta 0.1) <br>
 Addition : [Module imu-mod-SGNDN](Module imu-mod-SGNDN_beta 0.1) <br>
 Addition : [Module imu-mod-SGSFR](Module imu-mod-SGSFR_beta 0.1) <br>
 Addition : [Module gps-mod-SGNQF](Module gps-mod-SGNQF_beta 0.1) <br>
+Addition : [Module cam-mod-DSIDE](Module cam-mod-DSIDE_beta 0.1) <br>
 Addition : [Module imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.1) <br>
 Addition : [Module gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.1) <br>
 Document : [CSPS devices](CSPS devices_beta 0.1) <br>
