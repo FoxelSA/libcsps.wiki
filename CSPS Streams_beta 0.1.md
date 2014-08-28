@@ -16,6 +16,16 @@ Because CSPS library as to handle earth positioning, the considered physical qua
 
 The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The physical stream is then able to carry wide range of information such as positions, velocities, accelerations, angular velocities and so on.
 
+### Floating unitary stream
+
+Floating unitary streams are created to carry one dimensional physical quantities that depends on time. The floating stream component contains double precision floating point values.
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/streams/unf-stream.png?raw=true" width="192"> 
+</p>
+
+The floating unitary stream are able to carry variety of different quantities such as one dimensional physical quantities or quantities vectors as initial conditions for example.
+
 ### Integer unitary stream
 
 Integer unitary streams are designed to carry single quantities that are time related. The component that is stored by the the stream with the synchronization component is able to store integer values such as timestamps or tags.
