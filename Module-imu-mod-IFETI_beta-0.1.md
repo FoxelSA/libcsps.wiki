@@ -18,3 +18,4 @@ The IMU gyroscope sensor provides angular velocities according to devices define
 
 &nbsp;&nbsp;&nbsp;&nbsp;d(**u**)/dt = &omega; &times; **u**
 
+where **u** is a unit vector.
