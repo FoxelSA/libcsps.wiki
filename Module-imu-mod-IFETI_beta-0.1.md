@@ -16,9 +16,9 @@ Three physical stream are initiated by the module. Each one stores the three com
 
 The IMU gyroscope sensor provides angular velocities according to devices defined axis. The considered equation of motion, usually called Poisson relation, is given by : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;d(**u**)/dt = **&omega**; &times; **u**
+&nbsp;&nbsp;&nbsp;&nbsp;d(**u**)/dt = **&omega;** &times; **u**
 
-where **u** is a unit vector, **&omega** being the angular velocity vector. The **&omega;** vector is provided by the IMU device sensors when **u** as initial conditions typically provided by earth self-alignment.
+where **u** is a unit vector, **&omega;** being the angular velocity vector. The **&omega;** vector is provided by the IMU device sensors when **u** as initial conditions typically provided by earth self-alignment.
 
 Because earth selft-alignment is based on an automatically detected inertial still range, the initial condition can be defined anywhere according to time. As a result, numerical integration have to be peformed according to time direction from initial condition and also against time flow from those same condition. Two simple explicit numerical scheme are considered for unit vectors component integration : 
 
