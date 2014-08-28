@@ -12,6 +12,6 @@ The module waits two physical streams that carry gyroscopic velocities and trans
 
 ## Module operation
 
-On the basis of the inertial measure coming from the IMU device, the algorithm parses the six component data and accumulates them. The mean of each component is dynamically computed at each step. The immediate next value are compared to the dynamic mean. If the difference reach the defined threshold, the range is considered as inertially non-still.
+On the basis of the inertial measures coming from the IMU device, the algorithm parses the six components and accumulates them. The mean of each component is dynamically computed at each step. The immediate next values are compared to the dynamic means. If the difference reach the defined threshold, the range is considered as inertially non-still.
 
-A additional constraint is added on mean computation. A minimum number of value have to be considered in mean computation to be able to trigger an inertial still range.
+A additional constraint is added on mean computation. A minimum number of value have to be considered for mean computation to be able to trigger an inertial still range.
