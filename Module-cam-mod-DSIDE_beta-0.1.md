@@ -12,6 +12,13 @@ This extraction module is device specific and waits logs coming from camera devi
 
 The output stream is an integer unitary streams that stores the camera records timestamp.
 
+## Module interface
+
+This section gives a summary of the module interface in terms of streams and devices : 
+
+    Input  stream( Device specific | DEV ) Device specific
+    Output stream( Integer unitary | CAM ) Camera record timestamps
+
 ## Module operation
 
 This extraction module has to know the considered camera device in order to call the specific extraction sub-module. Currently, the following camera models are handled : 
