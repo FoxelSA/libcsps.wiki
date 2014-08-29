@@ -8,7 +8,7 @@ Streams are vectors of unidimensional array, that are called stream components, 
 
 ### Physical stream
 
-Because CSPS library as to handle earth positioning, the considered physical quantities are three dimensional. The physical stream is a generic stream that contains three floating components and a synchronization component as illustrated on the following image : 
+Because CSPS library as to handle earth positioning, acceleration, velocity and other three dimensional vectors, the considered physical quantities are often three dimensional floating point vectors. The physical stream is a generic stream that contains three floating components and a synchronization component as illustrated on the following image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/streams/phy-stream.png?raw=true" width="192"> 
