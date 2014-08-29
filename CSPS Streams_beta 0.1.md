@@ -25,3 +25,7 @@ Integer unitary streams are designed to carry single quantities that are time re
 </p>
 
 It follows that both component are unsigned _64_ bits binary register that can store more than one information according to necessities.
+
+## Attached streams
+
+In many cases, such as information on camera attached frame, uses more than one stream to store their data in order to keep defined stream type as low as possible. In those cases, the synchronization component of each streams are identical. Being module input or output streams, the component is exported only once. This type of stream are called attached streams.
