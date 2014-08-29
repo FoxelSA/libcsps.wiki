@@ -12,7 +12,7 @@ Each module is related to a specific device, that can be a physical device, prov
 
 ### Extraction modules
 
-The extraction modules are the frontend of the CSPS library. They have the responsibility to read physical device logs, in their specific format, to engage an initial stream. The streams that come out of those modules carry usually raw data that other modules have to process in order to correct and to cross them.
+The extraction modules are the frontend of the CSPS library. They have the responsibility to read physical device logs, in their specific format, to engage initial streams. The streams that come out of those modules carry usually raw data that other modules have to process in order to correct and to cross them.
 
 ### Stream modules
 
