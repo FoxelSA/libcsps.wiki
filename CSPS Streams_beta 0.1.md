@@ -14,7 +14,7 @@ Because CSPS library as to handle earth positioning, acceleration, velocity and 
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/streams/phy-stream.png?raw=true" width="192"> 
 </p>
 
-The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The physical stream is then able to carry wide range of information such as positions, velocities, accelerations, angular velocities and so on.
+The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values.
 
 ### Integer unitary stream
 
