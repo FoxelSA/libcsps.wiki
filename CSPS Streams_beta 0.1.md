@@ -1,6 +1,6 @@
 ## Overview
 
-The concept of streams is the central point of CSPS library and the devices have a close relationship with this concept. This pages gives a presentation of the stream used in the CSPS library.
+The concept of streams is the central point of CSPS library and the modules have a close relationship with this concept. This pages gives a presentation of the stream used in the CSPS library.
 
 ## CSPS streams
 
