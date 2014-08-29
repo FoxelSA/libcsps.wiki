@@ -12,6 +12,16 @@ While this module is an extraction module, it has to handle extraction of inform
 
 The _x_ and _y_ component of the physical stream store respectively latitude and longitude in degrees. The _z_ component contains the height above sea level in meters. The integer unitary stream stores compacted information on measure reliability such as fix, satellite count and dilution of position.
 
+## Module interface
+
+This section gives a summary of the module interface in terms of streams and devices : 
+
+    Input  stream( Device specific | DEV ) Device specific
+    Output stream( Physical        | GPS ) Geoposition
+    Output stream( Integer unitary | GPS ) Signal quality
+
+The output streams are attached.
+
 ## Module operation
 
 The module has to know the incoming device type in order to reads the provided logs. The GPS extraction module is able to consider the following GPS devices : 
