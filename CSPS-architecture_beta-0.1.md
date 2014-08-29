@@ -16,7 +16,7 @@ The extraction modules are the frontend of the CSPS library. They have the respo
 
 ### Stream modules
 
-The stream modules can perform specific task on specific streams that can be provided by an extraction modules or an other stream module. Each module of this type has to perform a specific and well identified task.
+The stream modules can perform specific task on specific streams that can be provided by extraction modules or stream modules. Each module of this type has to perform a specific and well identified task.
 
 The stream modules can consider specific streams to process them and, by this way, simply being a step for those specific streams. It can also consider streams coming from different modules to create a new type of stream related to a virtual device for signals crossing typically. It is so because at end, no matter how many physical devices are considered, the usual libcsps result is a thirteen components stream that represent the position and orientation of the camera according to time. The role of libcsps is then to reduce all the incoming information in this specific form.
 
