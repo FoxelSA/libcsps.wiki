@@ -22,7 +22,7 @@ This section gives a summary of the module interface in terms of streams and dev
     Input   stream( Physical | IMU ) Frame z-vector
     Output  stream( Physical | IMU ) Gravity-less translational accelerations
 
-The three last input stream are attached as well as the output streams.
+The three last input streams are attached.
 
 ## Module operation
 
