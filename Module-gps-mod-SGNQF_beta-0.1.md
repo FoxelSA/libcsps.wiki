@@ -20,18 +20,16 @@ The physical stream has to carry GPS geoposition quantities when the unitary str
 
 The module reads three information about each GPS measure and determine if measure has to be kept or removed. The first information is the measure fix. The following table gives the filtering decision according to fix value : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-| Decision | Fix | Description |
-|----------|-----|-------------|
-| Removed  | 0 | Invalid |
-| Kept | 1 | GPS fix (SPS) |
-| Kept | 2 | DGPS fix |
-| Kept | 3 | PPS fix |
-| Kept | 4 | Real Time Kinematic |
-| Kept | 5 | Float RTK  |
-| Removed  | 6 | Estimated (dead reckoning) (2.3 feature) |
-| Removed  | 7 | Manual input mode |
-| Removed  | 8 | Simulation mode |
+    Decision  Fix  Description <br>
+    Removed   0    Invalid
+    Kept      1    GPS fix (SPS)
+    Kept      2    DGPS fix
+    Kept      3    PPS fix
+    Kept      4    Real Time Kinematic
+    Kept      5    Float RTK
+    Removed   6    Estimated (dead reckoning) (2.3 feature)
+    Removed   7    Manual input mode
+    Removed   8    Simulation mode
 
 After fix filtering, the number of satellite used for the measure is considered. The filter reject every measure that was performed used less than six satellites.
 
