@@ -24,6 +24,6 @@ The constraint is about module interface :
 
 > **Interface constraints**
 
-> About modules input streams, that are related to the module that created them, each one have to be specified using the name of the module that initiate them, even when there is a unique origin module.
+> About modules input streams, that are related to the module that created them, each one have to be specified using the name of the module that initiate them, even when there is a unique origin module. This rule does not apply on extraction module that have device specific input streams.
 
 > About output streams, each one has to take the name of the module that initiate them, even when a module create multiple output streams.
