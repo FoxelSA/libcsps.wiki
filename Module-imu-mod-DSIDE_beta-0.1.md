@@ -10,6 +10,16 @@ The input stream of this extraction module is device-specific. The output stream
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-DSIDE.png?raw=true" width="192"> 
 </p>
 
+## Module interface
+
+This section gives a summary of the module interface in terms of streams and devices : 
+
+    Input  stream( Device specific | DEV ) Device specific
+    Output stream( Physical        | IMU ) Gyroscope velocities
+    Output stream( Physical        | IMU ) Translational accelerations
+
+The output streams are attached.
+
 ## Module operation
 
 The IMU extraction module has to know the input provided device type in order to call the specific extraction sub-module. Currently, the IMU extraction module is able to handle the following devices : 
