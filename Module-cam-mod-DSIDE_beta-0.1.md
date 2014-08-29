@@ -1,6 +1,6 @@
 ## Overview
 
- Every camera record is assumed to be logged with the timestamp corresponding to the record time. This extraction module is responsible for camera record timestamp extraction.
+Every camera record is assumed to be logged with the timestamp corresponding to the record time. This extraction module is responsible for camera record timestamp extraction.
 
 ## Module nomenclature
 
