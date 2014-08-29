@@ -10,7 +10,7 @@ This stream module takes four input streams, two input physical streams that sto
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IOISA.png?raw=true" width="192"> 
 </p>
 
-The three output physical streams stores each the three components of one unit vector that are considered as initial condition during frame time integration. The unit vectors components are stored twice to gives low-timestamp and high-timestamp that was defined by the considered inertial still range.
+The three output physical streams stores each the three components of one unit vector that are considered as initial condition during frame integration. The unit vectors components are stored twice to gives low-timestamp and high-timestamp that was defined by the considered inertial still range.
 
 ## Module interface
 
