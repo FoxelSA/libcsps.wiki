@@ -4,7 +4,7 @@ This extraction module is in charge of extracting geographic information coming 
 
 ## Module nomenclature
 
-The module input stream is device specific. The output streams consist simply in a physical stream that stores geopositions and an integer unitary stream that contains information on GPS signal quality. The following image schematize the module nomenclature : 
+The module input stream is device-specific. The output streams consist simply in a physical stream that stores geopositions and an integer unitary stream that contains information on GPS signal quality. The following image schematize the module nomenclature : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/gps-mod-DSIDE.png?raw=true" width="192"> 
