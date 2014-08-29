@@ -10,7 +10,7 @@ This section is devoted to constraints applied on streams. The streams, that can
 
 > Any stream own a synchronization component that stores CSPS timestamps. Each atomic value stored in an other component of the considered stream has to correspond to the timestamp value stored at the same offset in the synchronization component.
 
-> In other word, the number of timestamp values stored in the synchronization component has to be identical to the number of stored value in any other component of the considered stream.
+> In other word, the number of timestamp values stored in the synchronization component has to be identical to the number of stored value in any other component of the considered stream and the relation between them has to be direct.
 
 The next constraint links any stream to a specific physical or virtual device : 
 
