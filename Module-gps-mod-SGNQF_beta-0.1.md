@@ -21,7 +21,7 @@ This section gives a summary of the module interface in terms of streams and dev
     Output stream( Physical        | GPS ) Filtered geoposition
     Output stream( Integer unitary | GPS ) Filtered signal quality
 
-The two input streams are attached as well as the two output streams
+The two input streams are attached as well as the two output streams.
 
 ## Module operation
 
