@@ -12,6 +12,18 @@ This stream module waits four input physical streams. The first stream has to pr
 
 The module provides a single physical stream that carry the three components of the gravity-less extracted acceleration.
 
+## Module interface
+
+This section gives a summary of the module interface in terms of streams and devices : 
+
+    Input   stream( Physical | IMU ) Translational accelerations
+    Input   stream( Physical | IMU ) Frame x-vector
+    Input   stream( Physical | IMU ) Frame y-vector
+    Input   stream( Physical | IMU ) Frame z-vector
+    Output  stream( Physical | IMU ) Gravity-less translational accelerations
+
+The three last input stream are attached as well as the output streams.
+
 ## Module operation
 
 The IMU earth self-alignment procedure that is considered as initial condition for frame integration allow to know the direction of the gravity over time. A simple substraction is performed for now.
