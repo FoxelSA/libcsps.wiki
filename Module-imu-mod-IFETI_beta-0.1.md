@@ -12,6 +12,20 @@ This stream module waits four physical stream as input. Three physical streams h
 
 Three physical stream are initiated by the module. Each one stores the three components of one unit vectors integrated over time.
 
+## Module interface
+
+This section gives a summary of the module interface in terms of streams and devices : 
+
+    Input   stream( Physical | IMU ) Gyroscopic velocities
+    Input   stream( Physical | IMU ) Frame initial x-vector
+    Input   stream( Physical | IMU ) Frame initial y-vector
+    Input   stream( Physical | IMU ) Frame initial z-vector
+    Output  stream( Physical | IMU ) Frame x-vector
+    Output  stream( Physical | IMU ) Frame y-vector
+    Output  stream( Physical | IMU ) Frame z-vector
+
+The three last input stream are attached as well as the output streams.
+
 ## Module operation
 
 The IMU gyroscope sensor provides angular velocities according to devices defined axis. The considered equation of motion, usually called Poisson relation, is given by : 
