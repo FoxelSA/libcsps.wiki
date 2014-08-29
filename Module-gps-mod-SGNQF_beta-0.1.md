@@ -21,7 +21,6 @@ The physical stream has to carry GPS geoposition quantities when the unitary str
 The module reads three information about each GPS measure and determine if measure has to be kept or removed. The first information is the measure fix. The following table gives the filtering decision according to fix value : 
 
     Decision  Fix  Description
-<br>
 
     Removed   0    Invalid
     Kept      1    GPS fix (SPS)
