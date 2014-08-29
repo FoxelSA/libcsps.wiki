@@ -4,11 +4,21 @@ This module is devoted to inertiall still range detection. In other words, the m
 
 ## Module nomenclature
 
-The module waits two physical streams that carry gyroscopic velocities and translational acceleration. The module create an integer unitary stream, with exact same length as the two input streams, in which a non null value is assigned when the corresponding timestamp is into an inertial still range. 
+The module waits two physical streams that carry gyroscopic velocities and translational acceleration. The following image gives a sketch of the module nomenclature : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-ISRAD.png?raw=true" width="192"> 
 </p>
+
+## Module interface
+
+This section gives a summary of the module interface in terms of streams and devices : 
+
+    Input   stream( Physical        | IMU ) Gyroscopic velocities
+    Input   stream( Physical        | IMU ) Translational accelerations
+    Output  stream( Integer unitary | IMU ) Noise reduced gyroscopic velocities
+
+The two input streams are attached.
 
 ## Module operation
 
