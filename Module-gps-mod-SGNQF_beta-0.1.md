@@ -12,6 +12,10 @@ This stream module wait a physical stream and an integer unitary stream as input
 
 The physical stream has to carry GPS geoposition quantities when the unitary stream has to contain the compacted information on GPS signal quality. The quality informations of kept GPS measures are preserved for subsequent modules.
 
+## Module interface
+
+
+
 ## Module operation
 
 The module reads three information about each GPS measure and determine if measure has to be kept or removed. The first information is the measure fix. The following table gives the filtering decision according to fix value : 
