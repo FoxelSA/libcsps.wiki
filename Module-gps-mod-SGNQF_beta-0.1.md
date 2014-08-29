@@ -14,10 +14,10 @@ The physical stream has to carry GPS geoposition quantities when the unitary str
 
 ## Module interface
 
-This section gives a summary of the module interface : 
+This section gives a summary of the module interface in terms of streams and devices : 
 
-    Input stream( GPS : Physical        : Geoposition    )
-    Input stream( GPS : Integer unitary : Signal quality )
+    Input stream( Physical        | GPS ) Geoposition
+    Input stream( Integer unitary | GPS ) Signal quality
 
 The two streams are attached in the way they share the same synchronization component.
 
