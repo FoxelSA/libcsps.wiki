@@ -4,11 +4,13 @@ This module is devoted to IMU signals sampling frequency reduction. This module 
 
 ## Module nomenclature
 
-The module input consists in two physical stream that carry IMU gyroscopic velocities and translational accelerations. After signal sampling frequency reduction, the module create two identical physical streams as output that carry the downsampled input quantities. The following image gives an illustration of the module nomenclature : 
+The module input consists in two physical stream that carry IMU gyroscopic velocities and translational accelerations. The following image gives an illustration of the module nomenclature : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-SGSFR.png?raw=true" width="192"> 
 </p>
+
+After signal sampling frequency reduction, the module create two identical physical streams as output that carry the downsampled input quantities.
 
 ## Module interface
 
