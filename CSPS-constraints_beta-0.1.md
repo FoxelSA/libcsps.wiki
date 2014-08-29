@@ -11,3 +11,11 @@ This section is devoted to constraints applied on streams. The streams, that can
 > Any stream own a synchronization component that stores CSPS timestamps. Each atomic value stored in an other component of the considered stream has to correspond to the timestamp value stored at the same offset in the synchronization component.
 
 > In other word, the number of timestamp values stored in the synchronization component has to be identical to the number of stored value in any other component of the considered stream and the relation between them has to be direct.
+
+## Module constraints
+
+This section gives the constraints that apply on modules engaged in the CSPS library. In CSPS usage topology, modules are the node when stream are the links between nodes such that stream and module have a fundamental relationship. We first give the simplicity constraint : 
+
+> **Simplicity constraint**
+
+> A module of CSPS library has to perform a specific and well identified task. In other words, modules are made to find solution for an atomic problem. The modules and streams topology is there to realize non-atomic tasks.
