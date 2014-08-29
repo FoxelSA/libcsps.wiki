@@ -20,8 +20,8 @@ According to module nomenclature, the device interface is as follows :
 
 and the stream interface is as follows : 
 
-   Stream( GPS : Physical        : Geoposition    )
-   Stream( GPS : Integer unitary : Signal quality )
+    Stream( GPS : Physical        : Geoposition    )
+    Stream( GPS : Integer unitary : Signal quality )
 
 The two streams are attached in the way they share the same synchronization component.
 
