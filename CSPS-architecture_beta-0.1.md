@@ -23,3 +23,5 @@ The stream modules can consider specific streams to process them and, by this wa
 ## Query interface
 
 The libcsps provides also a interface for query in order to easely ask the camera position and orientation, typically on the basis of a time value. This interface consists simply in functions that answer the desired information asked by the client software.
+
+The usual query consist in a three components and a nine components vectors that store respectively camera position and orientation at a given time provieded by the client.
