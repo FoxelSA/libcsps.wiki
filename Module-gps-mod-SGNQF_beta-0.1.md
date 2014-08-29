@@ -10,7 +10,7 @@ This stream module waits a physical stream and an integer unitary stream as inpu
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/gps-mod-SGNQF.png?raw=true" width="192"> 
 </p>
 
-The physical stream has to carry GPS geoposition quantities when the unitary stream has to contain the compacted information on GPS signal quality. The quality informations of kept GPS measures are preserved for subsequent modules.
+The physical stream has to carry GPS geopositions quantities when the unitary stream has to contain the compacted information on GPS signal quality. The quality informations of kept GPS measures are preserved for subsequent modules.
 
 ## Module interface
 
