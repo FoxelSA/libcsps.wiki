@@ -31,11 +31,11 @@ The sampling frequency reduction algorithm operates through signal accumulation 
 
 where _[]_ designate the integer part. For a given _j_, the frequency reduced sample _r(j)_ of **r** is computed as follows : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;r(j) = (1/f) &sum;(k = u,v) s(k);
+&nbsp;&nbsp;&nbsp;&nbsp;r(j) = (1 / f) &sum;(k = u,v) s(k);
 
 with
 
-&nbsp;&nbsp;&nbsp;&nbsp;u = (j-1) * f <br>
-&nbsp;&nbsp;&nbsp;&nbsp;v = (j * f) - 1
+&nbsp;&nbsp;&nbsp;&nbsp;u = ( j - 1 ) * f <br>
+&nbsp;&nbsp;&nbsp;&nbsp;v = ( j * f ) - 1
 
 Using this reduction algorithm, if the input signal length is not a multiple of _f_, the last incomplete segment is simply not considered.
