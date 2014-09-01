@@ -10,7 +10,7 @@ The input stream of this extraction module is device-specific. The output stream
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-DSIDE.png?raw=true" width="192"> 
 </p>
 
-The three components of the translational acceleration are provided in meters per square seconds. The angular velocity components coming from gyroscope are expressed in radian per seconds.
+The three components of the translational acceleration are provided in meters per square seconds. The angular velocity components coming from gyroscope are expressed in radians per seconds.
 
 ## Module interface
 
