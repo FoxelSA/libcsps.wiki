@@ -28,4 +28,4 @@ The two first and the fourth input streams are attached as well as the three out
 
 ## Module operation
 
-The earth self-alignment procedure is based on the well-known coarse alignment method (Inertial Navigation Systems with Geodetic Applications, Jekeli, de Gruyter). A procedure is added in order to obtain an orthogonal basis, necessary for frame time integration initial conditions.
+The earth self-alignment procedure is based on the well-known coarse alignment method (Jekeli, Christopher (2001). _Inertial Navigation Systems with Geodetic Applications_, de Gruyter). A procedure is added in order to obtain an orthogonal basis, necessary for frame time integration initial conditions.
