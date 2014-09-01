@@ -26,4 +26,4 @@ The three last input streams are attached.
 
 ## Module operation
 
-The IMU earth self-alignment procedure that is considered as initial condition for frame integration allow to know the direction of the gravity over time. A simple substraction is performed for now.
+The IMU earth self-alignment procedure that is considered as initial conditions for frame integration allow to know the direction of the gravity according time. A simple substraction is performed for now.
