@@ -14,12 +14,19 @@ After signal sampling frequency reduction, the module creates two identical phys
 
 ## Module interface
 
-This section gives a summary of the module interface in terms of streams and devices : 
+This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by : 
 
-    Input   stream( Physical | IMU ) Gyroscopic velocities
-    Input   stream( Physical | IMU ) Translational accelerations
-    Output  stream( Physical | IMU ) Downsampled gyroscopic velocities
-    Output  stream( Physical | IMU ) Downsampled translational accelerations
+    device( Physical ) IMU sensor
+
+The stream input interface is : 
+
+    stream( Physical ) Gyroscopic velocities
+    stream( Physical ) Translational accelerations
+
+and the stream output interface is : 
+
+    stream( Physical ) Downsampled gyroscopic velocities
+    stream( Physical ) Downsampled translational accelerations
 
 The two input streams are attached as well as the two output streams.
 
