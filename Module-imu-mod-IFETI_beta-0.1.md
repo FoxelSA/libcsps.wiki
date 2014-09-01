@@ -34,7 +34,7 @@ The IMU gyroscope sensor provides angular velocities according to devices define
 
 where **u** is a frame unit vector, **&omega;** being the angular velocity vector. The **&omega;** vector is provided by the IMU device sensors when **u** is given by initial conditions typically provided by earth self-alignment.
 
-Because earth selft-alignment is based on an automatically detected inertial still range, the initial condition can be defined anywhere according to time. As a result, numerical integration have to be peformed according to time direction from initial condition and also against time flow from those same condition. Two simple explicit numerical scheme are considered for unit vectors component integration : 
+Because earth selft-alignment is based on an automatically detected inertial still range, the initial conditions can be defined anywhere according to time. As a result, numerical integration have to be peformed according to time direction from initial conditions and also against time flow from those same conditions. Two simple explicit numerical scheme are considered for unit vectors component integration : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;u&ordf;(i+1) - u&ordf;(i) = h(i) &#402;(**&omega;**(i),**u**(i),t(i))
 
