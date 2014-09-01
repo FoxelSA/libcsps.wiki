@@ -1,6 +1,6 @@
 ## Overview
 
-This IMU and GPS related module is designed to perform IMU initial earth self-alignment for camera attached frame. This self-alignment is then typically considered as initial condition for camera attached frame integration over time.
+This IMU and GPS related module is designed to perform IMU initial earth self-alignment for camera attached frame. This self-alignment is then typically considered as initial condition for camera attached frame integration over time. The alignment is performed considering the longest detected inertial still range.
 
 ## Module nomenclature
 
@@ -10,7 +10,7 @@ This stream module takes four input streams, two input physical streams that sto
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IOISA.png?raw=true" width="192"> 
 </p>
 
-The three output physical streams stores each the three components of one unit vector that are considered as initial condition during frame integration. The unit vectors components are stored twice to gives low-timestamp and high-timestamp that was defined by the considered inertial still range.
+The three output physical streams stores each the three components of one unit vector that defines earth aligned camera attached frame. The unit vectors components are stored twice to gives low-timestamp and high-timestamp of the considered inertial still range.
 
 ## Module interface
 
