@@ -10,7 +10,7 @@ The module waits two physical streams that carry gyroscopic velocities and trans
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-ISRAD.png?raw=true" width="192"> 
 </p>
 
-The module create an integer unitary streams that stores final timestamp of the successive detected inertial still ranges. The initial timestamp is retrieved using synchronization component. The first value of the stream is used to store a copy of the longest detected inertial still range.
+The module create an integer unitary streams that stores final timestamp of the successive detected inertial still ranges. The initial timestamp is retrieved using the synchronization component. The first value of the stream is used to store a copy of the longest detected inertial still range.
 
 ## Module interface
 
