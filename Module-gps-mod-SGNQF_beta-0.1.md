@@ -18,12 +18,12 @@ This section gives a summary of the module interface in terms of streams and dev
 
     Device( Physical ) GPS reciever
 
-The input interface is : 
+The stream input interface is : 
 
     stream( Physical        ) Geopositions
     stream( Integer unitary ) Signal quality
 
-and the output interface is : 
+and the stream output interface is : 
 
     stream( Physical        ) Filtered geopositions
     stream( Integer unitary ) Filtered signal quality
