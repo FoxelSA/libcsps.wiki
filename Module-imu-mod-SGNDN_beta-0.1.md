@@ -14,12 +14,19 @@ After noise reduction, the module generates two physical streams that store the 
 
 ## Module interface
 
-This section gives a summary of the module interface in terms of streams and devices : 
+This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by : 
 
-    Input   stream( Physical | IMU ) Gyroscopic velocities
-    Input   stream( Physical | IMU ) Translational accelerations
-    Output  stream( Physical | IMU ) Noise reduced gyroscopic velocities
-    Output  stream( Physical | IMU ) Noise reduced translational accelerations
+    device( Physical ) IMU sensor
+
+The stream input interface is : 
+
+    stream( Physical ) Gyroscopic velocities
+    stream( Physical ) Translational accelerations
+
+and the stream output interface is : 
+
+    stream( Physical ) Noise reduced gyroscopic velocities
+    stream( Physical ) Noise reduced translational accelerations
 
 The two input streams are attached as well as the two output streams.
 
