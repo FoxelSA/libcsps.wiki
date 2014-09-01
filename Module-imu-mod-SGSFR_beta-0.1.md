@@ -10,7 +10,7 @@ The module input consists in two physical streams that carry IMU gyroscopic velo
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-SGSFR.png?raw=true" width="192"> 
 </p>
 
-After signal sampling frequency reduction, the module create two identical physical streams as output that carry the downsampled input quantities.
+After signal sampling frequency reduction, the module creates two identical physical streams as output that carry the downsampled input quantities.
 
 ## Module interface
 
