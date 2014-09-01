@@ -14,12 +14,19 @@ The output physical stream has to carry GPS geopositions when the unitary stream
 
 ## Module interface
 
-This section gives a summary of the module interface in terms of streams and devices : 
+This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by :  
 
-    Input  stream( Physical        | GPS ) Geopositions
-    Input  stream( Integer unitary | GPS ) Signal quality
-    Output stream( Physical        | GPS ) Filtered geopositions
-    Output stream( Integer unitary | GPS ) Filtered signal quality
+    Device( Physical ) GPS reciever
+
+The input interface is : 
+
+    stream( Physical        ) Geopositions
+    stream( Integer unitary ) Signal quality
+
+and the output interface is : 
+
+    stream( Physical        ) Filtered geopositions
+    stream( Integer unitary ) Filtered signal quality
 
 The two input streams are attached as well as the two output streams.
 
