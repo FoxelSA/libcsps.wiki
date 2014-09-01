@@ -14,11 +14,18 @@ The module create an integer unitary streams that stores final timestamp of the 
 
 ## Module interface
 
-This section gives a summary of the module interface in terms of streams and devices : 
+This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by : 
 
-    Input   stream( Physical        | IMU ) Gyroscopic velocities
-    Input   stream( Physical        | IMU ) Translational accelerations
-    Output  stream( Integer unitary | IMU ) Inertial still ranges definitions
+    device( Physical ) IMU sensor
+
+The stream input interface is : 
+
+    stream( Physical ) Gyroscopic velocities
+    stream( Physical ) Translational accelerations
+
+and the stream output interface is : 
+
+    stream( Integer unitary ) Inertial still ranges definitions
 
 The two input streams are attached.
 
