@@ -19,7 +19,7 @@ This section gives a summary of the module interface in terms of streams and dev
     Input   stream( Physical        | IMU ) Gyroscopic velocities
     Input   stream( Physical        | IMU ) Translational accelerations
     Input   stream( Physical        | GPS ) Geoposition
-    Input   stream( Integer unitary | IMU ) Inertial still range definitions
+    Input   stream( Integer unitary | IMU ) Inertial still ranges definitions
     Output  stream( Physical        | IMU ) Frame initial x-vector
     Output  stream( Physical        | IMU ) Frame initial y-vector
     Output  stream( Physical        | IMU ) Frame initial z-vector
