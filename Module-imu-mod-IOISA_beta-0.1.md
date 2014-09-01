@@ -1,6 +1,6 @@
 ## Overview
 
-This IMU and GPS related module is designed to perform IMU initial earth self-alignment for camera attached frame time integration initial conditions. This module is responsible for inertial frame and earth positioned and oriented camera frame to initialize inertial orientation numerical reconstruction.
+This IMU and GPS related module is designed to perform IMU initial earth self-alignment for camera attached frame. This self-alignment is then typically considered as initial condition for camera attached frame integration over time.
 
 ## Module nomenclature
 
