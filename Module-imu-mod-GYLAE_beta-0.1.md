@@ -1,6 +1,6 @@
 ## Overview
 
-This module is devoted to gravity-less acceleration vector extraction from IMU device measures. In order to perform gravity component removal, translational acceleration has to be considered as well as camera attached time integrated frame.
+This module is devoted to gravity-less acceleration vector extraction from IMU device measures. In order to perform gravity component removal, translational acceleration has to be considered as well as camera attached time integrated frame. For this module operation, the camera attached frame has to be earth aligned.
 
 ## Module nomenclature
 
