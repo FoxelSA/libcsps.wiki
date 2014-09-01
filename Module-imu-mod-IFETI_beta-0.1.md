@@ -10,7 +10,7 @@ This stream module waits four physical streams as input. Three physical streams 
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IFETI.png?raw=true" width="192"> 
 </p>
 
-Three physical streams are initiated by the module. Each one stores the three components of one unit vectors integrated over time of the camera attached frame.
+Three physical streams are initiated by the module. Each one stores the three components of one unit vectors integrated over time of the camera attached frame. The synchronization component of the three output streams is identical to the input IMU angular velocities component.
 
 ## Module interface
 
