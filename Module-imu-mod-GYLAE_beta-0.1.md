@@ -4,7 +4,7 @@ This module is devoted to gravity-less acceleration vector extraction from IMU d
 
 ## Module nomenclature
 
-This stream module waits four input physical streams. The first stream has to provide translationnal acceleration obtained through IMU sensors. The three other physical streams have to carry time integrated components of the three vectors that define the camera attached frame. The nomenclature of the module is shown on the following image : 
+This stream module waits four input physical streams. The first stream has to provide translationnal accelerations obtained through IMU sensors. The three other physical streams have to carry time integrated components of the three vectors that define the camera attached frame. The nomenclature of the module is shown on the following image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-GYLAE.png?raw=true" width="192"> 
