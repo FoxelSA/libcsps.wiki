@@ -8,9 +8,7 @@ Physical devices are understood as physical measurement units. As a results, phy
 
 ### Camera devices
 
-Camera devices are responsible of two type of initial streams. The fisrt stream, more technical, is the link between time and camera image recording.
-
-The second type of stream initiated by camera devices, much more complicated, are visual odometry component that are camera postioning and orientation through time. Through this point of view, a camera becomes a relative position and orientation measurement unit.
+Camera devices are, of course, responsible for image recording. Camera devices are assumed to log the timestamp that are related to each image record. In that way, camera logs allows to locate image in time.
 
 ### GPS devices
 
@@ -19,5 +17,3 @@ GPS devices are responsible of initiating stream about earth attached position a
 ### IMU devices
 
 As a pure inertial device, IMUs initiate relative translationnal acceleration and relative angular velocity streams. 
-
-## Virtual devices
