@@ -14,11 +14,18 @@ The three components of the translational acceleration are provided in meters pe
 
 ## Module interface
 
-This section gives a summary of the module interface in terms of streams and devices : 
+This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by : 
 
-    Input  stream( Device specific | DEV ) Device specific
-    Output stream( Physical        | IMU ) Gyroscope velocities
-    Output stream( Physical        | IMU ) Translational accelerations
+    device( Physical ) Specific IMU sensor
+
+The stream input interface is : 
+
+    stream( Device specific | IMU ) Specific IMU sensor logs
+
+and the stream output interface is : 
+
+    stream( Physical | IMU ) Gyroscope velocities
+    stream( Physical | IMU ) Translational accelerations
 
 The output streams are attached.
 
