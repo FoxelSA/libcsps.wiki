@@ -21,9 +21,9 @@ This section gives a summary of the module interface in terms of streams and dev
 
 The stream input interface is : 
 
-    stream( Integer unitary | IMU ) Inertial still ranges definitions
     stream( Physical        | IMU ) Gyroscopic velocities
     stream( Physical        | IMU ) Translational accelerations
+    stream( Integer unitary | IMU ) Inertial still ranges definitions
     stream( Physical        | GPS ) Geoposition
 
 and the stream output interface is : 
@@ -32,7 +32,7 @@ and the stream output interface is :
     stream( Physical | IMU ) Frame initial y-vector
     stream( Physical | IMU ) Frame initial z-vector
 
-The two first and the fourth input streams are attached as well as the three output streams.
+The three first input streams are attached as well as the three output streams.
 
 ## Module operation
 
