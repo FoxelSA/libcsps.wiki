@@ -8,4 +8,4 @@ Topology are given to CSPS library in a simple formated text file. First of all,
 
 &nbsp;&nbsp;&nbsp;&nbsp;**device** cam **model** EYESIS4PI **tag** eyesis4pi **end**
 
-Bold words are topology edition keywords. The **device** keyword indicates that the current line defines a new device. The device type has to be given just next, here with _cam_ parameter for camera device. The **model** keyword precede camera model. Assuming that the same device model can be engaged more than once in the CSPS topology, a _tag_ can be given to differentiate them.
+Bold words are topology edition keywords. The _device_ keyword indicates that the current line defines a new device. The device type has to be given just next, here with _cam_ parameter for camera device. The _model_ keyword precede camera model. Assuming that the same device model can be engaged more than once in the CSPS topology, a _tag_ can be given to differentiate them.
