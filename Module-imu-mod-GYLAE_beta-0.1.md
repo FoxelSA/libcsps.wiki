@@ -14,13 +14,20 @@ The module provides a single physical stream that carry the three components of 
 
 ## Module interface
 
-This section gives a summary of the module interface in terms of streams and devices : 
+This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by : 
 
-    Input   stream( Physical | IMU ) Translational accelerations
-    Input   stream( Physical | IMU ) Frame x-vector
-    Input   stream( Physical | IMU ) Frame y-vector
-    Input   stream( Physical | IMU ) Frame z-vector
-    Output  stream( Physical | IMU ) Gravity-less translational accelerations
+    device( Physical ) IMU sensor
+
+The stream input interface is : 
+
+    stream( Physical | IMU ) Translational accelerations
+    stream( Physical | IMU ) Frame x-vector
+    stream( Physical | IMU ) Frame y-vector
+    stream( Physical | IMU ) Frame z-vector
+
+and the stream output interface is : 
+
+    stream( Physical | IMU ) Gravity-less translational accelerations
 
 The three last input streams are attached.
 
