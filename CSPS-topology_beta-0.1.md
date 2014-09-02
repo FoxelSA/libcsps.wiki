@@ -22,7 +22,7 @@ As extraction module call, the module name is given just after _module_ keyword.
 
 The device types that can be considered is given in the following list with the currently implemented devices model given in brackets : 
 
-   cam( EYESIS4PI, NC353L-369-IMU-GPS ) Camera devices and models
-   gps( LS20031 ) GPS devices and models
-   imu( ADIS16375 ) IMU devices and models
+    cam( EYESIS4PI, NC353L-369-IMU-GPS ) Camera devices and models
+    gps( LS20031 ) GPS devices and models
+    imu( ADIS16375 ) IMU devices and models
 
