@@ -41,5 +41,5 @@ An example of a simple CSPS topology is provided here. It considers three device
 The following image gives an three dimensional illustration of the results provided by the example topology. The earth-attached position and orientation are given in yellow and red-green-blue, respectively : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/topology/topology-results.png?raw=true" width="256"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/topology/topology-results.png?raw=true" width="512"> 
 </p>
