@@ -14,11 +14,18 @@ The _x_ and _y_ component of the physical stream store respectively latitude and
 
 ## Module interface
 
-This section gives a summary of the module interface in terms of streams and devices : 
+This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by : 
 
-    Input  stream( Device specific | DEV ) Device specific
-    Output stream( Physical        | GPS ) Geopositions
-    Output stream( Integer unitary | GPS ) Signal quality
+    device( Physical ) Specific GPS reciever
+
+The stream input interface is : 
+
+    stream( Device specific | GPS ) GPS specific logs
+
+and the stream output interface is : 
+
+    stream( Physical        | GPS ) Geopositions
+    stream( Integer unitary | GPS ) Signal quality
 
 The output streams are attached.
 
