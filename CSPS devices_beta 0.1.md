@@ -12,8 +12,8 @@ Camera devices are, of course, responsible for image recording. Camera devices a
 
 ### GPS devices
 
-GPS devices are responsible of initiating stream about earth attached position and altitude. Those devices, in the limit of their precision, are absolute positioning measurement units.
+GPS devices are responsible of initiating streams about earth attached position and altitude. Those devices, in the limit of their precision, are considered as absolute positioning measurement units.
 
 ### IMU devices
 
-As a pure inertial device, IMUs initiate relative translationnal acceleration and relative angular velocity streams. 
+As a pure inertial device, IMUs initiate relative translationnal accelerations and relative angular velocities streams. They are mostly used to keep track of body-attached sensor orientation over time.
