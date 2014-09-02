@@ -20,13 +20,13 @@ This section gives a summary of the module interface in terms of streams and dev
 
 The stream input interface is : 
 
-    stream( Physical        ) Geopositions
-    stream( Integer unitary ) Signal quality
+    stream( Physical        | GPS ) Geopositions
+    stream( Integer unitary | GPS ) Signal quality
 
 and the stream output interface is : 
 
-    stream( Physical        ) Filtered geopositions
-    stream( Integer unitary ) Filtered signal quality
+    stream( Physical        | GPS ) Filtered geopositions
+    stream( Integer unitary | GPS ) Filtered signal quality
 
 The two input streams are attached as well as the two output streams.
 
