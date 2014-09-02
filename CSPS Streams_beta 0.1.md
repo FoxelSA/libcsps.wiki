@@ -28,4 +28,6 @@ It follows that both component are unsigned _64_ bits binary register that can s
 
 ## Attached streams
 
-Many quantities managed by CSPS library, such as information on camera attached frame, use more than one stream to store their data in order to keep defined stream types as low as possible. In those cases, the synchronization component of each stream is identical. Being module input or output streams, the component is imported or exported only once. This type of stream are called attached streams.
+Many quantities managed by CSPS library, such as information on camera attached frame, use more than one stream to store their data in order to keep defined stream types as low as possible. In those cases, the synchronization component of each stream is identical. Then, being module input or output streams, this component is imported or exported only once. This type of stream are called attached streams.
+
+In other word, attached streams share the same time discretization that is stored in their common synchronization component.
