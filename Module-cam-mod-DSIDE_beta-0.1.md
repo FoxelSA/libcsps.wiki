@@ -14,10 +14,17 @@ The output stream is an integer unitary streams that stores the camera records t
 
 ## Module interface
 
-This section gives a summary of the module interface in terms of streams and devices : 
+This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by : 
 
-    Input  stream( Device specific | DEV ) Device specific
-    Output stream( Integer unitary | CAM ) Camera record timestamps
+    device( Physical ) Specific camera device
+
+The stream input interface is : 
+
+    stream( Device specific | CAM ) Specific camera device logs
+
+and the stream output interface is : 
+
+    stream( Integer unitary | CAM ) Camera record timestamps
 
 ## Module operation
 
