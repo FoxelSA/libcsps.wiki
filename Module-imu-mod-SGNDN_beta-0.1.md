@@ -20,13 +20,13 @@ This section gives a summary of the module interface in terms of streams and dev
 
 The stream input interface is : 
 
-    stream( Physical ) Gyroscopic velocities
-    stream( Physical ) Translational accelerations
+    stream( Physical | IMU ) Gyroscopic velocities
+    stream( Physical | IMU ) Translational accelerations
 
 and the stream output interface is : 
 
-    stream( Physical ) Noise reduced gyroscopic velocities
-    stream( Physical ) Noise reduced translational accelerations
+    stream( Physical | IMU ) Noise reduced gyroscopic velocities
+    stream( Physical | IMU ) Noise reduced translational accelerations
 
 The two input streams are attached as well as the two output streams.
 
