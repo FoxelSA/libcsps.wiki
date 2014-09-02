@@ -24,19 +24,19 @@ As extraction module call, the module name is given just after _module_ keyword.
 
 An example of a simple CSPS topology is provided here. It considers three devices that are a camera, a GPS reciever and an IMU sensor. Extractor modules are called initially for each device and stream modules are then considered. The topology example file content is given by : 
 
-    device cam model EYESIS4PI tag eyesis4pi end
-    device imu model ADIS16375 tag adis16375 end
-    device gps model LS20031   tag ls20031   end
-    module cam-mod-DSIDE eyesis4pi end
-    module gps-mod-DSIDE ls20031 end
-    module gps-mod-SGNQF ls20031 mod-DSIDE end
-    module imu-mod-DSIDE adis16375 end
-    module imu-mod-SGSFR adis16375 mod-DSIDE end
-    module imu-mod-SGNDN adis16375 mod-SGSFR end
-    module imu-mod-ISRAD adis16375 mod-SGSFR end
-    module imu-mod-IOISA adis16375 ls20031 mod-DSIDE mod-ISRAD mod-SGNQF end
-    module imu-mod-IFETI adis16375 mod-SGNDN mod-IOISA end
-    module imu-mod-GYLAE adis16375 mod-SGNDN mod-IFETI end
+&nbsp;&nbsp;&nbsp;&nbsp;**device** cam **model** EYESIS4PI **tag** eyesis4pi **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**device** imu **model** ADIS16375 **tag** adis16375 **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**device** gps **model** LS20031   **tag** ls20031   **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** cam-mod-DSIDE eyesis4pi **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** gps-mod-DSIDE ls20031 **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** gps-mod-SGNQF ls20031 mod-DSIDE **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-DSIDE adis16375 **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-SGSFR adis16375 mod-DSIDE **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-SGNDN adis16375 mod-SGSFR **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-ISRAD adis16375 mod-SGSFR **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-IOISA adis16375 ls20031 mod-DSIDE mod-ISRAD mod-SGNQF **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-IFETI adis16375 mod-SGNDN mod-IOISA **end**
+&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-GYLAE adis16375 mod-SGNDN mod-IFETI **end**
 
 The following image gives an three dimensional illustration of the results provided by the example topology. The earth-attached position and orientation are given in yellow and red-green-blue, respectively : 
 
