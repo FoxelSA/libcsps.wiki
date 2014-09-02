@@ -20,16 +20,8 @@ The _module_ keyword indicates a module call. The called module name has to be g
 
 As extraction module call, the module name is given just after _module_ keyword. Then a list of device tag is given according to module expectations. The modules names that initiated stream considered as input is then provided.
 
-The device types that can be considered is given in the following list with the currently implemented devices model given in brackets : 
+The device types that can be considered is given in the following list with the currently implemented devices models given in brackets : 
 
-    cam( 
-        EYESIS4PI, 
-        NC353L-369-IMU-GPS 
-    ) Camera devices and models
-    gps( 
-        LS20031 
-    ) GPS devices and models
-    imu( 
-        ADIS16375 
-    ) IMU devices and models
-
+    Camera devices   cam( EYESIS4PI, NC353L-369-IMU-GPS )
+    GPS recievers    gps( LS20031 )
+    IMU sensors      imu( ADIS16375 )
