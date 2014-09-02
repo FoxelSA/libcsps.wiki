@@ -14,15 +14,22 @@ Three physical streams are initiated by the module. Each one stores the three co
 
 ## Module interface
 
-This section gives a summary of the module interface in terms of streams and devices : 
+This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by : 
 
-    Input   stream( Physical | IMU ) Gyroscopic velocities
-    Input   stream( Physical | IMU ) Frame initial x-vector
-    Input   stream( Physical | IMU ) Frame initial y-vector
-    Input   stream( Physical | IMU ) Frame initial z-vector
-    Output  stream( Physical | IMU ) Frame x-vector
-    Output  stream( Physical | IMU ) Frame y-vector
-    Output  stream( Physical | IMU ) Frame z-vector
+    device( Physical ) IMU sensor
+
+The stream input interface is : 
+
+    stream( Physical | IMU ) Gyroscopic velocities
+    stream( Physical | IMU ) Frame initial x-vector
+    stream( Physical | IMU ) Frame initial y-vector
+    stream( Physical | IMU ) Frame initial z-vector
+
+and the stream output interface is : 
+
+    stream( Physical | IMU ) Frame x-vector
+    stream( Physical | IMU ) Frame y-vector
+    stream( Physical | IMU ) Frame z-vector
 
 The three last input stream are attached as well as the output streams.
 
