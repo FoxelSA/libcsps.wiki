@@ -37,3 +37,9 @@ An example of a simple CSPS topology is provided here. It considers three device
     module imu-mod-IOISA adis16375 ls20031 mod-DSIDE mod-ISRAD mod-SGNQF end
     module imu-mod-IFETI adis16375 mod-SGNDN mod-IOISA end
     module imu-mod-GYLAE adis16375 mod-SGNDN mod-IFETI end
+
+The following image gives an three dimensional illustration of the results provided by the example topology. The earth-attached position and orientation are given in yellow and red-green-blue, respectively : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/topology/topology-results.png?raw=true" width="256"> 
+</p>
