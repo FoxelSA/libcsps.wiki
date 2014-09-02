@@ -6,4 +6,4 @@ Streams are the central concept of CSPS library and are managed through modules 
 
 Topology are given to CSPS library in a simple formated text file. First of all, devices engaged in the topology have to be given befor editing links between modules through streams. Considering an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera device, the definition line waited by the topology parser is as follow : 
 
-:device cam type EYESIS4PI tag eyesis4pi end
+&nbsp;&nbsp;&nbsp;&nbsp;_device_ cam _type_ EYESIS4PI _tag_ eyesis4pi _end_
