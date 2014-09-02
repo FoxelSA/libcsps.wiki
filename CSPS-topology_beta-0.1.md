@@ -20,8 +20,20 @@ The _module_ keyword indicates a module call. The called module name has to be g
 
 As extraction module call, the module name is given just after _module_ keyword. Then a list of device tag is given according to module expectations. The modules names that initiated stream considered as input is then provided.
 
-The device types that can be considered is given in the following list with the currently implemented devices models given in brackets : 
+## Topology example
 
-    Camera devices   cam( EYESIS4PI, NC353L-369-IMU-GPS )
-    GPS recievers    gps( LS20031 )
-    IMU sensors      imu( ADIS16375 )
+An example of a simple CSPS topology is provided here. It considers three devices that are a camera, a GPS reciever and an IMU sensor. Extractor modules are called initially for each device and stream modules are then considered. The topology example file content is given by : 
+
+    device cam model EYESIS4PI tag eyesis4pi end
+    device imu model ADIS16375 tag adis16375 end
+    device gps model LS20031   tag ls20031   end
+    module cam-mod-DSIDE eyesis4pi end
+    module gps-mod-DSIDE ls20031 end
+    module gps-mod-SGNQF ls20031 mod-DSIDE end
+    module imu-mod-DSIDE adis16375 end
+    module imu-mod-SGSFR adis16375 mod-DSIDE end
+    module imu-mod-SGNDN adis16375 mod-SGSFR end
+    module imu-mod-ISRAD adis16375 mod-SGSFR end
+    module imu-mod-IOISA adis16375 ls20031 mod-DSIDE mod-ISRAD mod-SGNQF end
+    module imu-mod-IFETI adis16375 mod-SGNDN mod-IOISA end
+    module imu-mod-GYLAE adis16375 mod-SGNDN mod-IFETI end
