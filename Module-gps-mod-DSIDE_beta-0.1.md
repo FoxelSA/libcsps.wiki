@@ -20,7 +20,7 @@ This section gives a summary of the module interface in terms of streams and dev
 
 The stream input interface is : 
 
-    stream( Device specific | GPS ) GPS specific logs
+    stream( Device specific | GPS ) GPS reciever specific logs
 
 and the stream output interface is : 
 
