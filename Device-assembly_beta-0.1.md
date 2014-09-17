@@ -11,3 +11,5 @@ The GPS reciever is at center-top of the assembly when the IMU is just above. Lo
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/devices/eyesis4pi-imu.png?raw=true" width="256"> 
 </p>
+
+The **x** axis of the IMU points in the direction of the 10 and 24 sensors when the **y** axis points towards sensor 8. The **z** axis is oriented in the direction of the camera top in order to have a direct frame.
