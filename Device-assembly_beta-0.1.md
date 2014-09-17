@@ -6,7 +6,7 @@ This page is devoted to describe device assembly used in the photogrammetry and 
 
 The [Elphel Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera assembly are 26 sensors device that is able to record the entire sphere surrounding the device. In addition, two stereo pairs are mounted with the two corresponding sensor of the device top. It comes with a GPS reciever and an inertial measurement unit as illustrated on the following image : 
 
-The GPS reciever is at center-top of the assembly when the IMU is just above. Looking the device from the top, the measurement axis of the IMU are as follow : 
+The GPS reciever is at center-top of the assembly when the IMU is just above. Looking the device from the top and considering the horizontal sensors crown slice, the measurement axis of the IMU are as follows : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/devices/eyesis4pi-imu.png?raw=true" width="256"> 
