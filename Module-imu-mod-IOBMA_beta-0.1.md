@@ -1,6 +1,6 @@
 ## Overview
 
-This module computes the initial frame orientation on the base of the GPS track and assuming the device assembly is oriented such that **z** vector of the considered IMU sensor is aligned against the gravity vector. This allows to compute initial conditions inertial frame time integration when IMU sensor is not able to self-align itself to earth. 
+This module computes the initial frame orientation on the base of the GPS track and assuming the device assembly is oriented such that the **z** vector of the considered IMU sensor is aligned against the gravity vector. This allows to compute initial conditions for the inertial frame time integration. This procedure is typically used when the considered IMU is not able to align itself to earth.
 
 ## Module nomenclature
 
