@@ -4,7 +4,7 @@ This module computes the initial frame orientation on the base of the GPS track 
 
 ## Module nomenclature
 
-The module waits a physical stream that contains the geopositions provided by the GPS reciever. The following image shows the module nomencalture : 
+The module waits a physical stream that contains the geopositions provided by the considered GPS reciever. The following image shows the module nomencalture : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IOBMA.png?raw=true" width="192"> 
