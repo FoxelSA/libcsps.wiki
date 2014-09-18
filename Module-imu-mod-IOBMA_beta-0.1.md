@@ -26,10 +26,10 @@ The stream input interface is :
 and the stream output interface is : 
 
     stream( Physical | IMU ) Frame initial x-vector
-    stream( Physical | IMU ) Frame initial x-vector
-    stream( Physical | IMU ) Frame initial x-vector
+    stream( Physical | IMU ) Frame initial y-vector
+    stream( Physical | IMU ) Frame initial z-vector
 
-The three last input stream are attached as well as the output streams.
+The three output streams are attached.
 
 ## Module operation
 
