@@ -4,6 +4,7 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.1 - Current (master)**
 
+Addition : [Module imu-mod-IFICR](Module imu-mod-IFICR_beta 0.1) <br>
 Addition : [Module imu-mod-IOBMA](Module imu-mod-IOBMA_beta 0.1) <br>
 Document : [Device assembly](Device assembly_beta 0.1) <br>
 Document : [CSPS topology](CSPS topology_beta 0.1) <br>
