@@ -1,11 +1,16 @@
 ## Overview
 
+This module computes the initial frame orientation on the base of the GPS track and assuming the device assembly is oriented such that **z** vector of the IMU sensor is aligned against the gravity vector. This allows to compute initial conditions inertial frame time integration when IMU sensor is not able to self-align itself to earth. 
+
 ## Module nomenclature
 
+The module waits a physical stream that contains the geopositions of the device assembly. The following image shows the module nomencalture : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IOBMA.png?raw=true" width="192"> 
 </p>
+
+The module initiates three physical streams that contains each the three components of the three unit vector that are used as inertial frame initial condition for time integration. The three streams contain only two element each that stores the initial conditions twice in order to give the initial and final timestamp that defines initial condition time range.
 
 ## Module interface
 
@@ -27,3 +32,4 @@ and the stream output interface is :
 The three last input stream are attached as well as the output streams.
 
 ## Module operation
+
