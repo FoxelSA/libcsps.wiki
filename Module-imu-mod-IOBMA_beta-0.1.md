@@ -33,4 +33,4 @@ The three output streams are attached.
 
 ## Module operation
 
-Assuming the IMU engaged has it **z** axis aligned against local gravity vector, the module searches the widest motion amplitude in latitude and longitude displacement and keep the largest. It interpretes the direction of motion as the inertial frame **x** axis at that time. Knowing **x** and **z** axis, the **y** axis in computed through a vector products in order to obtain a direct frame.
+Assuming the IMU provided to the module has it **z** axis aligned against local gravity vector, the module searches the widest motion amplitude in latitude and longitude displacement and keep the largest. It interpretes the direction of motion as the inertial frame **x** axis at that time. Knowing **x** and **z** axis, the **y** axis in computed through a vector products in order to obtain a direct frame.
