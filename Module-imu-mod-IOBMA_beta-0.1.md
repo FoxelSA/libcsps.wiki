@@ -10,7 +10,7 @@ The module waits a physical stream that contains the geopositions provided by th
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IOBMA.png?raw=true" width="192"> 
 </p>
 
-The module initiates three physical streams that contain each the three components of the three unit vectors that are used as inertial frame initial condition for time integration. The three streams contain only two element each that stores the initial conditions twice in order to give the initial and final timestamp that defines initial condition time range.
+The module initiates three physical streams that contain each the three components of the three unit vectors that are used as inertial frame initial conditions for time integration. The three streams contain only two element each that stores the initial conditions twice in order to give the initial and final timestamp that defines initial condition time range.
 
 ## Module interface
 
