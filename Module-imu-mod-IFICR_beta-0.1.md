@@ -34,3 +34,4 @@ The three input streams are attached as well as the three output ones.
 
 ## Module operation
 
+The module considers the three angles provided by the device configuration and apply successively the three fundamental rotations matrix around **z**, **y** and **x** axis of the referential, in this specific order.
