@@ -20,7 +20,7 @@ The **x** axis of the IMU points in the direction of the 10 and 24 sensors when 
 
 ## NC353L-369-IMU-GPS
 
-The [NC353L-369-IMU-GPS](http://www3.elphel.com/nc353l-369-imu-gps) camera is a single sensor camera that is provided with a GPS reciever and an inertial measurement unit. The IMU is attached to the camera as illustrated in the following image _copyright (c) Elphel Inc under CC BY-SA 3.0_ : 
+The [NC353L-369-IMU-GPS](http://www3.elphel.com/nc353l-369-imu-gps) camera is a single sensor camera that is provided with a GPS reciever and an inertial measurement unit. The IMU is attached to the camera as illustrated in the following image _(copyright (c) Elphel Inc under CC BY-SA 3.0)_ : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/devices/nc353l-369-imu-gps-model.jpg?raw=true" width="384"> 
