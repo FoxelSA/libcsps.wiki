@@ -4,7 +4,7 @@ This IMU and GPS related module is designed to perform IMU initial earth self-al
 
 ## Module nomenclature
 
-This stream module takes four input streams, two input physical streams that stores IMU angular velocities and translational accelerations, one physical stream that stores geopositions and an integer unitary stream that contains inertial still ranges boundaries. The following image summarize the module nomenclature : 
+This stream module takes three input streams, two input physical streams that stores IMU angular velocities and translational accelerations and an unitary stream that contains detected inertial still ranges boundaries. The following image summarize the module nomenclature : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IOISA.png?raw=true" width="192"> 
@@ -30,7 +30,7 @@ and the stream output interface is :
     stream( Physical | IMU ) Frame initial y-vector
     stream( Physical | IMU ) Frame initial z-vector
 
-The three first input streams are attached as well as the three output streams.
+The two first input streams are attached as well as the three output streams.
 
 ## Module operation
 
