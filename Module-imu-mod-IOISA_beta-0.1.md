@@ -17,14 +17,12 @@ The three output physical streams stores each the three components of one unit v
 This section gives a summary of the module interface in terms of streams and devices. The order of devices and streams is given as waited by the module. The devices interface is given by : 
 
     device( Physical ) IMU sensor
-    device( Physical ) GPS sensor
 
 The stream input interface is : 
 
     stream( Physical        | IMU ) Gyroscopic velocities
     stream( Physical        | IMU ) Translational accelerations
     stream( Integer unitary | IMU ) Inertial still ranges definitions
-    stream( Physical        | GPS ) Geoposition
 
 and the stream output interface is : 
 
@@ -36,4 +34,4 @@ The three first input streams are attached as well as the three output streams.
 
 ## Module operation
 
-The earth self-alignment procedure is based on the well-known coarse alignment method (Jekeli, Christopher (2001). _Inertial Navigation Systems with Geodetic Applications_, de Gruyter). A procedure is added in order to obtain an orthogonal basis, necessary for frame time integration initial conditions.
+The earth self-alignment procedure is based on detected inertial still ranges. It typically considers the longuest detected range and compute the mean of the acceleration and gyroscopic sensors.
