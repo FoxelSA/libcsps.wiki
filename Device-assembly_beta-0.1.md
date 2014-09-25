@@ -20,6 +20,4 @@ The [NC353L-369-IMU-GPS](http://www3.elphel.com/nc353l-369-imu-gps) camera is a 
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/devices/nc353l-369-imu-gps-model.jpg?raw=true" width="384"> 
 </p>
 
-Looking the device assembly from the top on which IMU is fixed, the measurement axis of the IMU are as follows : 
-
-The **x** axis point against the direction of the sensors when the **y** point in the right direction. In order to have a direct frame, the **z** axis point upward.
+The GPS reciever is plugged in the camera connectors provided camera position over time.
