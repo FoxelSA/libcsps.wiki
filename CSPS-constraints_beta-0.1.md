@@ -14,7 +14,7 @@ This section is devoted to constraints applied on streams. The streams, that can
 
 ## Module constraints
 
-This section gives the constraints that apply on modules engaged in the CSPS library. In CSPS usage topology, modules are the node when stream are the links between nodes such that stream and module have a fundamental relationship. We first give the simplicity constraint : 
+This section gives the constraints that apply on modules engaged in the CSPS library. In CSPS usage topology, modules are the nodes when stream are the links between nodes such that streams and modules have a fundamental relationship. In this context, the simplicity constraint is given : 
 
 > **Simplicity constraint**
 
