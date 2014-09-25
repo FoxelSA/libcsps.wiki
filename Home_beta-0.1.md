@@ -4,6 +4,10 @@ The libcsps library, for crossed signal positioning system library, is designed 
 
 ## Presentation
 
+The libcsps is able to consider wide number of device assembly and is designed to be easely adaptable for new situations. The following page gives an overview of device assembly that can be considered through the CSPS library : 
+
+* [Device assembly](Device assembly_beta 0.1) <br>
+
 ## Development
 
 The libcsps current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
