@@ -12,6 +12,10 @@ The library is developed under simplicity constraint. The following page gives t
 
 * [CSPS architecture](CSPS architecture_beta 0.1)
 
+In order to provides a library easy to understand and to improve, the simplicity constraint is respected through some fundamental constraints given on the following page : 
+
+* [CSPS constraints](CSPS constraints_beta 0.1)
+
 ## Development
 
 The libcsps current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
