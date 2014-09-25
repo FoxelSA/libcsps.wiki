@@ -1,6 +1,6 @@
 ## Overview
 
-This page is devoted to describe device assembly used in the photogrammetry and moreover how the differents positioning parts are related each other. The presented assemblies are the main considered devices for which CSPS has been developped.
+This page presents examples of cameras that can be considered as device assembly in the way defined by the CSPS library. The models presented here are [Elphel](http://www3.elphel.com/index.php) products that comes with GPS reciever and IMU sensor.
 
 ## Elphel Eyesis4Pi
 
