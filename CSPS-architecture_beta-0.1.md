@@ -8,7 +8,7 @@ The streams are initiated through extraction modules, that are specific to a giv
 
 The libcsps modules have a common generic nomenclature. A module recieve streams as input and export its results into output streams. A module can recieve more than one stream as input that are related to different physical or virtual devices and can initiate more that one stream to carry its results.
 
-Each module is related to a specific device, that can be a physical device, providing measures, or a virtual device responsible of signals crossing.
+Each module is related to one or more specific devices, that can be a physical devices, providing measures, or a virtual devices, responsible of signals crossing.
 
 ### Extraction modules
 
