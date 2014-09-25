@@ -27,3 +27,5 @@ The following constraint is about module interface :
 > About module input streams, each module name that have initiated streams that are considered as input by a given module have to be provided to it. Each module name is given once, even when more that one of its streams are considered as input by the considered module.
 
 > About output streams, each one has to take the name of the module that initiates them, even when a module create multiple output streams.
+
+Those constraints are defined in order to keep libcsps as clean and easy to improve as possible, facilitating contributive development.
