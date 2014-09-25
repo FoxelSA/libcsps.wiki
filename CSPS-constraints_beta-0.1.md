@@ -20,7 +20,7 @@ This section gives the constraints that apply on modules engaged in the CSPS lib
 
 > A module of CSPS library has to perform a specific and well identified task. In other words, modules are made to find solution for an atomic problem. The modules and streams topology is there to realize more complex tasks.
 
-The constraint is about module interface : 
+The following constraint is about module interface : 
 
 > **Interface constraints**
 
