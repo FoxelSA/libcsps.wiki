@@ -4,7 +4,7 @@ The CSPS library has to handle different type of incoming information and has th
 
 ## Stream constraints
 
-This section is devoted to constraints applied on streams. The streams, that can carry many components, have to follow the constraints defined here. Starting with the constraint on component synchronization : 
+This section is devoted to constraints applied on streams. The streams, that can carry many components, have to follow the constraints defined here : 
 
 > **Synchronization constraint** 
 
