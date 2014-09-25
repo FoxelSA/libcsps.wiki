@@ -1,6 +1,6 @@
 ## Overview
 
-This page presents examples of cameras that can be considered as device assembly in the way defined by the CSPS library. The models presented here are [Elphel](http://www3.elphel.com/index.php) products that comes with GPS reciever and IMU sensor.
+This page presents examples of cameras that can be considered as device assembly in the way defined by the CSPS library. The models presented here are [Elphel](http://www3.elphel.com/index.php) products that comes with GPS reciever and an inertial measurement unit.
 
 ## Elphel Eyesis4Pi
 
@@ -10,9 +10,7 @@ The Elphel [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera assembly is a 2
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/devices/eyesis4pi-model.jpg?raw=true" width="384"> 
 </p>
 
-The GPS reciever is at center-top of the assembly when the IMU is just above. Looking the device from the top and considering a horizontal sensors crown slice, the measurement axis of the IMU are as follows : 
-
-The **x** axis of the IMU points in the direction of the 10 and 24 sensors when the **y** axis points towards sensor 8. The **z** axis is oriented in the direction of the camera top in order to have a direct frame.
+The GPS reciever is at center-top of the assembly when the IMU is just above. The CSPS library is responsible for GPS and IMU signal processing in order to provides camera orientation and position over time.
 
 ## NC353L-369-IMU-GPS
 
