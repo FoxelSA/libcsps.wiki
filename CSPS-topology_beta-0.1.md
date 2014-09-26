@@ -114,18 +114,12 @@ An example of a simple CSPS topology is provided here. It considers three device
 
 The devices are initially declared with their specific options. Then the extraction modules are called for the camera and the gps reciever. After that, the _gps-mod-SGNQF_ GPS related module is called and is responsible of GPS measure filtering. Then the IMU is treated using all mentionned modules to achieve inertial frame integration and acceleration extraction.
 
-
+## Topology results
 
 The following image gives an three dimensional illustration of the results provided by the example topology. The earth-attached position and orientation are given in yellow and red-green-blue, respectively : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/topology/topology-results-1.png?raw=true" width="512"> 
-</p>
-
-The same result is shown using a different angle of view : 
-
-<p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/topology/topology-results-2.png?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/topology/topology-results.png?raw=true" width="512"> 
 </p>
 
 On the previous image, an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera device was mounted on a car. Two whole turns around a building located at Geneva where performed during this record session.
