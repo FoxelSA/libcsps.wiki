@@ -12,9 +12,15 @@ The library is developed under simplicity constraint. The following page gives t
 
 * [CSPS architecture](CSPS architecture_beta 0.1)
 
-In order to provides a library easy to understand and to improve, the simplicity constraint is respected through some fundamental constraints given on the following page : 
+In order to provides a library easy to understand and to improve, the simplicity constraint is respected through some fundamental constraints given on the following page :  
 
 * [CSPS constraints](CSPS constraints_beta 0.1)
+
+The CSPS modules are the nodes of the process realized by the library. Two major types of module are defined. The first type are extraction modules. They have the responsibility to extract the data from the different devices in their device-related format and to initiate stream that carry the raw extracted data. The following pages give a presentation of each implemented extraction modules :
+
+* [Module cam-mod-DSIDE](Module cam-mod-DSIDE_beta 0.1) <br>
+* [Module imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.1) <br>
+* [Module gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.1)
 
 As modules are the nodes of the CSPS topology, the streams are the links between the them, realizing the desired topology. The following page gives a presentation of streams considered in the CSPS : 
 
