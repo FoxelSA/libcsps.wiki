@@ -1,6 +1,6 @@
 ## Overview
 
-Streams are the central concept of CSPS library and are managed through modules related to devices. The CSPS topology is the way module and streams are linked together, as well as modules and devices. This pages gives a presentation of topology edition standard as implemented in the library.
+Streams are the central concept of CSPS library and are managed through the other central concept that are modules. The CSPS topology is the way module and streams are linked together, as well as modules and devices. This pages gives a presentation of topology edition standard as implemented in the library.
 
 ## Topology edition
 
