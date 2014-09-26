@@ -10,7 +10,7 @@ The module input stream is device-specific. The output streams consist simply in
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/gps-mod-DSIDE.png?raw=true" width="192"> 
 </p>
 
-The _x_ and _y_ component of the physical stream store respectively latitude and longitude in degrees. The _z_ component contains the height above sea level in meters. The integer unitary stream stores compacted information on measure reliability such as fix, satellite count and dilution of position.
+The _x_ and _y_ component of the physical stream store respectively latitude and longitude in degrees. The _z_ component contains the height above mean sea level in meters. The integer unitary stream stores compacted information on measure reliability such as fix, satellite count and dilution of position.
 
 ## Module interface
 
