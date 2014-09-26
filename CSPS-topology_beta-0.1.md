@@ -34,11 +34,17 @@ As extraction module call, the module name is given just after _module_ keyword.
 
 ## Topology example
 
-An example of a simple CSPS topology is provided here. It considers three devices that are a camera, a GPS reciever and an IMU sensor. Extractor modules are called initially for each device and stream modules are then considered. The topology example file content is given by : 
+An example of a simple CSPS topology is provided here. It considers three devices that are a camera, a GPS reciever and an IMU sensor. The topology example file content is given by : 
 
     device cam 
         model EYESIS4PI 
         tag eyesis4pi
+        block 1024
+    end
+
+    device gps 
+        model LS20031   
+        tag ls20031   
         block 1024
     end
 
@@ -54,12 +60,6 @@ An example of a simple CSPS topology is provided here. It considers three device
         inertial-still-ranges-minimal-length 32
         inertial-still-ranges-gyroscope-threshold 0.05
         inertial-still-ranges-acceleration-threshold 0.50
-    end
-
-    device gps 
-        model LS20031   
-        tag ls20031   
-        block 1024
     end
 
     module cam-mod-DSIDE 
@@ -111,6 +111,10 @@ An example of a simple CSPS topology is provided here. It considers three device
         mod-SGNDN
         mod-IFETI 
     end
+
+The devices are initially declared with their specific options. Then the extraction modules are called for the camera and the gps reciever. After that, the _gps-mod-SGNQF_ GPS related module is called and is responsible of GPS measure filtering. Then the IMU is treated using all mentionned modules to achieve inertial frame integration and acceleration extraction.
+
+
 
 The following image gives an three dimensional illustration of the results provided by the example topology. The earth-attached position and orientation are given in yellow and red-green-blue, respectively : 
 
