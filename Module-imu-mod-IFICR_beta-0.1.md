@@ -4,7 +4,7 @@ This module is designed to perform a manual rotation, meaning using user defined
 
 ## Module nomenclature
 
-The module waits the inertial frame initial conditions through three physical streams that store the components of the three vectors defining the initial conditions. The nomenclature of the module is illustrated on the following image : 
+The module waits the camera frame initial conditions through three physical streams that store the components of the three vectors defining the initial conditions. The nomenclature of the module is illustrated on the following image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/imu-mod-IFICR.png?raw=true" width="192"> 
