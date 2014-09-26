@@ -34,6 +34,6 @@ The two first input streams are attached as well as the three output streams.
 
 ## Module operation
 
-The earth self-alignment procedure is based on detected inertial still ranges. It typically considers the longuest detected range and compute the mean of the acceleration and gyroscopic sensors.
+The earth self-alignment procedure is based on detected inertial still ranges. It typically considers the longest detected range and compute the mean of the accelerations and angular velocities provided by the sensors, assuming only gravity and earth rate conribute to sensor measures.
 
 The **z** vector of the inertial frame is aligned against gravity. The earth rate vector is then used, in this gravity aligned frame, to determine the geographic track of the IMU.
