@@ -4,7 +4,7 @@ This IMU related module is designed to perform IMU initial earth self-alignment 
 
 ## Module nomenclature
 
-This stream module takes three input streams, two input physical streams that stores IMU angular velocities and translational accelerations and an unitary stream that contains detected inertial still ranges boundaries. The following image summarize the module nomenclature : 
+This stream module takes three input streams : two input physical streams that stores IMU angular velocities and translational accelerations and an unitary stream that contains detected inertial still ranges boundaries. The following image summarize the module nomenclature : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/imu-mod-IOISA.png?raw=true" width="192"> 
