@@ -7,7 +7,7 @@ Every camera record is assumed to be logged with the timestamp corresponding to 
 This extraction module is device-specific and waits logs coming from camera devices. The module nomenclature is summarized in the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/cam-mod-DSIDE.png?raw=true" width="192"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/cam-mod-DSIDE.png?raw=true" width="192"> 
 </p>
 
 The output stream is an integer unitary streams that stores the camera records timestamps.
