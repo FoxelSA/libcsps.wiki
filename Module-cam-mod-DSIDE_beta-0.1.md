@@ -10,7 +10,7 @@ This extraction module is device-specific and waits logs coming from camera devi
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/cam-mod-DSIDE.png?raw=true" width="192"> 
 </p>
 
-The output stream is an integer unitary streams that stores the camera records timestamps.
+The output stream is an integer unitary stream that stores the camera records timestamps.
 
 ## Module interface
 
