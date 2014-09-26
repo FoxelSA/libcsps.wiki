@@ -7,7 +7,7 @@ This module is in charge of camera attached orientation frame time integration. 
 This stream module waits four physical streams as input. Three physical streams have to carry the three unit vectors three dimensional components that are considered as initial conditions. Typically, those initial vectors are provided by earth self-alignment procedure based on inertial still ranges. The last physical stream have to carry IMU angular velocities. The following image shows the module nomenclature : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IFETI.png?raw=true" width="192"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/imu-mod-IFETI.png?raw=true" width="192"> 
 </p>
 
 Three physical streams are initiated by the module. Each one stores the three components of one unit vectors integrated over time of the camera attached frame. The synchronization component of the three output streams is identical to the input IMU angular velocities component.
