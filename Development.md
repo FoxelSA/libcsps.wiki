@@ -5,11 +5,11 @@ This page gives access to development history. It gives the added features accor
 **Beta 0.1 - Current (master)**
 
 Document : [Home page for release 0.1](Home_beta 0.1) <br>
+Addition : [Module imu-mod-AACEX](Module imu-mod-AACEX_beta 0.1) <br>
 Addition : [Module imu-mod-IFICR](Module imu-mod-IFICR_beta 0.1) <br>
 Addition : [Module imu-mod-IOBMA](Module imu-mod-IOBMA_beta 0.1) <br>
 Document : [Device assembly](Device assembly_beta 0.1) <br>
 Document : [CSPS topology](CSPS topology_beta 0.1) <br>
-Addition : [Module imu-mod-GYLAE](Module imu-mod-GYLAE_beta 0.1) <br>
 Addition : [Module imu-mod-IFETI](Module imu-mod-IFETI_beta 0.1) <br>
 Addition : [Module imu-mod-IOISA](Module imu-mod-IOISA_beta 0.1) <br>
 Addition : [Module imu-mod-ISRAD](Module imu-mod-ISRAD_beta 0.1) <br>
