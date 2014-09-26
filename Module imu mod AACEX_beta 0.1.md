@@ -33,4 +33,4 @@ The three last input streams are attached.
 
 ## Module operation
 
-The IMU earth self-alignment procedure that is considered as initial conditions for frame integration allow to know the direction of the gravity according time. A simple substraction is performed for now.
+The module consider simply the frame attached to the camera in order to compute the linear operation that convert relative acceleration into absolute acceleration at a given time.
