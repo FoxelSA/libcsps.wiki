@@ -7,7 +7,7 @@ This module is designed to perform a manual rotation, meaning using user defined
 The module waits the inertial frame initial conditions through three physical streams that store the components of the three vectors defining the initial conditions. The nomenclature of the module is illustrated on the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IFICR.png?raw=true" width="192"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/imu-mod-IFICR.png?raw=true" width="192"> 
 </p>
 
 Using angles defined through the IMU sensor configuration, the module initiates three physical streams that store the components of the three rotated frame vectors.
