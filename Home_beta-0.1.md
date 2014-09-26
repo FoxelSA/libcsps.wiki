@@ -42,6 +42,8 @@ The goal of CSPS library is to locates camera or device assemble in time and in 
 
 * [CSPS topology](CSPS topology_beta 0.1)
 
+The release 0.1 (v0.1) has to be considered as an early working version of the CSPS. This library is called to become much more complex and many things have to be developed.
+
 ## Development
 
 The libcsps current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
