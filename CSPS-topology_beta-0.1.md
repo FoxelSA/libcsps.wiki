@@ -36,19 +36,81 @@ As extraction module call, the module name is given just after _module_ keyword.
 
 An example of a simple CSPS topology is provided here. It considers three devices that are a camera, a GPS reciever and an IMU sensor. Extractor modules are called initially for each device and stream modules are then considered. The topology example file content is given by : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;**device** cam **model** EYESIS4PI **tag** eyesis4pi **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**device** imu **model** ADIS16375 **tag** adis16375 **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**device** gps **model** LS20031   **tag** ls20031   **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** cam-mod-DSIDE eyesis4pi **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** gps-mod-DSIDE ls20031 **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** gps-mod-SGNQF ls20031 mod-DSIDE **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-DSIDE adis16375 **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-SGSFR adis16375 mod-DSIDE **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-SGNDN adis16375 mod-SGSFR **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-ISRAD adis16375 mod-SGSFR **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-IOISA adis16375 ls20031 mod-DSIDE mod-ISRAD mod-SGNQF **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-IFETI adis16375 mod-SGNDN mod-IOISA **end** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**module** imu-mod-GYLAE adis16375 mod-SGNDN mod-IFETI **end**
+    device cam 
+        model EYESIS4PI 
+        tag eyesis4pi
+        block 1024
+    end
+
+    device imu 
+        model ADIS16375 
+        tag adis16375 
+        block 1024
+        downsampling-frequency 60
+        initial-conditions-x-rotation +0.0
+        initial-conditions-y-rotation +0.0
+        initial-conditions-z-rotation -1.57079632679489655800
+        inertial-still-ranges-maximum 256
+        inertial-still-ranges-minimal-length 32
+        inertial-still-ranges-gyroscope-threshold 0.05
+        inertial-still-ranges-acceleration-threshold 0.50
+    end
+
+    device gps 
+        model LS20031   
+        tag ls20031   
+        block 1024
+    end
+
+    module cam-mod-DSIDE 
+        eyesis4pi 
+    end
+
+    module gps-mod-DSIDE 
+        ls20031 
+    end
+
+    module gps-mod-SGNQF 
+        ls20031
+        mod-DSIDE
+    end
+
+    module imu-mod-DSIDE 
+        adis16375 
+    end
+
+    module imu-mod-SGSFR 
+        adis16375
+        mod-DSIDE
+    end
+
+    module imu-mod-SGNDN 
+        adis16375 
+        mod-SGSFR
+    end
+
+    module imu-mod-ISRAD
+        adis16375 
+        mod-SGSFR
+    end
+
+    module imu-mod-IOISA
+        adis16375
+        mod-DSIDE 
+        mod-ISRAD 
+    end
+
+    module imu-mod-IFETI
+        adis16375 
+        mod-SGNDN 
+        mod-IOISA
+    end
+
+    module imu-mod-AACEX 
+        adis16375 
+        mod-SGNDN
+        mod-IFETI 
+    end
 
 The following image gives an three dimensional illustration of the results provided by the example topology. The earth-attached position and orientation are given in yellow and red-green-blue, respectively : 
 
