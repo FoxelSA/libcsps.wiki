@@ -1,6 +1,6 @@
 ## Overview
 
-This module is in charge of camera attached orientation frame time integration. Initial conditions have to be available in order to compute numerical time integration. 
+This module is in charge of camera attached orientation frame time integration using a simple explicit numerical scheme. Initial conditions have to be available in order to compute numerical time integration. 
 
 ## Module nomenclature
 
