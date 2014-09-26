@@ -22,6 +22,18 @@ The CSPS modules are the nodes of the process realized by the library. Two major
 * [Module : imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.1) <br>
 * [Module : gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.1)
 
+The second type are stream modules. Their role is to consider streams as input to perform a specific and well idenfied task and to provide the results as output stream. Those streams are the core of the processing realized by the CSPS library. The following pages gives a presentation of the stream modules : 
+
+* [Module : gps-mod-SGNQF](Module gps-mod-SGNQF_beta 0.1) <br>
+* [Module : imu-mod-IFETI](Module imu-mod-IFETI_beta 0.1) <br>
+* [Module : imu-mod-IOISA](Module imu-mod-IOISA_beta 0.1) <br>
+* [Module : imu-mod-ISRAD](Module imu-mod-ISRAD_beta 0.1) <br>
+* [Module : imu-mod-SGNDN](Module imu-mod-SGNDN_beta 0.1) <br>
+* [Module : imu-mod-SGSFR](Module imu-mod-SGSFR_beta 0.1) <br>
+* [Module : imu-mod-AACEX](Module imu-mod-AACEX_beta 0.1) <br>
+* [Module : imu-mod-IFICR](Module imu-mod-IFICR_beta 0.1) <br>
+* [Module : imu-mod-IOBMA](Module imu-mod-IOBMA_beta 0.1)
+
 As modules are the nodes of the CSPS topology, the streams are the links between the them, realizing the desired topology. The following page gives a presentation of streams considered in the CSPS : 
 
 * [CSPS streams](CSPS streams_beta 0.1) 
