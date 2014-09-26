@@ -4,7 +4,7 @@ This module is designed to compute camera acceleration on the base of the relati
 
 ## Module nomenclature
 
-This stream module waits four input physical streams. The first stream has to provide translationnal accelerations obtained through IMU sensors. The three other physical streams have to carry time integrated components of the three vectors that define the camera attached frame. The nomenclature of the module is shown on the following image : 
+This stream module waits four input physical streams. The first stream has to provide relative translational accelerations obtained through IMU sensors. The three other physical streams have to carry time integrated components of the three vectors that define the camera attached frame. The nomenclature of the module is shown on the following image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/imu-mod-AACEX.png?raw=true" width="192"> 
