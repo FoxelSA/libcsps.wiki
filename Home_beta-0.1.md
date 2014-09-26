@@ -16,6 +16,10 @@ In order to provides a library easy to understand and to improve, the simplicity
 
 * [CSPS constraints](CSPS constraints_beta 0.1)
 
+As modules are the nodes of the CSPS topology, the streams are the links between the them, realizing the desired topology. The following page gives a presentation of streams considered in the CSPS : 
+
+* [CSPS streams](CSPS streams_beta 0.1) 
+
 ## Development
 
 The libcsps current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
