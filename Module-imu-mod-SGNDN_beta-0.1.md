@@ -32,4 +32,4 @@ The two input streams are attached as well as the two output streams.
 
 ## Module operation
 
-Currently, the implemented noise reduction algorithm is the total variation with iterative clipping algorithm. Each stream component are treated separately by the module.
+Currently, the implemented noise reduction algorithm is the total variation with iterative clipping algorithm. Each stream components are treated separately by the module.
