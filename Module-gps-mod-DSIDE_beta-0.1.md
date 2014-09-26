@@ -31,6 +31,6 @@ The output streams are attached.
 
 ## Module operation
 
-The module has to know the incoming device type in order to reads the provided logs. The GPS extraction module is able to consider the following GPS devices : 
+The module has to know the incoming device type in order to read the provided logs. The GPS extraction module is able to consider the following GPS devices : 
 
 * [LS20031 GPS reciever](https://www.sparkfun.com/products/8975)
