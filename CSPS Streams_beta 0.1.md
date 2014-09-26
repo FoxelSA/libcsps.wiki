@@ -14,7 +14,7 @@ Because CSPS library as to handle earth positioning, acceleration, velocity and 
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/streams/phy-stream.png?raw=true" width="192"> 
 </p>
 
-The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The synchronization component stores timestamp using unsigend _64_ bits binary register.
+The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The synchronization component stores timestamp using unsigend 64-bits binary register.
 
 ### Integer unitary stream
 
