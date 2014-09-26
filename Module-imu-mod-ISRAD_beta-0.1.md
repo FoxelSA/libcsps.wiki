@@ -1,6 +1,6 @@
 ## Overview
 
-This module is designed for inertial still ranges detection. In other words, the module analyses gyroscopic velocities and translational accelerations to determine where the device is inertially still. This module is typically used for IMU earth self-alignment procedure for numerical integration initial conditions.
+This module is designed for inertial still ranges detection. In other words, the module analyses gyroscopic velocities and translational accelerations to determine where the device is inertially still. This module is typically used for IMU earth self-alignment procedure for numerical integration initial conditions computation.
 
 ## Module nomenclature
 
