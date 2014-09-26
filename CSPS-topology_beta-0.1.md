@@ -20,9 +20,15 @@ For module link edition, initial streams are initiated through extraction module
         eyesis4pi 
     end
 
-The _module_ keyword indicates a module call. The called module name has to be given as next parameter. Then, the device _tag_ of the considered device has to be given. Because this example shows extraction module call, input stream are implicitly known. Stream module call is illustrated here : 
+The _module_ keyword indicates a module call. The called module name has to be given as next parameter. Then, the device _tag_ of the considered device has to be given. Because this example shows extraction module call, input stream are implicitly known. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;**module** gps-mod-SGNQF ls20031 mod-DSIDE **end**
+The stream modules have to consider input streams and a typical call is illustrated here : 
+
+    module imu-mod-IFETI
+        adis16375 
+        mod-SGNDN 
+        mod-IOISA
+    end
 
 As extraction module call, the module name is given just after _module_ keyword. Then a list of device tag is given according to module expectations. The modules names that initiated stream considered as input is then provided.
 
