@@ -7,7 +7,7 @@ This IMU and GPS related module is designed to perform IMU initial earth self-al
 This stream module takes three input streams, two input physical streams that stores IMU angular velocities and translational accelerations and an unitary stream that contains detected inertial still ranges boundaries. The following image summarize the module nomenclature : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-IOISA.png?raw=true" width="192"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/imu-mod-IOISA.png?raw=true" width="192"> 
 </p>
 
 The three output physical streams stores each the three components of one unit vector that defines earth aligned camera attached frame. The unit vectors components are stored twice to gives low-timestamp and high-timestamp of the considered inertial still range.
