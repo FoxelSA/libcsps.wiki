@@ -6,7 +6,11 @@ Streams are the central concept of CSPS library and are managed through the othe
 
 Topology are given to CSPS library in a simple formated text file. First of all, devices engaged in the topology have to be given befor editing links between modules. Considering a camera device, the definition line waited by the parser is as follow : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;**device** cam **model** EYESIS4PI **tag** eyesis4pi **end**
+    device cam 
+        model EYESIS4PI 
+        tag eyesis4pi
+        block 1024
+    end
 
 The _device_ keyword indicates device definition. The device type is then given, here with _cam_ parameter. The _model_ keyword precede camera model. To deal with ambiguities, devices are referenced with a tag.
 
