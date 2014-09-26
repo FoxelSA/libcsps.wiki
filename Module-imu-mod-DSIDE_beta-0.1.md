@@ -7,7 +7,7 @@ This extraction module has to read and extract data from IMU devices specific lo
 The input stream of this extraction module is device-specific. The output streams consist, as shown on the following image, in two physical streams. One of the physical stream carry the IMU translational accelerations when the second carry the gyroscopic angular velocities.
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/img/modules/imu-mod-DSIDE.png?raw=true" width="192"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/modules/imu-mod-DSIDE.png?raw=true" width="192"> 
 </p>
 
 The three components of the translational acceleration are provided in meters per square seconds. The angular velocity components coming from gyroscope are expressed in radians per seconds.
