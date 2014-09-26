@@ -1,6 +1,6 @@
 ## Overview
 
-This module is designed to perform a manual rotation, meaning using user defined angles, to the initial conditions on camera frame. This module is integrated into the CSPS in order to be able to perform manual or partially manual initial alignement of the inertial frame. This can be necessary when IMU self-alignement is not possible or only partially.
+This module is designed to perform a manual rotation, meaning using user defined angles, to the initial conditions on camera frame. This module is integrated into the CSPS in order to be able to perform manual or partially manual initial alignement of the camera frame. This can be necessary when IMU earth self-alignement is not possible or only partially.
 
 ## Module nomenclature
 
