@@ -37,7 +37,7 @@ The three last input stream are attached as well as the output streams.
 
 The IMU gyroscope sensor provides angular velocities according to devices defined axis. The considered equation of motion, usually called Poisson relation, is given by : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;d(**u**)/dt = **&omega;** &times; **u**
+&nbsp;&nbsp;&nbsp;&nbsp;d(**u**)/dt = **&omega;** &times; **u** = &#402;(**&omega;**(i),**u**(i),t(i))
 
 where **u** is a frame unit vector, **&omega;** being the angular velocity vector. The **&omega;** vector is provided by the IMU device sensors when **u** is the problem unknown.
 
