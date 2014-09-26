@@ -16,7 +16,9 @@ The _device_ keyword indicates device definition. The device type is then given,
 
 For module link edition, initial streams are initiated through extraction modules. Those module are device specific and are called in the following form : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;**module** gps-mod-DSIDE ls20031 **end**
+    module cam-mod-DSIDE 
+        eyesis4pi 
+    end
 
 The _module_ keyword indicates a module call. The called module name has to be given as next parameter. Then, the device _tag_ of the considered device has to be given. Because this example shows extraction module call, input stream are implicitly known. Stream module call is illustrated here : 
 
