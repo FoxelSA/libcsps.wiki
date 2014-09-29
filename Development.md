@@ -5,21 +5,21 @@ This page gives access to development history. It gives the added features accor
 **Beta 0.1 - Current (master)**
 
 Document : [Home page for release 0.1](Home_beta 0.1) <br>
-Addition : [Module imu-mod-AACEX](Module imu-mod-AACEX_beta 0.1) <br>
-Addition : [Module imu-mod-IFICR](Module imu-mod-IFICR_beta 0.1) <br>
-Addition : [Module imu-mod-IOBMA](Module imu-mod-IOBMA_beta 0.1) <br>
-Document : [Device assembly](Device assembly_beta 0.1) <br>
-Document : [CSPS topology](CSPS topology_beta 0.1) <br>
-Addition : [Module imu-mod-IFETI](Module imu-mod-IFETI_beta 0.1) <br>
-Addition : [Module imu-mod-IOISA](Module imu-mod-IOISA_beta 0.1) <br>
-Addition : [Module imu-mod-ISRAD](Module imu-mod-ISRAD_beta 0.1) <br>
-Addition : [Module imu-mod-SGNDN](Module imu-mod-SGNDN_beta 0.1) <br>
-Addition : [Module imu-mod-SGSFR](Module imu-mod-SGSFR_beta 0.1) <br>
-Addition : [Module gps-mod-SGNQF](Module gps-mod-SGNQF_beta 0.1) <br>
-Addition : [Module cam-mod-DSIDE](Module cam-mod-DSIDE_beta 0.1) <br>
-Addition : [Module imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.1) <br>
-Addition : [Module gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.1) <br>
-Document : [CSPS devices](CSPS devices_beta 0.1) <br>
-Document : [CSPS streams](CSPS streams_beta 0.1) <br>
-Document : [CSPS constraints](CSPS constraints_beta 0.1) <br>
-Document : [CSPS architecture](CSPS architecture_beta 0.1)
+Addition : Module imu-mod-AACEX <br>
+Addition : Module imu-mod-IFICR <br>
+Addition : Module imu-mod-IOBMA <br>
+Document : Device assembly <br>
+Document : CSPS topology <br>
+Addition : Module imu-mod-IFETI <br>
+Addition : Module imu-mod-IOISA <br>
+Addition : Module imu-mod-ISRAD <br>
+Addition : Module imu-mod-SGNDN <br>
+Addition : Module imu-mod-SGSFR <br>
+Addition : Module gps-mod-SGNQF <br>
+Addition : Module cam-mod-DSIDE <br>
+Addition : Module imu-mod-DSIDE <br>
+Addition : Module gps-mod-DSIDE <br>
+Document : CSPS devices <br>
+Document : CSPS streams <br>
+Document : CSPS constraints <br>
+Document : CSPS architecture
