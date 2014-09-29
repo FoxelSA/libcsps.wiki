@@ -34,7 +34,7 @@ The two first input streams are attached as well as the three output streams.
 
 ## Module operation
 
-The earth self-alignment procedure is based on detected inertial still ranges. It typically considers the longest detected range and compute the mean of the accelerations and angular velocities provided by the sensors, assuming only gravity and earth rate conribute to sensor measures.
+The earth self-alignment procedure is based on detected inertial still ranges. It typically considers the longest detected range and compute the mean of the accelerations and angular velocities provided by the sensors, assuming only gravity and earth rate contribute to sensor measures.
 
 The alignment process starts by computing the rotation matrix that brings the **z** _= (0,0,1)_ vector on measured anit-gravity vector in order to have **z** aligned to earth vertical direction. The rotation matrix is then applied on the frame unit vectors.
 
