@@ -62,7 +62,7 @@ Documentation is build using doxygen :
 
 To clone the repository, use the command : 
 
-    git clone git@github.com:FoxelSA/libinter.git
+    git clone git@github.com:FoxelSA/libcsps.git
     cd libcsps
     git checkout v0.1
 
