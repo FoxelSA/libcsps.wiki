@@ -12,7 +12,7 @@ The library is developed under simplicity constraint. The following page gives t
 
 * [CSPS architecture](CSPS architecture_beta 0.1)
 
-In order to provides a library easy to understand and to improve, the simplicity constraint is respected through some fundamental constraints given on the following page :  
+In order to provide a library easy to understand and to improve, the simplicity constraint is respected through some fundamental constraints given on the following page :  
 
 * [CSPS constraints](CSPS constraints_beta 0.1)
 
