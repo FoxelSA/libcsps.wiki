@@ -34,7 +34,7 @@ The second type are stream modules. Their role is to consider streams as input t
 * [Module : imu-mod-IFICR](Module imu-mod-IFICR_beta 0.1) <br>
 * [Module : imu-mod-IOBMA](Module imu-mod-IOBMA_beta 0.1)
 
-As modules are the nodes of the CSPS topology, the streams are the links between the them, realizing the desired topology. The following page gives a presentation of streams considered in the CSPS : 
+As modules are the nodes of the CSPS topology, the streams are the links between the them, realizing the desired processing topology. The following page gives a presentation of streams considered in the CSPS : 
 
 * [CSPS streams](CSPS streams_beta 0.1) 
 
