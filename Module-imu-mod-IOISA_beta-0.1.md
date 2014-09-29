@@ -38,4 +38,4 @@ The earth self-alignment procedure is based on detected inertial still ranges. I
 
 The alignment process starts by computing the rotation matrix that brings the **z** _= (0,0,1)_ vector on measured anit-gravity vector in order to have **z** aligned against gravity. The rotation matrix is then applied on the frame unit vectors.
 
-The mean angular velocity vector is them converted in the rotate frame using the previous rotation matrix. The second part of the alignment consists to determine the rotation around the **z** axis of the rotated frame needed to bring the (**x**, **y**) projection of the mean angular velocity in the (**y**,**z**) plane.
+The mean angular velocity vector is them converted in the rotate frame using the previous rotation matrix. The second part of the alignment consists to determine the rotation around the **z** axis of the anti-gravity-aligned frame needed to bring the (**x**, **y**) projection of the mean angular velocity in the (**y**,**z**) plane of the previous frame
