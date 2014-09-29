@@ -38,7 +38,7 @@ As modules are the nodes of the CSPS topology, the streams are the links between
 
 * [CSPS streams](CSPS streams_beta 0.1) 
 
-The goal of CSPS library is to locates camera or device assemble in time and in space in terms of positions and orientations using the differents provided physical sensors. This is performed using CSPS modules in a specific way that is described by the topology. The following page presents how topology is set : 
+The goal of CSPS library is to locates camera or device assembly in time and space in terms of positions and orientations using the differents provided physical sensors. This is performed using CSPS modules in a specific way that is described by the topology. The following page presents how topology is set : 
 
 * [CSPS topology](CSPS topology_beta 0.1)
 
