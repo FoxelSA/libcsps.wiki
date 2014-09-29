@@ -1,6 +1,6 @@
 ## Overview
 
-This page presents examples of cameras that can be considered as device assembly in the way defined by the CSPS library. The models presented here are [Elphel](http://www3.elphel.com/index.php) products that comes with GPS reciever and an inertial measurement unit.
+This page presents examples of cameras that can be considered as device assembly in the way defined by the CSPS library. The models presented here are [Elphel](http://www3.elphel.com/index.php) products that come with GPS reciever and an inertial measurement unit.
 
 ## Elphel Eyesis4Pi
 
