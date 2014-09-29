@@ -6,7 +6,7 @@ The libcsps library, for crossed signal positioning system library, is designed 
 
 The libcsps is designed to able to consider wide number of device assembly and to be easely adaptable for new situations. The following page gives an overview of device assembly that can be considered through the CSPS library : 
 
-* [Device assembly](Device assembly)
+* [CSPS device assembly](Device assembly)
 
 The library is developed under simplicity constraint. The following page gives the architecture around which development of the library is conducted. It also gives keys to understand library : 
 
