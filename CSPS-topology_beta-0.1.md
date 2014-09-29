@@ -119,7 +119,7 @@ The devices are initially declared with their specific options. Then the extract
 The following image gives a three dimensional illustration of the results provided by the example topology. The three major axis give the longitude direction (red), the latitude direction (green) and the altitude direction (blue). The earth-attached position are given in yellow when orientations are provided in red-green-blue colors : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/topology/topology-results.png?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/topology/topology-example.png?raw=true" width="512"> 
 </p>
 
 On the previous image, an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera device was mounted on a car. Two whole turns around a building located at Geneva where performed during this record.
