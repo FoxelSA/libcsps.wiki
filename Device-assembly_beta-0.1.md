@@ -4,7 +4,7 @@ This page presents examples of cameras that can be considered as device assembly
 
 ## Elphel Eyesis4Pi
 
-The Elphel [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera assembly is a 26 sensors device that is able to record the entire sphere surrounding the device. In addition, two stereo pairs are mounted with the two corresponding sensor of the device top. It comes with a GPS reciever and an inertial measurement unit as illustrated on the following image ([_copyright (c) Elphel, Inc. under CC BY-SA 3.0_](http://www3.elphel.com/index.php)) : 
+The Elphel [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera assembly is a 26 sensors device that is able to record the entire sphere surrounding the device. In addition, two stereo pairs are mounted with the two corresponding sensors in the device top. It comes with a GPS reciever and an inertial measurement unit as illustrated on the following image ([_copyright (c) Elphel, Inc. under CC BY-SA 3.0_](http://www3.elphel.com/index.php)) : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_1/devices/eyesis4pi-model.jpg?raw=true" width="384"> 
