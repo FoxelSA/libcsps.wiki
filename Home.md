@@ -46,32 +46,30 @@ The release 0.1 (v0.1) has to be considered as an early working version of the C
 
 ## Development
 
-The libcsps current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _libcsps_ current release is 0.1 (v0.1). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
-The libcsps comes with the following dependencies : 
+The libcsps comes with the following provided sub-modules : 
 
-* __libinter 0.2 (v0.2)__ <[github repository](https://github.com/FoxelSA/libinter/tree/v0.2)> (provided as sub-module)
+* __libinter 0.2 (v0.2)__ <[github repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
 
-Documentation is build using doxygen : 
-
-* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
+Documentation is build using doxygen.
 
 ## Compilation
 
 To clone the repository, use the command : 
 
-    git clone https://github.com/FoxelSA/libcsps.git --recursive
-    cd libcsps
-    git checkout v0.1
+    $ git clone https://github.com/FoxelSA/libcsps.git --recursive
+    $ cd libcsps
+    $ git checkout v0.1
 
 To build the binaries using make, use the command : 
 
-    make clean && make all
+    $ make clean && make
 
 To generate the documentation, use the command : 
 
-    make documentation
+    $ make documentation
 
 When documentation is generated, the previous one is preliminary removed.
