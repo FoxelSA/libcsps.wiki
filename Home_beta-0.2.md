@@ -1,10 +1,10 @@
 ## Overview - libcsps beta 0.2 (v0.2)
 
-The libcsps library, for crossed signal positioning system library, is designed to determine position and orientation of camera devices builded with inertial and absolute measurement units such as GPS and IMU. It is designed to consider the multiple sensor signals provided by the device assembly and to cross them in order to obtain the best positions and orientations of the camera in time and in three-dimensional space.
+The _libcsps_ library, for crossed signal positioning system library, is designed to determine position and orientation of camera devices builded with inertial and absolute measurement units such as GPS and IMU. It is designed to consider the multiple sensor signals provided by the device assembly and to cross them in order to obtain the best positions and orientations of the camera in time and in three-dimensional space.
 
 ## Presentation
 
-The libcsps is designed to able to consider wide number of device assembly and to be easely adaptable for new situations. The following page gives an overview of device assembly that can be considered through the CSPS library : 
+The _libcsps_ is designed to able to consider wide number of device assembly and to be easely adaptable for new situations. The following page gives an overview of device assembly that can be considered through the CSPS library : 
 
 * [CSPS device assembly](CSPS device assembly)
 
@@ -42,21 +42,17 @@ The goal of CSPS library is to locates camera or device assembly in time and spa
 
 * [CSPS topology](CSPS topology)
 
-The release 0.1 (v0.1) has to be considered as an early working version of the CSPS. This library is called to become much more complex and many things have to be developed.
-
 ## Development
 
-The libcsps current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _libcsps_ current release is 0.2 (v0.2). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
-The libcsps comes with the following dependencies : 
+The _libcsps_ comes with the following provided sub-modules : 
 
-* __libinter 0.2 (v0.2)__ <[github repository](https://github.com/FoxelSA/libinter/tree/v0.2)> (provided as sub-module)
+* __libinter 0.2 (v0.2)__ <[github repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
 
-Documentation is build using doxygen : 
-
-* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
+Documentation is build using doxygen.
 
 ## Compilation
 
@@ -64,10 +60,11 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/libcsps.git --recursive
     $ cd libcsps
+    $ git checkout v0.2
 
 To build the binaries using make, use the command : 
 
-    $ make clean && make all
+    $ make clean && make
 
 To install or uninstall the binaries on the local computer, use the command : 
 
