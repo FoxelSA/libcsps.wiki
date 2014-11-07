@@ -4,11 +4,11 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
-Document : [Home page for release 0.2 (v0.2)](Home_beta 0.2) <br>
+* [Home page for release 0.2 (v0.2)](Home_beta 0.2)
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
-Document : [Home page for release 0.1 (v0.1)](Home) <br>
+* [Home page for release 0.1 (v0.1)](Home)
 Document : Device assembly <br>
 Document : CSPS topology <br>
 Document : CSPS devices <br>
