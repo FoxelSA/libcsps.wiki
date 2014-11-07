@@ -9,21 +9,20 @@ This page gives access to development history. It gives the added features accor
 **Beta 0.1 - Release 0.1 (v0.1)**
 
 * [Home page for release 0.1 (v0.1)](Home)
-Document : Device assembly <br>
-Document : CSPS topology <br>
-Document : CSPS devices <br>
-Document : CSPS streams <br>
-Document : CSPS constraints <br>
-Document : CSPS architecture <br>
-Addition : Module imu-mod-AACEX <br>
-Addition : Module imu-mod-IFICR <br>
-Addition : Module imu-mod-IOBMA <br>
-Addition : Module imu-mod-IFETI <br>
-Addition : Module imu-mod-IOISA <br>
-Addition : Module imu-mod-ISRAD <br>
-Addition : Module imu-mod-SGNDN <br>
-Addition : Module imu-mod-SGSFR <br>
-Addition : Module gps-mod-SGNQF <br>
-Addition : Module cam-mod-DSIDE <br>
-Addition : Module imu-mod-DSIDE <br>
-Addition : Module gps-mod-DSIDE
+* [CSPS device assembly](CSPS device assembly)
+* [CSPS architecture](CSPS architecture)
+* [CSPS constraints](CSPS constraints)
+* [CSPS streams](CSPS streams) 
+* [CSPS topology](CSPS topology)
+* [Module : cam-mod-DSIDE](Module cam-mod-DSIDE)
+* [Module : imu-mod-DSIDE](Module imu-mod-DSIDE)
+* [Module : gps-mod-DSIDE](Module gps-mod-DSIDE)
+* [Module : gps-mod-SGNQF](Module gps-mod-SGNQF)
+* [Module : imu-mod-IFETI](Module imu-mod-IFETI)
+* [Module : imu-mod-IOISA](Module imu-mod-IOISA)
+* [Module : imu-mod-ISRAD](Module imu-mod-ISRAD)
+* [Module : imu-mod-SGNDN](Module imu-mod-SGNDN)
+* [Module : imu-mod-SGSFR](Module imu-mod-SGSFR)
+* [Module : imu-mod-AACEX](Module imu-mod-AACEX)
+* [Module : imu-mod-IFICR](Module imu-mod-IFICR)
+* [Module : imu-mod-IOBMA](Module imu-mod-IOBMA)
