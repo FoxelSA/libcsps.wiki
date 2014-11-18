@@ -1,25 +1,25 @@
 <br>
 &nbsp; [Home](Home)
 
-&nbsp; Presentation : device assembly
+&nbsp; Section : device assembly
 
  * [CSPS device assembly](CSPS device assembly)
 
-&nbsp; Presentation : architecture
+&nbsp; Section : architecture
 
  * [CSPS architecture](CSPS architecture)
 
-&nbsp; Presentation : constraints
+&nbsp; Section : constraints
 
  * [CSPS constraints](CSPS constraints)
 
-&nbsp; Presentation : extraction modules
+&nbsp; Section : extraction modules
 
  * [Module : cam-mod-DSIDE](Module cam-mod-DSIDE) <br>
  * [Module : imu-mod-DSIDE](Module imu-mod-DSIDE) <br>
  * [Module : gps-mod-DSIDE](Module gps-mod-DSIDE)
 
-&nbsp; Presentation : stream modules
+&nbsp; Section : stream modules
 
  * [Module : gps-mod-SGNQF](Module gps-mod-SGNQF) <br>
  * [Module : imu-mod-IFETI](Module imu-mod-IFETI) <br>
@@ -31,11 +31,11 @@
  * [Module : imu-mod-IFICR](Module imu-mod-IFICR) <br>
  * [Module : imu-mod-IOBMA](Module imu-mod-IOBMA)
 
-&nbsp; Presentation : streams
+&nbsp; Section : streams
 
  * [CSPS streams](CSPS streams) 
 
-&nbsp; Presentation : topology
+&nbsp; Section : topology
 
  * [CSPS topology](CSPS topology)
 
