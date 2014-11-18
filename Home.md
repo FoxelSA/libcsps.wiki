@@ -1,4 +1,4 @@
-## Overview - libcsps 0.1 (v0.1)
+## Overview - libcsps 0.1
 
 The _libcsps_ library, for crossed signal positioning system library, is designed to determine position and orientation of camera devices builded with inertial and absolute measurement units such as GPS and IMU. It is designed to consider the multiple sensor signals provided by the device assembly and to cross them in order to obtain the best positions and orientations of the camera in time and in three-dimensional space.
 
@@ -52,9 +52,9 @@ The _libcsps_ current release is 0.1 (v0.1). The master branch contains the curr
 
 The _libcsps_ comes with the following provided sub-modules : 
 
-* __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
+* __libinter 0.2__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
 
-Documentation is build using doxygen.
+Documentation is built using doxygen.
 
 ## Compilation
 
