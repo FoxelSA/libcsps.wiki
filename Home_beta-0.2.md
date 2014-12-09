@@ -50,7 +50,7 @@ The _libcsps_ current release is 0.2 (v0.2). The master branch contains the curr
 
 The _libcsps_ comes with the following provided sub-modules : 
 
-* __libinter 0.2__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
+* __libinter beta 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter)>
 
 Documentation is built using doxygen.
 
@@ -62,17 +62,23 @@ To clone the repository, use the command :
     $ cd libcsps
     $ git checkout v0.2
 
-To build the binaries using make, use the command : 
+To build sub-modules and binaries with make, use the command : 
 
-    $ make clean && make
+    $ make clean-all && make [OPENMP=false]
 
-To install or uninstall the binaries on the local computer, use the command : 
+To rebuild the binaries without rebuilding sub-modules : 
 
-    # make install
-    # make uninstall
+    $ make clean && make build [OPENMP=false]
+
+To rebuild sub-modules only, use the command : 
+
+    $ make clean-modules && make modules [OPENMP=false]
 
 To generate the documentation, use the command : 
 
-    $ make documentation
+    $ make clean-documentation && make documentation
 
-When documentation is generated, the previous one is preliminary removed.
+To install or uninstall the binaries on the local computer, use the commands : 
+
+    # make install
+    # make uninstall
