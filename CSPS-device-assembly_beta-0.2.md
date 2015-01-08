@@ -14,7 +14,7 @@ The GPS reciever is at center-top of the assembly when the IMU is just above. Th
 
 ## NC353L-369-IMU-GPS
 
-The [NC353L-369-IMU-GPS](http://www3.elphel.com/nc353l-369-imu-gps) camera is a single sensor camera that is provided with a GPS reciever and an inertial measurement unit. The IMU is attached to the camera as illustrated in the following image _(copyright (c) Elphel, Inc. under CC BY-SA 3.0)_ : 
+The [NC353L-369-IMU-GPS](http://www3.elphel.com/nc353l-369-imu-gps) camera is a single sensor camera that is provided with a GPS reciever and an inertial measurement unit. The inertial unit is attached to the camera as illustrated in the following image _(copyright (c) Elphel, Inc. under CC BY-SA 3.0)_ : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/devices/nc353l-369-imu-gps-model.jpg?raw=true" width="384"> 
