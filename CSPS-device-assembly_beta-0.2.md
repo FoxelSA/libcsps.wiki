@@ -20,4 +20,4 @@ The [NC353L-369-IMU-GPS](http://www3.elphel.com/nc353l-369-imu-gps) camera is a 
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/devices/nc353l-369-imu-gps-model.jpg?raw=true" width="384"> 
 </p>
 
-The GPS reciever is plugged in the camera connectors provided camera position over time.
+The GPS reciever is plugged to the camera through serial connector providing camera position over time.
