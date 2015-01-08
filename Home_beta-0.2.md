@@ -50,7 +50,7 @@ The _libcsps_ current release is 0.2 (v0.2). The master branch contains the curr
 
 The _libcsps_ comes with the following provided sub-modules : 
 
-* __libinter beta 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter)>
+* __libinter v0.2.1__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2.1)>
 
 Documentation is built using doxygen.
 
