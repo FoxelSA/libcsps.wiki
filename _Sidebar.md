@@ -35,9 +35,9 @@
 
  * [CSPS topology](CSPS topology)
 
-&nbsp; Section : queries
+&nbsp; Section : query interface
 
- * [CSPS queries](CSPS queries)
+ * [CSPS query interface](CSPS query interface)
 
 &nbsp; Development : logs
 
