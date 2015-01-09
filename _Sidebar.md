@@ -9,9 +9,9 @@
 
  * [CSPS architecture](CSPS architecture)
 
-&nbsp; Section : constraints
+&nbsp; Section : streams
 
- * [CSPS constraints](CSPS constraints)
+ * [CSPS streams](CSPS streams) 
 
 &nbsp; Section : extraction modules
 
@@ -31,13 +31,13 @@
  * [Module : imu-mod-IFICR](Module imu-mod-IFICR) <br>
  * [Module : imu-mod-IOBMA](Module imu-mod-IOBMA)
 
-&nbsp; Section : streams
-
- * [CSPS streams](CSPS streams) 
-
 &nbsp; Section : topology
 
  * [CSPS topology](CSPS topology)
+
+&nbsp; Section : queries
+
+ * [CSPS queries](CSPS queries)
 
 &nbsp; Development : logs
 
