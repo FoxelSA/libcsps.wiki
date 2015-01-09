@@ -8,7 +8,14 @@ Taking into account that client software have to perform a large number of query
 
 ```c
 /* Query structure creation */
-lp_Geopos_t Query = lp_query_position_read( "/some/path/", "gps", "ls20031", "mod-SGNQF" );
+lp_Geopos_t Query = lp_query_position_read( 
+
+    "/some/path/", 
+    "gps", 
+    "ls20031", 
+    "mod-SGNQF" 
+
+);
 
 /* Perform a query on position */
 lp_query_position( & Query, 1400684250lu );
@@ -17,7 +24,13 @@ lp_query_position( & Query, 1400684250lu );
 if ( Query.qrStatus == LP_TRUE ) {
 
     /* Display queried position */
-    printf( "Position : %f, %f, %f\n", Query.qrLatitude, Query.qrLongitude, Query.qrAltitude );
+    printf( "Position : %f, %f, %f\n", 
+
+        Query.qrLatitude,
+        Query.qrLongitude,
+        Query.qrAltitude 
+
+    );
 
 } else {
 
