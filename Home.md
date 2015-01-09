@@ -40,7 +40,7 @@ The goal of CSPS library is to locates camera or device assembly in time and spa
 
 As data are processed throught a topology, the library provides tools for queries on the results of the CSPS processing. The following page gives a presentation of the query interface : 
 
-* [CSPS queries](CSPS queries)
+* [CSPS query interface](CSPS query interface)
 
 ## Development
 
