@@ -25,3 +25,17 @@ The stream modules can consider specific streams to process them and, by this wa
 The _libcsps_ provides also an interface for query in order to easely ask the camera position and orientation, typically on the basis of a time value. This interface consists simply in functions that answer the desired information asked by the client software.
 
 The usual query consist in a three components and a nine components vectors that store respectively camera position and orientation at a given time provieded by the client.
+
+## Storage structure
+
+Because CSPS processing consists in data processing, it needs a directory structure in which stream content are dumped and where device-specific logs are fetch. The less indented directory of this simple structure is always ask by the library features to perform their task, its content being standardized : 
+
+    csps-main                     Structure main directory
+    |__ devices                   Device-specific logs directory
+        |___ eyesis4pi            Eyesis4Pi specific logs directory
+             :... fpga-log.bin    Eyesis4Pi logs-file
+    |__ streams                   CSPS streams directory
+        :... stream.bin           Stream files
+        : 
+        :... stream.bin           Stream files
+
