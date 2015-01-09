@@ -45,4 +45,4 @@ for time direction integration and :
 
 &nbsp;&nbsp;&nbsp;&nbsp;u&ordf;(i) - u&ordf;(i-1) = h(i) &#402;(**&omega;**(i),**u**(i),t(i))
 
-for integration against time flow. In the previous relation, _a_ = _x_, _y_, _z_ and h(i) designate the time step value for time _i_.
+for integration against time flow. In the previous relation, _a_ = _x_, _y_, _z_ and h(i) designate the time step value for range [_i_,i+1] and [_i-1_,_i_].
