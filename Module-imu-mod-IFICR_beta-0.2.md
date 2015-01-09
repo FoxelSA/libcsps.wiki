@@ -1,16 +1,12 @@
 ## Overview
 
-This module is designed to perform a manual rotation, meaning using user defined angles, to the initial conditions on camera frame. This module is integrated into the CSPS in order to be able to perform manual or partially manual initial alignement of the camera frame. This can be necessary when IMU earth self-alignement is not possible or only partially.
+This module is designed to perform a manual rotation, meaning using user defined angles, on the provided camera attached frame initial conditions. This module is integrated into the CSPS in order to be able to perform manual or partially manual initial alignement of the camera frame. This can be necessary when IMU earth self-alignement is not possible or only partially.
 
 ## Module nomenclature
 
-The module waits the camera frame initial conditions through three physical streams that store the components of the three vectors defining the initial conditions. The nomenclature of the module is illustrated on the following image : 
+The module waits the camera frame initial conditions through three physical streams that store the components of the three vectors defining the initial conditions.
 
-<p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/modules/imu-mod-IFICR.png?raw=true" width="192"> 
-</p>
-
-Using angles defined through the IMU sensor configuration, the module initiates three physical streams that store the components of the three rotated frame vectors.
+Using the user-defined angles, the module initiates three physical streams that store the components of the three rotated frame vectors. Initial conditions components are stored twice to give initial and final timestamps on which they apply.
 
 ## Module interface
 
@@ -34,4 +30,4 @@ The three input streams are attached as well as the three output ones.
 
 ## Module operation
 
-The module considers the three angles provided by the device configuration and apply successively the three fundamental rotations around **z**, **y** and **x** axis of the referential, in this specific order.
+The module considers the three provided angles and perform successively the three fundamental rotations around **z**, **y** and **x** axis of the referential, in this specific order.
