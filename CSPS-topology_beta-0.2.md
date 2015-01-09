@@ -30,7 +30,7 @@ The stream modules have to consider input streams and a typical call is illustra
         mod-IOISA
     end
 
-As extraction module call, the module name is given just after _module_ keyword. Then a list of device tag is given according to module expectations. The modules names that initiated stream considered as input is then provided.
+As extraction module call, the module name is given just after _module_ keyword. Then a list of device tag is given according to module expectations. The modules names that initiated stream considered as input are then provided.
 
 ## Topology example
 
