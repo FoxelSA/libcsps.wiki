@@ -39,3 +39,4 @@ Because CSPS processing consists in data processing, it needs a directory struct
         : 
         :... stream.bin           Stream files
 
+A non-standard directory structure is the first thing to check if a library feature fail to perform its task.
