@@ -4,11 +4,7 @@ This module computes the initial camera frame orientation on the base of the GPS
 
 ## Module nomenclature
 
-The module waits a physical stream that contains the geopositions provided by the considered GPS reciever. The following image shows the module nomencalture : 
-
-<p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/modules/imu-mod-IOBMA.png?raw=true" width="192"> 
-</p>
+The module waits a physical stream that contains the geopositions provided by the considered GPS reciever.
 
 The module initiates three physical streams that contain each the three components of the three unit vectors that are used as camera frame initial conditions for time integration. The three streams contain only two elements each that stores the initial conditions twice in order to give the initial and final timestamp that defines initial conditions time range.
 
