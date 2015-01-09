@@ -26,3 +26,5 @@ This extraction module has to know the considered camera device in order to call
 
 * [Elphel Eyesis4Pi](http://www3.elphel.com/eyesis-4pi)
 * [Elphel NC353L-369-IMU-GPS](http://www3.elphel.com/nc353l-369-imu-gps)
+
+For now, only Elphel camera devices are considered, but any device assembly that ensure measures synchronization can be easely implemented in the library.
