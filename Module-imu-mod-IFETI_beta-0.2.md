@@ -6,7 +6,7 @@ This module is in charge of camera attached orientation frame time integration u
 
 This stream module waits four physical streams as input. Three physical streams have to carry the three unit vectors three dimensional components that are considered as initial conditions. The last physical stream have to carry IMU angular velocities.
 
-Three physical streams are initiated by the module. Each one stores the three components of one unit vectors integrated over time of the camera attached frame. The synchronization component of the three output streams is identical to the input IMU angular velocities component.
+Three physical streams are initiated by the module. Each one stores the three components of one unit vectors integrated over time of the camera attached frame. The synchronization component of the three output streams is identical to the input stream synchronization component.
 
 ## Module interface
 
