@@ -38,6 +38,10 @@ The goal of CSPS library is to locates camera or device assembly in time and spa
 
 * [CSPS topology](CSPS topology_beta 0.2)
 
+As data are processed throught a topology, the library provides tools for queries on the results of the CSPS processing. The following page gives a presentation of the query interface : 
+
+* [CSPS queries](CSPS queries_beta 0.2)
+
 ## Development
 
 The _libcsps_ current release is 0.2 (v0.2). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
