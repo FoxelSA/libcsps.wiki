@@ -4,13 +4,7 @@ Every camera record, i.e. each camera image capture, is assumed to be logged wit
 
 ## Module nomenclature
 
-This extraction module is device-specific and waits logs coming from camera devices. The module nomenclature is summarized in the following image : 
-
-<p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/modules/cam-mod-DSIDE.png?raw=true" width="192"> 
-</p>
-
-The output stream is an integer unitary stream that stores the camera records timestamps.
+This extraction module is device-specific and waits logs coming from camera devices. The output stream is an integer unitary stream that stores the camera records timestamps.
 
 ## Module interface
 
