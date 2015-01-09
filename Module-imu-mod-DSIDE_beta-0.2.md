@@ -6,7 +6,7 @@ This extraction module has to read and extract data from inertial measurement un
 
 The input stream of this extraction module is device-specific. The output streams consist in two physical streams. One of the physical stream carry the IMU translational accelerations when the second carry the gyroscopic angular velocities.
 
-The three components of the translational acceleration are provided in meters per square seconds. The angular velocity components coming from gyroscope are expressed in radians per seconds.
+The three components of the translational acceleration are provided metre per second squared. The three components of the angular velocity coming from gyroscope are expressed in radian per second.
 
 ## Module interface
 
