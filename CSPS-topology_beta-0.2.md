@@ -48,20 +48,6 @@ An example of a simple CSPS topology is provided here. It considers three device
         block 1024
     end
 
-    device imu 
-        model ADIS16375 
-        tag adis16375 
-        block 1024
-        downsampling-frequency 60
-        initial-conditions-x-rotation +0.0
-        initial-conditions-y-rotation +0.0
-        initial-conditions-z-rotation -1.57079632679489655800
-        inertial-still-ranges-maximum 256
-        inertial-still-ranges-minimal-length 32
-        inertial-still-ranges-gyroscope-threshold 0.05
-        inertial-still-ranges-acceleration-threshold 0.50
-    end
-
     module cam-mod-DSIDE 
         eyesis4pi 
     end
@@ -75,44 +61,7 @@ An example of a simple CSPS topology is provided here. It considers three device
         mod-DSIDE
     end
 
-    module imu-mod-DSIDE 
-        adis16375 
-    end
-
-    module imu-mod-SGSFR 
-        adis16375
-        mod-DSIDE
-    end
-
-    module imu-mod-SGNDN 
-        adis16375 
-        mod-SGSFR
-    end
-
-    module imu-mod-ISRAD
-        adis16375 
-        mod-SGSFR
-    end
-
-    module imu-mod-IOISA
-        adis16375
-        mod-DSIDE 
-        mod-ISRAD 
-    end
-
-    module imu-mod-IFETI
-        adis16375 
-        mod-SGNDN 
-        mod-IOISA
-    end
-
-    module imu-mod-AACEX 
-        adis16375 
-        mod-SGNDN
-        mod-IFETI 
-    end
-
-The devices are initially declared with their specific options. Then the extraction modules are called for the camera and the gps reciever. After that, the _gps-mod-SGNQF_ GPS related module is called and is responsible of GPS measure filtering. Then the IMU is treated using all mentionned modules to achieve inertial frame integration and acceleration extraction.
+The devices are initially declared with their specific options. Then the extraction module is called for the camera and the gps reciever. After that, the _gps-mod-SGNQF_ GPS related module is called at end of the example topology.
 
 ## Topology results
 
