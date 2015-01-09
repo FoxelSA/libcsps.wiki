@@ -12,26 +12,26 @@ The library is developed under simplicity constraint. The following page gives t
 
 * [CSPS architecture](CSPS architecture_beta 0.2)
 
-As modules are the nodes of the CSPS topology, the streams are the links between the them, realizing the desired processing topology. The following page gives a presentation of streams considered in the CSPS : 
+As modules are the nodes of the CSPS topology, the streams are the links between them. Both form the CSPS processing topology. The following page gives a presentation of streams considered in the CSPS : 
 
 * [CSPS streams](CSPS streams_beta 0.2) 
 
-The CSPS modules are the nodes of the process realized by the library. Two major types of module are defined. The first type are extraction modules. They have the responsibility to extract the data from the different devices in their device-related format and to initiate streams that carry the raw extracted data. The following pages give a presentation of each implemented extraction modules :
+Two types of module are defined. The first type are extraction modules. They have the responsibility to extract the data from the different devices in their device-related format and to initiate streams that carry the raw extracted data. The following pages give a presentation of each implemented extraction modules :
 
-* [Module : cam-mod-DSIDE](Module cam-mod-DSIDE_beta 0.2) <br>
-* [Module : imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.2) <br>
+* [Module : cam-mod-DSIDE](Module cam-mod-DSIDE_beta 0.2)
+* [Module : imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.2)
 * [Module : gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.2)
 
 The second type are stream modules. Their role is to consider streams as input to perform a specific and well idenfied task and to provide the results as output stream. Those stream modules are the core of the processing realized by the CSPS library. The following pages give a presentation of the stream modules : 
 
-* [Module : gps-mod-SGNQF](Module gps-mod-SGNQF) <br>
-* [Module : imu-mod-IFETI](Module imu-mod-IFETI) <br>
-* [Module : imu-mod-IOISA](Module imu-mod-IOISA) <br>
-* [Module : imu-mod-ISRAD](Module imu-mod-ISRAD) <br>
-* [Module : imu-mod-SGNDN](Module imu-mod-SGNDN) <br>
-* [Module : imu-mod-SGSFR](Module imu-mod-SGSFR) <br>
-* [Module : imu-mod-AACEX](Module imu-mod-AACEX) <br>
-* [Module : imu-mod-IFICR](Module imu-mod-IFICR) <br>
+* [Module : gps-mod-SGNQF](Module gps-mod-SGNQF)
+* [Module : imu-mod-IFETI](Module imu-mod-IFETI)
+* [Module : imu-mod-IOISA](Module imu-mod-IOISA)
+* [Module : imu-mod-ISRAD](Module imu-mod-ISRAD)
+* [Module : imu-mod-SGNDN](Module imu-mod-SGNDN)
+* [Module : imu-mod-SGSFR](Module imu-mod-SGSFR)
+* [Module : imu-mod-AACEX](Module imu-mod-AACEX)
+* [Module : imu-mod-IFICR](Module imu-mod-IFICR)
 * [Module : imu-mod-IOBMA](Module imu-mod-IOBMA)
 
 The goal of CSPS library is to locates camera or device assembly in time and space in terms of positions and orientations using the differents provided physical sensors. This is performed using CSPS modules in a specific way that is described by the processing topology. The following page presents how topology is set : 
