@@ -6,7 +6,7 @@ This GPS related stream module is devoted to positioning measures filtering usin
 
 This stream module waits a physical stream and an integer unitary stream as input that stores geopositions and measures quality. Typically, this module is used just after GPS data extraction in order to remove bad measures due to satellite loss caused by objets, buildings or tunnels. 
 
-A physical stream and an integer unitary stream are given as module output. The output physical stream has to carry filtered geopositions when the unitary stream has to contains the compacted informations on measures quality of the filtered measures. The quality informations of kept GPS measures are preserved for subsequent modules.
+A physical stream and an integer unitary stream are given as module output. The output physical stream has to carry filtered geopositions when the unitary stream has to contains the compacted information on measures quality of the filtered measures. The quality informations of kept GPS measures are preserved for subsequent modules.
 
 ## Module interface
 
