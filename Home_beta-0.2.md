@@ -8,7 +8,7 @@ The _libcsps_ is designed to able to consider wide number of device assembly and
 
 * [CSPS device assembly](CSPS device assembly_beta 0.2)
 
-The library is developed under simplicity constraint. The following page gives the architecture around which development of the library is conducted. It also gives keys to understand library : 
+The library is developed under simplicity constraint. The following page gives the architecture around which development of the library is conducted : 
 
 * [CSPS architecture](CSPS architecture_beta 0.2)
 
