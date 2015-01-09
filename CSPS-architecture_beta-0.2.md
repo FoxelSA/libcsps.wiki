@@ -4,6 +4,8 @@ The _libcsps_ is designed to be easy to enhance without having to go deep into t
 
 Streams are initiated through extraction modules, that are specific to a given type of physical device, and provided to the stream modules in order to process them. The stream modules can consider those streams to perform specific computation according to desired results. Modules are the nodes of the processing, the streams being the links between them.
 
+As processing is performed, queries can be made on results carried by the streams through a query interface.
+
 ## Modules architecture
 
 The _libcsps_ modules have a common generic nomenclature. A module recieve streams as input and export its results into output streams. A module can recieve more than one stream as input that are related to different physical or virtual devices and can initiate more that one stream to carry its results.
