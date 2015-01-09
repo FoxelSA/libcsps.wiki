@@ -4,13 +4,9 @@ This module operates a IMU signal noise reduction algorithm. This module allows 
 
 ## Module nomenclature
 
-The module waits two physical streams that stores IMU sensor gyroscopic velocities and translational accelerations that have to be denoised. This image gives an overview of the module nomenclature : 
+The module waits two physical streams that stores IMU sensor gyroscopic velocities and translational accelerations that have to be denoised.
 
-<p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/modules/imu-mod-SGNDN.png?raw=true" width="192"> 
-</p>
-
-After noise reduction, the module generates two physical streams that store the denoised gyroscopic and acceleration signals. The output signals are provided with the same sampling rate and length.
+After noise reduction, the module generates two physical streams that store the denoised gyroscopic and acceleration values. The output streams are provided with the same sampling rate and length as the input streams.
 
 ## Module interface
 
