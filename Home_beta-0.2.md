@@ -36,7 +36,7 @@ The second type are stream modules. Their role is to consider streams as input t
 
 The goal of CSPS library is to locates camera or device assembly in time and space in terms of positions and orientations using the differents provided physical sensors. This is performed using CSPS modules in a specific way that is described by the processing topology. The following page presents how topology is set : 
 
-* [CSPS topology](CSPS topology)
+* [CSPS topology](CSPS topology_beta 0.2)
 
 ## Development
 
