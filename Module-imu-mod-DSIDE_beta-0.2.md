@@ -27,6 +27,8 @@ The two output streams are attached.
 
 ## Module operation
 
-The IMU extraction module has to know the input provided device type in order to call the specific extraction sub-module. Currently, the IMU extraction module is able to handle the following devices : 
+The IMU extraction module has to know the provided source device type in order to call the specific extraction sub-module. Currently, the IMU extraction module is able to handle the following devices : 
 
 * [ADIS16375 sensor](http://www.analog.com/en/mems-sensors/mems-inertial-measurement-units/adis16375/products/product.html)
+
+Any IMU sensor that provides both translational acceleration and angular velocities can be implemented in the library.
