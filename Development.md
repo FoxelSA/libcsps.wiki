@@ -9,6 +9,7 @@ This page gives access to development history. It gives the added features docum
 * [CSPS architecture](CSPS architecture_beta 0.2)
 * [CSPS streams](CSPS streams_beta 0.2) 
 * [CSPS topology](CSPS topology_beta 0.2)
+* [CSPS queries][CSPS queries_beta 0.2)
 * [Module : cam-mod-DSIDE](Module cam-mod-DSIDE_beta 0.2)
 * [Module : imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.2)
 * [Module : gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.2)
