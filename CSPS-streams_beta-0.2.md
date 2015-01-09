@@ -4,7 +4,7 @@ The concept of streams is a the central point of CSPS library realizing the link
 
 ## CSPS streams
 
-Streams are vectors of unidimensional array of the same length that are called stream components and that stores physical quantities or information related to time. Each stream have to carry a component that stores the timestamp related to the quantities stored in the other components. This section gives the detail available streams in the CSPS library.
+Streams are vectors of unidimensional array of the same length that are called stream components and that stores physical quantities or information related to time. Each stream have to carry a component that stores the timestamp related to the quantities stored in the other components.
 
 ### Physical stream
 
