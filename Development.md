@@ -7,6 +7,9 @@ This page gives access to development history. It gives the added features docum
 * [Home page for release 0.2 (v0.2)](Home_beta 0.2)
 * [CSPS device assembly](CSPS device assembly_beta 0.2)
 * [CSPS architecture](CSPS architecture_beta 0.2)
+* [Module : cam-mod-DSIDE](Module cam-mod-DSIDE_beta 0.2)
+* [Module : imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.2)
+* [Module : gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.2)
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
