@@ -23,7 +23,7 @@ and the stream output interface is :
     stream( Physical | IMU ) Gyroscope velocities
     stream( Physical | IMU ) Translational accelerations
 
-The output streams are attached.
+The two output streams are attached.
 
 ## Module operation
 
