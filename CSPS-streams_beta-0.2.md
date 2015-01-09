@@ -18,7 +18,7 @@ The three _x_, _y_ and _z_ components of physical quantity carried by the stream
 
 ### Integer unitary stream
 
-Integer unitary streams are designed to carry single quantities that are time related. The component accompanying the synchronization component is able to store integer values such as timestamps or tags :
+Integer unitary streams are designed to carry single quantities that are time related. The component accompanying the synchronization component is able to store integer values such as timestamps, tags or information on measures :
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/streams/uni-stream.png?raw=true" width="192"> 
