@@ -4,7 +4,7 @@ Every camera record, i.e. each camera image capture, is assumed to be logged wit
 
 ## Module nomenclature
 
-This extraction module is device-specific and waits logs coming from camera devices. It is responsible for extracting timestamps used to tag the captured images in order to synchronize them with position and orientation devices measures. The integer unitary stream it initiates can carry the same timestamps than those carried by the synchronization component of the stream or be different. This is made so to ensure library scalability according to device assembly.
+This extraction module is device-specific and waits logs coming from camera devices. It is responsible of timestamps extraction used to tag the captured images in order to synchronize them with position and orientation device measures. The integer unitary stream it initiates can carry the same timestamps than those carried by the synchronization component of the stream or be different. This is made so to ensure library scalability according to device assembly.
 
 ## Module interface
 
