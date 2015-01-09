@@ -1,6 +1,6 @@
 ## Overview
 
-This IMU related module is designed to perform IMU initial earth self-alignment for camera attached frame. This self-alignment is then typically considered as initial conditions for camera attached frame integration over time. The alignment is performed considering the longest detected inertial still range in IMU sensor measures.
+This IMU related module is designed to perform IMU initial earth self-alignment for camera attached frame. This self-alignment is then typically considered as initial conditions for camera attached frame integration over time. The alignment is performed considering the longest detected inertial still range on IMU sensor measures.
 
 ## Module nomenclature
 
