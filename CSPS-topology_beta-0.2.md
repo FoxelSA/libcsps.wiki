@@ -12,7 +12,7 @@ Topology are given to CSPS library in a simple formated text file. First of all,
         block 1024
     end
 
-The _device_ keyword indicates device definition. The device type is then given, here with _cam_ parameter. The _model_ keyword precede camera model. To deal with ambiguities, devices are referenced with a tag. The next keyword are used to specify device parameters. In this example, the _block_ keyword gives the block size used for data importation buffer.
+The _device_ keyword indicates device definition. The device type is then given, here with _cam_ parameter. The _model_ keyword precede camera model. To deal with ambiguities, devices are referenced with a tag. The next keyword are used to specify device parameters. In this example, the _block_ keyword gives the buffer size used for data importation.
 
 For module link edition, initial streams are initiated through extraction modules. Those module are device specific and are called in the following form : 
 
