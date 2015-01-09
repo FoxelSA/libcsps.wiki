@@ -14,9 +14,9 @@ The library is developed under simplicity constraint. The following page gives t
 
 The CSPS modules are the nodes of the process realized by the library. Two major types of module are defined. The first type are extraction modules. They have the responsibility to extract the data from the different devices in their device-related format and to initiate streams that carry the raw extracted data. The following pages give a presentation of each implemented extraction modules :
 
-* [Module : cam-mod-DSIDE](Module cam-mod-DSIDE) <br>
-* [Module : imu-mod-DSIDE](Module imu-mod-DSIDE) <br>
-* [Module : gps-mod-DSIDE](Module gps-mod-DSIDE)
+* [Module : cam-mod-DSIDE](Module cam-mod-DSIDE_beta 0.2) <br>
+* [Module : imu-mod-DSIDE](Module imu-mod-DSIDE_beta 0.2) <br>
+* [Module : gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.2)
 
 The second type are stream modules. Their role is to consider streams as input to perform a specific and well idenfied task and to provide the results as output stream. Those stream modules are the core of the processing realized by the CSPS library. The following pages give a presentation of the stream modules : 
 
