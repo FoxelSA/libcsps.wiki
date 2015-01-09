@@ -24,7 +24,7 @@ Integer unitary streams are designed to carry single quantities that are time re
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/streams/uni-stream.png?raw=true" width="192"> 
 </p>
 
-It follows that both component are unsigned 64-bits binary registers. The component related to the synchronization one can stores more than one information on the 64-bits for a given timestamp.
+It follows that both component are unsigned 64-bits binary registers. The data component can stores more than one information on the 64-bits for a given timestamp of the synchronization component.
 
 ## Attached streams
 
