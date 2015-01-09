@@ -48,7 +48,11 @@ The _libcsps_ current release is 0.2 (v0.2). The master branch contains the curr
 
 ## Dependencies
 
-The _libcsps_ comes with the following provided sub-modules : 
+The _libcsps_ comes with the following package (Ubuntu 14.04 LTS) dependencies : 
+
+* __build-essential__
+
+and the following provided sub-modules : 
 
 * __libinter v0.2.1__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2.1)>
 
