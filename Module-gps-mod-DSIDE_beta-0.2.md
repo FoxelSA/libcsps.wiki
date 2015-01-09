@@ -1,16 +1,12 @@
 ## Overview
 
-This extraction module is in charge of extracting geographic information coming from GPS devices that are engaged in the CSPS topology.
+This extraction module is in charge of extracting geopositions coming from GPS recievers that are engaged in the CSPS processing topology.
 
 ## Module nomenclature
 
-The module input stream is device-specific. The output streams consist simply in a physical stream that stores geopositions and an integer unitary stream that contains information on GPS signal quality. The following image schematize the module nomenclature : 
+The module input stream is device-specific. The output streams consist simply in a physical stream that stores geopositions and an integer unitary stream that contains information on GPS signal quality.
 
-<p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/modules/gps-mod-DSIDE.png?raw=true" width="192"> 
-</p>
-
-The _x_ and _y_ component of the physical stream store respectively latitude and longitude in degrees. The _z_ component contains the height above mean sea level in meters. The integer unitary stream stores compacted information on measure reliability such as fix, satellite count and dilution of position.
+The _x_ and _y_ component of the physical stream store respectively latitude and longitude in degrees. The _z_ component contains the height above mean sea level in metres. The integer unitary stream stores compacted information on geoposition measures reliability such as fix, satellite count and dilution of position.
 
 ## Module interface
 
