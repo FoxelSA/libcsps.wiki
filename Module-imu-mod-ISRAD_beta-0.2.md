@@ -6,7 +6,7 @@ This module is designed for inertial still ranges detection. In other words, the
 
 The module waits two physical streams that carry gyroscopic velocities and translational accelerations.
 
-The module create an integer unitary streams that stores final timestamp of the successive detected inertial still ranges. The initial timestamp is retrieved using the synchronization component. The first value of the unitary stream is used to store a copy of the longest detected inertial still range.
+The module creates an integer unitary stream that stores final timestamp of the successive detected inertial still ranges. The initial timestamp is retrieved using the synchronization component. The first value of the unitary stream is used to store a copy of the longest detected inertial still range.
 
 ## Module interface
 
