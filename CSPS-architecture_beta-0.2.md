@@ -39,4 +39,4 @@ Because CSPS processing consists in data handling, it needs a directory structur
         : 
         :... stream.bin           Stream files
 
-A non-standard directory structure or a bad path to the main directory is the first thing to check if a library feature fails.
+A non-standard directory structure or a bad path to the main directory is the first thing to check if a library feature fails naming being the second major source of error.
