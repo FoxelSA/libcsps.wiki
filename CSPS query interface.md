@@ -2,7 +2,7 @@
 
 Because of the library architecture, results of the processing of a topology is necessarily stored in streams. The library provides then a way of accessing the data contained in the streams through a query interface. Moreover, the query interface allows to perform queries on values that are not necessarily on a time discretization node using cubic interpolation. It follows that any timestamp can be given to access data stored in a result stream.
 
-## Example
+## Query interface
 
 Taking into account that client software have to perform a large number of query on a specific result stream, the query interface operates in three steps : the first step consists in result stream openning and loading returing a structure that is then used for queries as a second step. The last step consists simply in structure release to unallocate memory. The following code gives an example of query interface usage : 
 
