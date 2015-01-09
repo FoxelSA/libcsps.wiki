@@ -32,6 +32,6 @@ The two first input streams are attached as well as the three output streams.
 
 The earth self-alignment procedure is based on detected inertial still ranges. It typically considers the longest detected range and compute the mean of the accelerations and angular velocities provided by the sensors, assuming only gravity and earth rate contribute to sensor measures.
 
-The alignment process starts by computing the rotation matrix that brings the **z** _= (0,0,1)_ vector on measured anti-gravity vector in order to have **z** aligned against gravity. The rotation matrix is then applied on the frame unit vectors.
+The alignment process starts by computing the rotation matrix that brings the **z** _= (0,0,1)_ vector on measured anti-gravity vector in order to have **z** aligned against gravity. The rotation matrix is then applied on the frame unit vectors **x** _= (1,0,0)_, **y** _= (0,1,0)_ and **z** _= (0,0,1)_.
 
 The mean angular velocity vector is them converted in the rotate frame using the previous rotation matrix. The second part of the alignment consists to determine the rotation around the **z** axis of the anti-gravity-aligned frame needed to bring the (**x**, **y**) projection of the mean angular velocity in the (**y**,**z**) plane of the previous frame
