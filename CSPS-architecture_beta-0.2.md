@@ -28,7 +28,7 @@ The usual query consist in a three components and a nine components vectors that
 
 ## Storage structure
 
-Because CSPS processing consists in data processing, it needs a directory structure in which stream content are dumped and where device-specific logs are fetch. The less indented directory of this simple structure is always ask by the library features to perform their task, its content being standardized : 
+Because CSPS processing consists in data handling, it needs a directory structure in which streams content are dumped and where device-specific logs are fetch. The less indented directory of this simple structure is always ask by the library features, its content being standardized as follows : 
 
     csps-main                     Structure main directory
     |__ devices                   Device-specific logs directory
@@ -39,4 +39,4 @@ Because CSPS processing consists in data processing, it needs a directory struct
         : 
         :... stream.bin           Stream files
 
-A non-standard directory structure is the first thing to check if a library feature fail to perform its task.
+A non-standard directory structure or a bad path to the main directory is the first thing to check if a library feature fails.
