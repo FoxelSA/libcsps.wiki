@@ -2,7 +2,7 @@
 
 The _libcsps_ is designed to be easy to enhance without having to go deep into the code. The overall architecture is based on the notion of streams coming from the different physical devices, that are engaged in the motion tracking process of the camera, and from virtual devices that realize signals crossing.
 
-The streams are initiated through extraction modules, that are specific to a given type of physical device, and provided to the stream modules in order to process them. The stream modules can consider those streams to perform specific computation according to desired results.
+Streams are initiated through extraction modules, that are specific to a given type of physical device, and provided to the stream modules in order to process them. The stream modules can consider those streams to perform specific computation according to desired results. Modules are the nodes of the processing, the streams being the links between them.
 
 ## Modules architecture
 
