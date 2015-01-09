@@ -4,7 +4,7 @@ Streams are the central concept of CSPS library and are managed through the othe
 
 ## Topology edition
 
-Topology are given to CSPS library in a simple formated text format. First of all, devices engaged in the topology have to be given befor editing links between modules. Considering a camera device, the definition line waited by the parser is as follow : 
+Topology are given to CSPS library in a simple formated text file. First of all, devices engaged in the topology have to be given befor editing links between modules. Considering a camera device, the definition line waited by the parser is as follow : 
 
     device cam 
         model EYESIS4PI 
