@@ -58,7 +58,7 @@ An example of a simple CSPS topology is provided here. It considers three device
     end
     
     module gps-mod-DSIDE
-        device         ls20031
+        device          ls20031
         block           1024
     end
     
