@@ -8,6 +8,11 @@ Taking into account that client software have to perform a large number of query
 
 Three type of queries can be performed using the library query interface : query on synchronization timestamps, queries on geopositions and queries on orientation. Depending on query type, additionnal methods are available to easely access query results stored in the query structure.
 
+### Query on synchronization
+
+
+
+
 ## Query example
 
 Considering a processed structure engaging a GPS reciever, the following code gives an example of query interface usage for earth-attached position : 
