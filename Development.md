@@ -2,7 +2,11 @@
 
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 
-**Beta 0.2 - Release 0.2 (master)**
+**Beta 0.3 - Release 0.3 (master)**
+
+* [CSPS topology](CSPS topology_beta 0.3)
+
+**Beta 0.2 - Release 0.2 (v0.2)**
 
 * [Home page for release 0.2 (v0.2)](Home)
 * [CSPS device assembly](CSPS device assembly)
