@@ -14,7 +14,7 @@ Considering a processed structure engaging a GPS reciever, the following code gi
 
 ```c
 /* Query structure creation */
-lp_Geopos_t Query = lp_query_position_read( 
+lp_Geopos_t Query = lp_query_position_create( 
 
     "/some/path/", 
     "ls20031", 
