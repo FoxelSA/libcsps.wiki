@@ -5,7 +5,7 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.3 - Release 0.3 (master)**
 
 * [CSPS topology](CSPS topology_beta 0.3)
-* [CSPS queries](CSPS queries_beta 0.3)
+* [CSPS query interface](CSPS query interface_beta 0.3)
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
@@ -14,7 +14,7 @@ This page gives access to development history. It gives the added features docum
 * [CSPS architecture](CSPS architecture)
 * [CSPS streams](CSPS streams) 
 * [CSPS topology](CSPS topology)
-* [CSPS queries](CSPS queries)
+* [CSPS query interface](CSPS query interface)
 * [Module : cam-mod-DSIDE](Module cam-mod-DSIDE)
 * [Module : imu-mod-DSIDE](Module imu-mod-DSIDE)
 * [Module : gps-mod-DSIDE](Module gps-mod-DSIDE)
