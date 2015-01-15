@@ -14,6 +14,7 @@ The query on synchronization consists in getting the master timestamp, used to n
 
 #### Query on position
 
+#### Query on orientation
 
 
 ## Query example
