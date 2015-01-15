@@ -1,0 +1,47 @@
+## Overview
+
+Because of the library architecture, results of the processing of a topology is necessarily stored in streams. The library provides then a way of accessing the data contained in the streams through a query interface. Moreover, the query interface allows to perform queries on values that are not necessarily on a time discretization node using cubic interpolation. It follows that any timestamp can be given to access data stored in a result stream.
+
+## Query interface
+
+Taking into account that client software have to perform a large number of query on a specific result stream, the query interface operates in three steps : the first step consists in result stream openning and loading returing a structure that is then used for queries as a second step. The last step consists simply in structure release to unallocate memory. The following code gives an example of query interface usage : 
+
+```c
+/* Query structure creation */
+lp_Geopos_t Query = lp_query_position_read( 
+
+    "/some/path/", 
+    "gps", 
+    "ls20031", 
+    "mod-SGNQF" 
+
+);
+
+/* Perform a query on position */
+lp_query_position( & Query, 1400684250lu );
+
+/* Check query results */
+if ( Query.qrStatus == LP_TRUE ) {
+
+    /* Display queried position */
+    printf( "Position : %f, %f, %f\n", 
+
+        Query.qrLatitude,
+        Query.qrLongitude,
+        Query.qrAltitude 
+
+    );
+
+} else {
+
+    /* The query on position failed */
+    printf( "Invalid stream or timestamp\n" );
+
+}
+
+/* Release query structure */
+lp_query_position_delete( & Query );
+
+```
+
+On this example, a single query is performed on position provided by the _mod-SGNQF_ module output stream related to a GPS device with tag _ls20031_. The query failure is simply detected through the value of the _qrStatus_ field of the query structure. Failure are essentially due to bad CSPS structure path or a timestamp outside of the data range. If the query structure is not released, memory leaks have to be expected.
