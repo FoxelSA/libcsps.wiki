@@ -71,4 +71,4 @@ lp_query_position_delete( & Query );
 
 ```
 
-On this example, a single query is performed on position provided by the _mod-SGNQF_ module output stream related to a GPS device with tag _ls20031_. The query failure is simply detected through the value of the _qrStatus_ field of the query structure. Failure are essentially due to bad CSPS structure path or a timestamp outside of the data range. If the query structure is not released, memory leaks have to be expected.
+On this example, two queries are performed on position provided by the _mod-SGNQF_ module output stream related to a GPS device with tag _ls20031_. The query failure is simply detected through the value of the _qrStatus_ field of the query structure in the first case or using query interface standard method. Failure are essentially due to bad CSPS structure path or a timestamp outside of the data range. If the query structure is not released, memory leaks have to be expected.
