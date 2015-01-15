@@ -40,7 +40,7 @@ if ( Query.qrStatus == LP_TRUE ) {
 } else {
 
     /* The query on position failed */
-    printf( "Invalid stream or timestamp\n" );
+    printf( "The query failed\n" );
 
 }
 
@@ -62,7 +62,7 @@ if ( lp_query_position_status( & Query ) == LP_TRUE ) {
 } else {
 
     /* The query on position failed */
-    printf( "Invalid stream or timestamp\n" );
+    printf( "The second query failed\n" );
 
 }
 
