@@ -8,7 +8,7 @@ Taking into account that client software have to perform a large number of query
 
 Three type of queries can be performed using the library query interface : query on synchronization timestamps, queries on geopositions and queries on orientation. Depending on query type, additionnal methods are available to easely access query results stored in the query structure.
 
-### Query on synchronization
+#### Query on synchronization
 
 The query on synchronization consists in getting the master timestamp, used to name the captured images, and the synchornization timestamp that ensure synchronization between all engaged devices in device assembly.
 
