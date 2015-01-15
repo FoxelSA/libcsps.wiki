@@ -17,7 +17,6 @@ Considering a processed structure engaging a GPS reciever, the following code gi
 lp_Geopos_t Query = lp_query_position_read( 
 
     "/some/path/", 
-    "gps", 
     "ls20031", 
     "mod-SGNQF" 
 
