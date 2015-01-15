@@ -4,7 +4,7 @@ Because of the library architecture, results of the processing of a topology is 
 
 ## Query interface
 
-Taking into account that client software have to perform a large number of query on a specific result stream, the query interface operates in three steps : the first step consists in result stream openning and loading returing a structure that is then used for queries as a second step. The last step consists simply in structure release to unallocate memory. The following code gives an example of query interface usage : 
+Taking into account that client software have to perform a large number of query on a specific result stream, the query interface operates in three steps : the first step consists in result stream openning and loading returning a structure that is then used for queries as a second step. The last step consists simply in structure release to unallocate memory. The following code gives an example of query interface usage : 
 
 ```c
 /* Query structure creation */
