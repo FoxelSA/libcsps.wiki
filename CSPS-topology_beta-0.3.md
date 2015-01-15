@@ -1,6 +1,6 @@
 ## Overview
 
-Streams are the central concept of CSPS library and are managed through the other central concept of modules. The CSPS topology translate the way streams are used to link modules and their related devices. This pages gives a presentation of topology edition standards as expected by the library parser.
+Streams and modules are the central concept of CSPS library. The CSPS topology translate the way streams are used to link modules and their related devices in order to produce the desired results. From this point of view, the topology is the front-end of the library. This pages gives a presentation of topology edition standards as expected by the library parser.
 
 ## Topology edition
 
@@ -8,60 +8,118 @@ Topology are given to CSPS library in a simple formated text file. First of all,
 
     device cam 
         model EYESIS4PI 
-        tag eyesis4pi
-        block 1024
+        tag   eyesis4pi
     end
 
-The _device_ keyword indicates device definition. The device type is then given, here with _cam_ parameter. The _model_ keyword precede camera model. To deal with ambiguities, devices are referenced with a tag. The next keyword are used to specify device parameters. In this example, the _block_ keyword gives the buffer size used for data importation.
+The _device_ keyword indicates device definition. The device type is then given, here with _cam_ parameter for camera devices. The _model_ keyword precede camera model that has to correspond to an implemented device. To deal with ambiguities, devices are referenced with a tag in the CSPS processing using the _tag_ keyword.
 
-For module link edition, initial streams are engaged through extraction modules. Those modules are device specific and are called in the following form : 
+For module links edition, initial streams are created through extraction modules. Those modules are device specific and are called in the following form : 
 
     module cam-mod-DSIDE 
-        eyesis4pi 
+        device eyesis4pi
+        block  1024
     end
 
-The _module_ keyword indicates a module call. The called module name has to be given as next parameter. Then, the device _tag_ of the considered device has to be given. Because this example shows extraction module call, input stream are implicitly known. 
+The _module_ keyword indicates a module call. The called module name has to be given as next parameter. Then, the device tag of the considered device has to be given using _device_ keyword. Then, module-specific parameters are set using their specific keyword, here _block_ for buffer size parameter. Because this example shows extraction module call, input stream are implicitly known. 
 
-The stream modules have to consider input streams and a typical call is illustrated here : 
+The stream modules have to consider input streams in addition to input devices. A typical call is illustrated here : 
 
-    module imu-mod-IFETI
-        adis16375 
-        mod-SGNDN 
-        mod-IOISA
+    module imu-mod-SGSFR
+        device          adis16375
+        module          mod-DSIDE
+        freq-in         2460
+        freq-out        60
     end
 
-As extraction module call, the module name is given just after _module_ keyword. Then a list of device tag is given according to module expectations. The modules names that initiated stream considered as input are then provided.
+As extraction module call, the module name is given just after _module_ keyword. Then a list of device tag is given according to module expectations using the _device_ keyword and in the order expected by the module. Only after device specification, input modules are specified using the _module_ keyword in the order expected by the module. Then specific keywords are used to specify module expected parameters. Here input and output frequency of signals are provided as parameters.
 
 ## Topology example
 
 An example of a simple CSPS topology is provided here. It considers three devices that are a camera, a GPS reciever and an IMU sensor. The topology example file content is given by : 
 
-    device cam 
-        model EYESIS4PI 
-        tag eyesis4pi
-        block 1024
+    device cam
+        model EYESIS4PI
+        tag   eyesis4pi
     end
-
-    device gps 
-        model LS20031   
-        tag ls20031   
-        block 1024
+    
+    device gps
+        model LS20031
+        tag   ls20031
     end
-
-    module cam-mod-DSIDE 
-        eyesis4pi 
+    
+    device imu
+        model ADIS16375
+        tag adis16375
     end
-
-    module gps-mod-DSIDE 
-        ls20031 
+    
+    module cam-mod-DSIDE
+        device          eyesis4pi
+        block           1024
     end
-
+    
+    module gps-mod-DSIDE
+        device         ls20031
+        block           1024
+    end
+    
+    module imu-mod-DSIDE
+        device          adis16375
+        block           1024
+    end
+    
     module gps-mod-SGNQF 
-        ls20031
-        mod-DSIDE
+        device          ls20031
+        module          mod-DSIDE
+    end
+    
+    module imu-mod-SGSFR
+        device          adis16375
+        module          mod-DSIDE
+        freq-in         2460
+        freq-out        60
+    end
+    
+    module imu-mod-SGNDN 
+        device          adis16375 
+        module          mod-SGSFR
+    end
+    
+    module imu-mod-ISRAD 
+        device          adis16375 
+        module          mod-SGSFR
+        maximum         256
+        minimum         32
+        trigger-gyro    0.05
+        trigger-accel   0.50
+    end
+    
+    module imu-mod-IOBMA
+        device          adis16375 
+        device          ls20031 
+        module          mod-SGNQF
+    end
+    
+    module imu-mod-IFICR
+        device          adis16375 
+        module          mod-IOBMA
+        x-angle         +0.0
+        y-angle         +0.0
+        z-angle         -1.57079632679489655800
+    end
+    
+    module imu-mod-IFETI
+        device          adis16375 
+        module          mod-SGNDN 
+        module          mod-IFICR
+    end
+    
+    module imu-mod-AACEX
+        device          adis16375
+        module          mod-SGNDN
+        module          mod-IFETI 
     end
 
-The devices are initially declared with their specific options. Then the extraction module is called for the camera and the gps reciever. After that, the _gps-mod-SGNQF_ GPS related module is called at end of the example topology.
+The devices are initially declared with their specific options. Then the extraction modules are called for the camera, GPS reciever and IMU sensor. The stream modules are then called in order to generate the desired results.
 
 ## Topology results
 
