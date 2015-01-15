@@ -14,8 +14,11 @@ The query on synchronization consists in getting the master timestamp, used to n
 
 #### Query on position
 
+The query on position answers the position of the device assembly according to WGS84 standard using a provided timestamp. In this case, interpolation is used to compute the data according to the provided timestamp.
+
 #### Query on orientation
 
+The query on orientation gives the orientation of the device assembly according to earth using a provided timestamp. Interpolation is used to provides the best approximation according to provided timestamp.
 
 ## Query example
 
