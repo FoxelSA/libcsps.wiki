@@ -45,6 +45,28 @@ if ( Query.qrStatus == LP_TRUE ) {
 
 }
 
+/* Perform a second query on position */
+lp_query_position( & Query, 1400684255lu );
+
+/* Check query results using standard method */
+if ( lp_query_position_status( & Query ) == LP_TRUE ) {
+
+    /* Display queried position */
+    printf( "Position : %f, %f, %f\n", 
+
+        Query.qrLatitude,
+        Query.qrLongitude,
+        Query.qrAltitude 
+
+    );
+
+} else {
+
+    /* The query on position failed */
+    printf( "Invalid stream or timestamp\n" );
+
+}
+
 /* Release query structure */
 lp_query_position_delete( & Query );
 
