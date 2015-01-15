@@ -23,7 +23,7 @@ lp_Geopos_t Query = lp_query_position_create(
 );
 
 /* Perform a query on position */
-lp_query_position( & Query, 1400684250lu );
+lp_query_position( & Query, lp_timestamp_compose( 1400684250lu, 0lu ) );
 
 /* Check query results */
 if ( Query.qrStatus == LP_TRUE ) {
@@ -45,7 +45,7 @@ if ( Query.qrStatus == LP_TRUE ) {
 }
 
 /* Perform a second query on position */
-lp_query_position( & Query, 1400684255lu );
+lp_query_position( & Query, lp_timestamp_compose( 1400684255lu, 0lu ) );
 
 /* Check query results using standard method */
 if ( lp_query_position_status( & Query ) == LP_TRUE ) {
@@ -71,4 +71,4 @@ lp_query_position_delete( & Query );
 
 ```
 
-On this example, two queries are performed on position provided by the _mod-SGNQF_ module output stream related to a GPS device with tag _ls20031_. The query failure is simply detected through the value of the _qrStatus_ field of the query structure in the first case or using query interface standard method. Failure are essentially due to bad CSPS structure path or a timestamp outside of the data range. If the query structure is not released, memory leaks have to be expected.
+On this example, two queries are performed on position provided by the _mod-SGNQF_ module output stream related to a GPS device with tag _ls20031_. The query failure is simply detected through the value of the _qrStatus_ field of the query structure in the first case and using query interface standard method in the second case. Failure are essentially due to bad CSPS structure path or a timestamp outside of the data range. If the query structure is not released, memory leaks have to be expected.
