@@ -4,7 +4,7 @@ Streams and modules are the central concept of CSPS library. The CSPS topology t
 
 ## Topology edition
 
-Topology are given to CSPS library in a simple formated text file. First of all, devices engaged in the topology have to be given befor editing links between modules. Considering a camera device, the definition line waited by the parser is as follow : 
+Topology are given to CSPS library in a simple formated text file. First of all, devices engaged in the topology have to be given before editing links between modules. Considering a camera device, the definition line waited by the parser is as follow : 
 
     device cam 
         model EYESIS4PI 
