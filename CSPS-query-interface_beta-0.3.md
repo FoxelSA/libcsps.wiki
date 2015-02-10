@@ -10,7 +10,7 @@ Several types of query can be performed using the library dedicated interface su
 
 #### Query on synchronization
 
-The query on synchronization consists in getting the master timestamp, used to name the captured images, and the synchornization timestamp that ensure synchronization between all engaged devices in device assembly and the image files. The query is based on the offset of the values in data stream.
+The query on synchronization consists in getting the master timestamp and the synchornization timestamp to ensure synchronization between all engaged devices in the device assembly and the image files named using the master timestamp. The query is based on the offset of the values in data stream or on a provided master timestamp.
 
 #### Query on position
 
