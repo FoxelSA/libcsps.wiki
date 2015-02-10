@@ -123,7 +123,7 @@ The devices are initially declared with their specific options. Then the extract
 
 ## Topology results
 
-The following image gives a three dimensional illustration of the results provided by the example topology. The earth-attached position are given in yellow when orientations are provided by the red-green-blue frame attached to each camera record : 
+The following image gives a three dimensional illustration of the results provided by the example topology. The earth-attached positions of camera capture are given in yellow when orientations are provided by the red-green-blue frame attached to each camera record : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/topology/topology-example.png?raw=true" width="512"> 
