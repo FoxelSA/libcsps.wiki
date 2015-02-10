@@ -20,6 +20,10 @@ The query on position answers the position of the device assembly according to W
 
 The query on orientation gives the orientation of the device assembly according to earth using a provided timestamp. Interpolation is used to provides the best approximation according to provided timestamp.
 
+#### Query on inertial still ranges
+
+The query on still range answers a boolean value that indicates if a camera pose, described by a synchronization timestamp, is contained in an automatically detected inertial still range.
+
 ## Query example
 
 Considering a processed structure engaging a GPS reciever, the following code gives an example of query interface usage for earth-attached position : 
