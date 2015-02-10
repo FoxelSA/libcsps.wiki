@@ -11,7 +11,7 @@ Topology are given to CSPS library in a simple formated text file. First of all,
         tag   eyesis4pi
     end
 
-The _device_ keyword indicates device definition. The device type is then given, here with _cam_ parameter for camera devices. The _model_ keyword precede camera model that has to correspond to an implemented device. To deal with ambiguities, devices are referenced with a tag in the CSPS processing using the _tag_ keyword.
+The _device_ keyword indicates device definition. The device type is then given, here with _cam_ parameter for camera devices. The _model_ keyword precede camera model that has to correspond to an implemented device. To deal with ambiguities, devices are referenced with a tag in the CSPS processing flow using the _tag_ keyword.
 
 For module links edition, initial streams are created through extraction modules. Those modules are device specific and are called in the following form : 
 
