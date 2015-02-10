@@ -63,16 +63,19 @@ if ( lp_query_position_state( & Query ) == LP_TRUE ) {
 
     }
 
+    /* Release query structure */
+    lp_query_position_delete( & Query );
+
 } else {
 
     /* Creation of query structure failed */
     printf( "The query structure creation failed\n" );
 
 }
-
-/* Release query structure */
-lp_query_position_delete( & Query );
-
 ```
 
-On this example, two queries are performed on position provided by the _mod-SGNQF_ module output stream related to a GPS device with tag _ls20031_. The query failure is simply detected through the value of the _qrStatus_ field of the query structure in the first case and using query interface standard method in the second case. Failure are essentially due to bad CSPS structure path or a timestamp outside of the data range. If the query structure is not released, memory leaks have to be expected.
+On this example, a query on position is made considering position results provided by the _mod-SGNQF_ module and related to a GPS device tagged by _ls20031_. The first condition tests if query structure is correctly created. The second condition tests if the performed query as succeed. Finally, the query structure is released. If the query structure is not released, memory leaks have to be expected.
+
+Failures on structure creation are essentially due to bad path specification or bad switches on module name and device tag. If query structure creation failed, the implemented query function always return a query failure status.
+
+Failures on query are essentially due to index or timestamp that are out of the range defined by the stream components.
