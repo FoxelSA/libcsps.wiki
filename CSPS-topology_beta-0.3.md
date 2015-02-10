@@ -126,7 +126,7 @@ The devices are initially declared with their specific options. Then the extract
 The following image gives a three dimensional illustration of the results provided by the example topology. The earth-attached positions of camera capture are given in yellow when orientations are provided by the red-green-blue frame attached to each camera record : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/topology/topology-example.png?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_3/topology/topology-example.png?raw=true" width="512"> 
 </p>
 
 On the previous image, an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera device was mounted on a car. Two whole turns around a building located at Geneva where performed during this record in 4 minutes and 57 seconds.
