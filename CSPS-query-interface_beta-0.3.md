@@ -26,11 +26,11 @@ The query on still range answers a boolean value that indicates if the device as
 
 ## Query example
 
-Considering a processed structure engaging a GPS reciever, the following code gives an example of query interface usage for earth-attached position : 
+Considering a processed structure of a device assembly engaging a GPS reciever, the following code gives an example of query interface usage for earth-attached position : 
 
 ```c
 /* Query structure creation */
-lp_Geopos_t Query = lp_query_position_create( 
+lp_Position_t Query = lp_query_position_create( 
 
     "/some/path/", 
     "ls20031", 
@@ -38,47 +38,35 @@ lp_Geopos_t Query = lp_query_position_create(
 
 );
 
-/* Perform a query on position */
-lp_query_position( & Query, lp_timestamp_compose( 1400684250lu, 0lu ) );
+/* Verify query structure creation */
+if ( lp_query_position_state( & Query ) == LP_TRUE ) {
 
-/* Check query results */
-if ( Query.qrStatus == LP_TRUE ) {
+    /* Perform a query on position */
+    lp_query_position( & Query, lp_timestamp_compose( 1400684250lu, 0lu ) );
 
-    /* Display queried position */
-    printf( "Position : %f, %f, %f\n", 
+    /* Check query results */
+    if ( Query.qrStatus == LP_TRUE ) {
 
-        Query.qrLatitude,
-        Query.qrLongitude,
-        Query.qrAltitude 
+        /* Display queried position */
+        printf( "Position : %f, %f, %f\n", 
 
-    );
+            Query.qrLatitude,
+            Query.qrLongitude,
+            Query.qrAltitude 
 
-} else {
+        );
 
-    /* The query on position failed */
-    printf( "The query failed\n" );
+    } else {
 
-}
+        /* The query on position failed */
+        printf( "The query failed\n" );
 
-/* Perform a second query on position */
-lp_query_position( & Query, lp_timestamp_compose( 1400684255lu, 0lu ) );
-
-/* Check query results using standard method */
-if ( lp_query_position_status( & Query ) == LP_TRUE ) {
-
-    /* Display queried position */
-    printf( "Position : %f, %f, %f\n", 
-
-        Query.qrLatitude,
-        Query.qrLongitude,
-        Query.qrAltitude 
-
-    );
+    }
 
 } else {
 
-    /* The query on position failed */
-    printf( "The second query failed\n" );
+    /* Creation of query structure failed */
+    printf( "The query structure creation failed\n" );
 
 }
 
