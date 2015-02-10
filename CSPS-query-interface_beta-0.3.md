@@ -76,6 +76,6 @@ if ( lp_query_position_state( & Query ) == LP_TRUE ) {
 
 On this example, a query on position is made considering positioning results provided by the _mod-SGNQF_ module and related to a GPS device tagged by _ls20031_. The first condition tests if query structure is correctly created. The second condition tests if the performed query as succeed. Finally, the query structure is released. If the query structure is not released, memory leaks have to be expected.
 
-Failures on structure creation are essentially due to bad path specification or bad switches on module name and device tag. If query structure creation failed, the implemented query function always return a query failure status.
+Failures on structure creation are essentially due to bad path specification or bad switches on module name and device tag. If query structure creation failed, the implemented query functions always return a query failure status.
 
 Failures on query are essentially due to index or timestamp that are out of the range defined by the stream components.
