@@ -129,4 +129,4 @@ The following image gives a three dimensional illustration of the results provid
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/topology/topology-example.png?raw=true" width="512"> 
 </p>
 
-On the previous image, an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera device was mounted on a car. Two whole turns around a building located at Geneva where performed during this record.
+On the previous image, an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera device was mounted on a car. Two whole turns around a building located at Geneva where performed during this record in 4 minutes and 57 seconds.
