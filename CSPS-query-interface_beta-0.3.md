@@ -6,7 +6,7 @@ Because of the library architecture, results of the processing of a topology is 
 
 Taking into account that client software have to perform a large number of query on a specific result stream, the query interface operates in three steps : the first step consists in result stream openning and loading returning a structure that is then used for queries as a second step. The last step consists simply in structure release to unallocate memory.
 
-Several types of query can be performed using the library query interface : query on synchronization timestamps, queries on geopositions and queries on orientation. Depending on query type, additionnal methods are available to easely access query results stored in the query structure.
+Several types of query can be performed using the library interface : query on synchronization timestamps, queries on geopositions and queries on orientation. Depending on query type, additionnal methods are available to easely access query results stored in the query structure.
 
 #### Query on synchronization
 
