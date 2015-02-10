@@ -11,7 +11,7 @@ Streams are vectors of unidimensional array of the same length that are called s
 Because CSPS library as to handle earth positioning, acceleration, velocity and other three dimensional quantities, the considered information are often three dimensional floating point vectors. The physical stream is a generic stream that contains three floating components and a synchronization component as illustrated on the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/streams/phy-stream.png?raw=true" width="192"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_3/streams/phy-stream.png?raw=true" width="192"> 
 </p>
 
 The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The synchronization component stores timestamp using unsigend 64-bits binary register.
@@ -21,7 +21,7 @@ The three _x_, _y_ and _z_ components of physical quantity carried by the stream
 Integer unitary streams are designed to carry single quantities that are time related. The component accompanying the synchronization component is able to store integer values such as timestamps, tags or information on measures :
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_2/streams/uni-stream.png?raw=true" width="192"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_3/streams/uni-stream.png?raw=true" width="192"> 
 </p>
 
 It follows that both component are unsigned 64-bits binary registers. The data component can stores more than one information on the 64-bits for a given timestamp of the synchronization component.
