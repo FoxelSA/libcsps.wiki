@@ -1,6 +1,6 @@
 ## Overview
 
-Because of the library architecture, results of the processing of a topology is necessarily stored in streams. The library provides then a way of accessing the data contained in the streams through a query interface. Moreover, the query interface allows to perform queries on values that are not necessarily on a time discretization node using cubic interpolation. It follows that any timestamp can be given to access data stored in a result stream.
+Because of the library architecture, results of the processing of a topology is necessarily stored in streams. The library provides a way of accessing the data contained in the streams through a query interface. Moreover, the query interface allows to perform queries on values that are not necessarily on a time discretization node using cubic interpolation. It follows that any timestamp can be given to access data stored in a result stream.
 
 ## Query interface
 
