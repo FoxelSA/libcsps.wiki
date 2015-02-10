@@ -22,7 +22,7 @@ The query on orientation gives the orientation of the device assembly according 
 
 #### Query on inertial still ranges
 
-The query on still range answers a boolean value that indicates if a camera pose, described by a synchronization timestamp, is contained in an automatically detected inertial still range.
+The query on still range answers a boolean value that indicates if the device assembly is contained in an automatically detected inertial still range based on a provided timestamp.
 
 ## Query example
 
