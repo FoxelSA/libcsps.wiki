@@ -32,13 +32,14 @@ The usual query consist in a three components and a nine components vectors that
 
 Because CSPS processing consists in data handling, it needs a directory structure in which streams content are dumped and where device-specific logs are fetch. The less indented directory of this simple structure is always ask by the library features, its content being standardized as follows : 
 
-    csps-main                     Structure main directory
-    |__ devices                   Device-specific logs directory
-        |___ eyesis4pi            Eyesis4Pi specific logs directory
-             :... fpga-log.bin    Eyesis4Pi logs-file
-    |__ streams                   CSPS streams directory
-        :... stream.bin           Stream files
-        : 
-        :... stream.bin           Stream files
+    csps-main/                    Structure main directory
+    └── devices/                  Device-specific logs directory
+        └── eyesis4pi/            Eyesis4Pi specific logs directory
+            └── fpga-log.bin      Eyesis4Pi logs-file
+    └── streams/                  CSPS streams directory
+        └── streams.bin           Stream component data files
+        :
+        :   
+        └── streams.bin           Stream component data files
 
 A non-standard directory structure or a bad path to the main directory is the first thing to check if a library feature fails naming being the second major source of error.
