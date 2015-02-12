@@ -5,6 +5,7 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.3 - Release 0.3 (master)**
 
 * [Home page for release 0.3 (v0.3)](Home_Beta 0.3)
+* [Library usage](Library usage)
 * [CSPS device assembly](CSPS device assembly_beta 0.3)
 * [CSPS architecture](CSPS architecture_beta 0.3)
 * [CSPS streams](CSPS streams_beta 0.3) 
