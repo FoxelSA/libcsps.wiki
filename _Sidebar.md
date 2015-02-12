@@ -39,6 +39,10 @@
 
  * [CSPS query interface](CSPS query interface)
 
+&nbsp; Section : Library usage
+
+ * [Library usage](Library usage)
+
 &nbsp; Development : logs
 
  * [Development logs](Development)
