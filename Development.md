@@ -26,7 +26,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
-* [Home page for release 0.2 (v0.2)](Home)
+* [Home page for release 0.2 (v0.2)](Home_v0.2)
 * [CSPS device assembly](CSPS device assembly)
 * [CSPS architecture](CSPS architecture)
 * [CSPS streams](CSPS streams) 
