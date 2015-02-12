@@ -86,3 +86,5 @@ To install or uninstall the binaries on the local computer, use the commands :
 
     # make install
     # make uninstall
+
+More compilation options and an overview of library basic usage in client codes is provided by the [library usage](Library usage) page.
