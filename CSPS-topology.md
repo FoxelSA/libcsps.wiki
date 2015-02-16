@@ -49,7 +49,7 @@ An example of a simple CSPS topology is provided here. It considers three device
     
     device imu
         model ADIS16375
-        tag adis16375
+        tag   adis16375
     end
     
     module cam-mod-DSIDE
