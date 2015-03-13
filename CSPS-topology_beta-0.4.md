@@ -53,6 +53,21 @@ The stream modules have to consider input streams in addition to input devices. 
 As extraction module call, the module name is given just after <i>module</i> keyword. Then a list of devices tags is given according to module expectations using the <i>device</i> keyword and in the order expected by the module. Only after device specification, input modules are specified using the <i>module</i> keyword also in the order expected by the module. Then specific keywords are used to specify module expected parameters. Here input and output frequency of signals are provided as parameters.
 </p>
 
+## Origin directives
+
+<p align="justify">
+Because topology of CSPS processing can become rapidely complicated, the access the to processed data results implies complicated switches on streams specification. To solve this problem, a simple <i>origin</i> directive is defined to easily detect and access streams that carry the wanted results. Those directive are defined for orientations, position, inertial still ranges and camera trigger streams. <i>Origin</i> directives are defined as follows : 
+</p>
+
+    origin orientation
+        adis16375
+        mod-IFETI
+    end
+
+<p align="justify">
+As a results, if queries are performed using the <i>origin</i> directive for orientation, the library automatically considers the output streams of the <i>mod-IFETI</i> module with device <i>adis16375</i>. It follows that only path to the standardized directory structure is necessary to access such orientation results.
+</p>
+
 ## Topology example
 
 <p align="justify">
