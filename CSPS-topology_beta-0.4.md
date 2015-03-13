@@ -65,7 +65,7 @@ Because topology of CSPS processing can become rapidely complicated, the access 
     end
 
 <p align="justify">
-As a results, if queries are performed using the <i>origin</i> directive for orientation, the library automatically considers the output streams of the <i>mod-IFETI</i> module with device <i>adis16375</i>. It follows that only path to the standardized directory structure is necessary to access such orientation results.
+As a results, if queries are performed using the <i>origin</i> directive for orientation, the library automatically considers the output streams of the <i>mod-IFETI</i> module with device <i>adis16375</i>. It follows that only path to the standardized directory structure is necessary to access such orientation results. Those directive can be written anywhere in the topology file.
 </p>
 
 ## Topology example
@@ -73,6 +73,26 @@ As a results, if queries are performed using the <i>origin</i> directive for ori
 <p align="justify">
 An example of a simple CSPS topology is provided here. It considers three devices that are a camera, a GPS reciever and an IMU sensor. The topology example file content is given by : 
 </p>
+
+    origin orientation
+        adis16375
+        mod-IFETI
+    end
+
+    origin position
+        ls20031
+        mod-SGNQF
+    end
+
+    origin trigger
+        eyesis4pi
+        mod-DSIDE
+    end
+
+    origin still
+        adis16375
+        mod-ISRAD
+    end
 
     device cam
         model EYESIS4PI
