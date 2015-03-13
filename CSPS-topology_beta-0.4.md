@@ -50,7 +50,7 @@ The stream modules have to consider input streams in addition to input devices. 
     end
 
 <p align="justify">
-As extraction module call, the module name is given just after <i>module</i> keyword. Then a list of device tag is given according to module expectations using the <i>device</i> keyword and in the order expected by the module. Only after device specification, input modules are specified using the <i>module</i> keyword in the order expected by the module. Then specific keywords are used to specify module expected parameters. Here input and output frequency of signals are provided as parameters.
+As extraction module call, the module name is given just after <i>module</i> keyword. Then a list of devices tags is given according to module expectations using the <i>device</i> keyword and in the order expected by the module. Only after device specification, input modules are specified using the <i>module</i> keyword also in the order expected by the module. Then specific keywords are used to specify module expected parameters. Here input and output frequency of signals are provided as parameters.
 </p>
 
 ## Topology example
@@ -75,26 +75,31 @@ An example of a simple CSPS topology is provided here. It considers three device
     end
     
     module cam-mod-DSIDE
+        level           1
         device          eyesis4pi
         block           1024
     end
     
     module gps-mod-DSIDE
+        level           1
         device          ls20031
         block           1024
     end
     
     module imu-mod-DSIDE
+        level           1
         device          adis16375
         block           1024
     end
     
     module gps-mod-SGNQF 
+        level           1
         device          ls20031
         module          mod-DSIDE
     end
     
     module imu-mod-SGSFR
+        level           1
         device          adis16375
         module          mod-DSIDE
         freq-in         2460
@@ -102,11 +107,13 @@ An example of a simple CSPS topology is provided here. It considers three device
     end
     
     module imu-mod-SGNDN 
+        level           1
         device          adis16375 
         module          mod-SGSFR
     end
     
     module imu-mod-ISRAD 
+        level           1
         device          adis16375 
         module          mod-SGSFR
         maximum         256
@@ -116,12 +123,14 @@ An example of a simple CSPS topology is provided here. It considers three device
     end
     
     module imu-mod-IOBMA
+        level           1
         device          adis16375 
         device          ls20031 
         module          mod-SGNQF
     end
     
     module imu-mod-IFICR
+        level           1
         device          adis16375 
         module          mod-IOBMA
         x-angle         +0.0
@@ -130,19 +139,21 @@ An example of a simple CSPS topology is provided here. It considers three device
     end
     
     module imu-mod-IFETI
+        level           1
         device          adis16375 
         module          mod-SGNDN 
         module          mod-IFICR
     end
     
     module imu-mod-AACEX
+        level           1
         device          adis16375
         module          mod-SGNDN
         module          mod-IFETI 
     end
 
 <p align="justify">
-The devices are initially declared with their specific options. Then the extraction modules are called for the camera, GPS reciever and IMU sensor. The stream modules are then called in order to generate the desired results.
+The devices are initially declared with their specific options. Then the extraction modules are called for the camera, GPS reciever and IMU sensor. The stream modules are then called in order to generate the desired results. On this example, all modules have a defined execution level of one.
 </p>
 
 ## Topology results
