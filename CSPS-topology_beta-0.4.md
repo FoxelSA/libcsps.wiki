@@ -167,5 +167,5 @@ The following image gives a three dimensional illustration of the results provid
 </p>
 
 <p align="justify">
-On the previous image, an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera device was mounted on a car. Two whole turns around a building located at Geneva where performed during this record in <i>4</i> minutes and <i>57</i> seconds.
+On the previous image, an <a href=http://www3.elphel.com/eyesis-4pi>Eyesis4Pi</a> camera device was mounted on a car. Two whole turns around a building located at Geneva where performed during this record in <i>4</i> minutes and <i>57</i> seconds.
 </p>
