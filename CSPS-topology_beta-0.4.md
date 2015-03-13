@@ -30,7 +30,11 @@ For module links edition, initial streams are created through extraction modules
     end
 
 <p align="justify">
-The <i>module</i> keyword indicates a module call. The called module name has to be given as next parameter. Then, the device tag of the considered device has to be given using <i>device</i> keyword. Then, module-specific parameters are set using their specific keyword, here <i>block</i> for buffer size parameter. Because this example shows extraction module call, input stream are implicitly known. 
+The <i>module</i> keyword indicates a module call. The called module name has to be given as next parameter. Then, the input devices tags have to be given using <i>device</i> keyword. Then, module-specific parameters are set using their specific keyword, here <i>block</i> for buffer size parameter. Because this example shows extraction module call, input stream are implicitly known.
+</p>
+
+<p align="justify">
+The <i>level</i> keyword is used to determine if the module has to be called according to topology execution mode. This allows to define multiple modules processing sequences within the same topology that can be executed at different times. If the <i>level</i> keyword is not specified, one is assumed as default value.
 </p>
 
 <p align="justify">
