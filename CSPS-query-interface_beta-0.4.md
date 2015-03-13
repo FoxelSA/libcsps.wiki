@@ -11,7 +11,7 @@ Taking into account that client software have to perform a large number of query
 </p>
 
 <p align="justify">
-Several types of query can be performed using the library dedicated interface such as queries on position and queries on orientation. Depending on query type, additionnal methods are available to access results stored in the query structure through different parameters.
+Several types of query can be performed using the library dedicated interface such as queries on positions and queries on orientations. Depending on query type, additionnal methods are available to access results stored in the query structure through different parameters.
 </p>
 
 #### Query on synchronization
