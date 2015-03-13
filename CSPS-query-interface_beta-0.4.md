@@ -23,19 +23,19 @@ The query on synchronization consists in getting the master timestamp and the sy
 #### Query on position
 
 <p align="justify">
-The query on position answers the position of the device assembly in ellipsoidal coordinates considering the WGS84 geoid based on a provided timestamp. Interpolation is used to compute the most accurate position according to the timestamp value.
+The query on position answers the positions of the device assembly in ellipsoidal coordinates considering the WGS84 geoid based on a provided timestamp. Interpolation is used to compute the most accurate position according to the timestamp value.
 </p>
 
 #### Query on orientation
 
 <p align="justify">
-The query on orientation gives the orientation of the device assembly according to earth using a provided timestamp. Interpolation is used to provides the best approximation according to provided timestamp.
+The query on orientation gives the orientations of the device assembly according to earth using a provided timestamp. Interpolation is used to provides the best approximation according to provided timestamp.
 </p>
 
 #### Query on inertial still ranges
 
 <p align="justify">
-The query on still range answers a boolean value that indicates if the device assembly is contained in an automatically detected inertial still range based on a provided timestamp.
+The query on inertial still ranges answers a boolean value that indicates if the device assembly is contained in an automatically detected inertial still range based on a provided timestamp.
 </p>
 
 ## Query example
