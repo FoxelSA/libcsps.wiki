@@ -15,7 +15,7 @@ As processing is performed, queries can be made on results carried by the stream
 ## Modules architecture
 
 <p align="justify">
-The <i>libcsps</i> modules have a common generic nomenclature. A module recieve streams as input and export its results into output streams. A module can recieve more than one stream as input that are related to different physical or virtual devices and can initiate more that one stream to carry its results.
+The <i>libcsps</i> modules have a common generic nomenclature. A module recieves streams as input and export its results into output streams. A module can recieve more than one stream as input that are related to different physical or virtual devices and can initiate more that one stream to carry its results.
 </p>
 
 <p align="justify">
