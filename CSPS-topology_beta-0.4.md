@@ -163,7 +163,7 @@ The following image gives a three dimensional illustration of the results provid
 </p>
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_3/topology/topology-example.png?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_4/topology/topology-example.png?raw=true" width="512"> 
 </p>
 
 <p align="justify">
