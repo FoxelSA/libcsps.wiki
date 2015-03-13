@@ -6,6 +6,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 0.4 - Release 0.4 (master)**
 
+* [Home page for release 0.4 (v0.4)](Home_beta 0.4)
 * [CSPS architecture](CSPS architecture_beta 0.4)
 * [CSPS topology](CSPS topology_beta 0.4)
 
