@@ -61,7 +61,7 @@ As data are processed throught a topology, the library provides tools for querie
 ## Development
 
 <p align="justify">
-The <i>libcsps</i> current release is 0.4 (v0.4). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The <i>libcsps</i> current release is 0.4 (v0.4). The master branch contains the current beta version. Read the <a href=https://github.com/FoxelSA/libcsps/wiki/Development>[development logs</a> for more information and documentation about the current state of the master branch.
 </p>
 
 ## Dependencies
