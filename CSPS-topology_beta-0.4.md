@@ -24,6 +24,7 @@ For module links edition, initial streams are created through extraction modules
 </p>
 
     module cam-mod-DSIDE 
+        level  1
         device eyesis4pi
         block  1024
     end
@@ -37,6 +38,7 @@ The stream modules have to consider input streams in addition to input devices. 
 </p>
 
     module imu-mod-SGSFR
+        level           2
         device          adis16375
         module          mod-DSIDE
         freq-in         2460
