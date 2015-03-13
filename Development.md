@@ -1,6 +1,8 @@
 ## Development
 
+<p align="justify">
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
+</p>
 
 **Beta 0.4 - Release 0.4 (master)**
 
