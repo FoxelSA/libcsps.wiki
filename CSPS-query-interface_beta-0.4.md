@@ -95,6 +95,19 @@ On this example, a query on position is made considering positioning results pro
 </p>
 
 <p align="justify">
+If the topology used to process the considered CSPS structure contains defined <i>origin</i> directive, the query structure creation can be replaced as follows : 
+</p>
+
+```c
+/* Query structure creation */
+lp_Position_t Query = lp_query_position_origin( "/some/path/" );
+```
+
+<p align="justify">
+The created query structure is identical if the <i>origin</i> directive is defined using the same device and module (<i>ls20031</i>, <i>mod-SGNQF</i>).
+</p>
+
+<p align="justify">
 Failures on structure creation are essentially due to bad path specification or bad switches on module name and device tag. If query structure creation failed, the implemented query functions always return a query failure status.
 </p>
 
