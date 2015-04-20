@@ -22,7 +22,7 @@ The library is developed under simplicity constraint. The following page gives t
 As modules are the nodes of the CSPS topology, the streams are the links between them. Both form the CSPS processing topology. The following page gives a presentation of streams considered in the CSPS : 
 </p>
 
-* [CSPS streams](CSPS streams) 
+* [CSPS streams](CSPS streams_beta 0.4) 
 
 <p align="justify">
 Two types of module are defined. The first type are extraction modules. They have the responsibility to extract the data from the different devices in their device-related format and to initiate streams that carry the raw extracted data. The following pages give a presentation of each implemented extraction modules :
