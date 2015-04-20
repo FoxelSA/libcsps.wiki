@@ -8,6 +8,7 @@ This page gives access to development history. It gives the added features docum
 
 * [Home page for release 0.4 (v0.4)](Home_beta 0.4)
 * [CSPS architecture](CSPS architecture_beta 0.4)
+* [CSPS streams](CSPS streams_beta 0.4) 
 * [CSPS topology](CSPS topology_beta 0.4)
 * [CSPS query interface](CSPS query interface_beta 0.4)
 * [Module : gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.4)
