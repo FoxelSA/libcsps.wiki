@@ -21,9 +21,10 @@ The stream input interface is :
 and the stream output interface is : 
 
     stream( Physical        | GPS ) Geopositions
+    stream( Float unitary   | GPS ) Geoid height above WGS84 ellipsoid
     stream( Integer unitary | GPS ) Signal quality
 
-The two output streams are attached.
+The three output streams are attached.
 
 ## Module operation
 
