@@ -30,7 +30,7 @@ Two types of module are defined. The first type are extraction modules. They hav
 
 * [Module : cam-mod-DSIDE](Module cam-mod-DSIDE)
 * [Module : imu-mod-DSIDE](Module imu-mod-DSIDE)
-* [Module : gps-mod-DSIDE](Module gps-mod-DSIDE)
+* [Module : gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.4)
 
 <p align="justify">
 The second type are stream modules. Their role is to consider streams as input to perform a specific and well idenfied task and to provide the results as output stream. Those stream modules are the core of the processing realized by the CSPS library. The following pages give a presentation of the stream modules : 
