@@ -4,17 +4,21 @@ The concept of streams is a the central point of CSPS library realizing the link
 
 ## CSPS streams
 
-Streams are vectors of unidimensional array of the same length that are called stream components and that stores physical quantities or information related to time. Each stream have to carry a component that stores the timestamp related to the quantities stored in the other components.
+Streams are vectors of unidimensional arrays of the same length that are called stream components and that stores physical quantities or information related to time. Each stream have to carry a component that stores the timestamps related to the quantities stored in the other components.
 
 ### Physical stream
 
-Because CSPS library as to handle earth positioning, acceleration, velocity and other three dimensional quantities, the considered information are often three dimensional floating point vectors. The physical stream is a generic stream that contains three floating components and a synchronization component as illustrated on the following image : 
+Because CSPS library as to handle earth positioning, acceleration, velocity and other three dimensional quantities, the considered information are often three dimensional floating point vectors. The physical stream is a generic stream that contains three floating point components and a synchronization component as illustrated on the following image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_4/streams/phy-stream.png?raw=true" width="192"> 
 </p>
 
 The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The synchronization component stores timestamp using unsigend 64-bits binary register.
+
+### Float unitary stream
+
+
 
 ### Integer unitary stream
 
