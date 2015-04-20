@@ -14,13 +14,17 @@ Because CSPS library as to handle earth positioning, acceleration, velocity and 
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_4/streams/phy-stream.png?raw=true" width="192"> 
 </p>
 
-The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The synchronization component stores timestamp using unsigend 64-bits binary register.
+The three _x_, _y_ and _z_ components of physical quantity carried by the stream are double precision floating point values. The synchronization component stores timestamps using unsigend 64-bits binary register.
 
 ### Float unitary stream
+
+Float unitary streams are used to carry single quantities that are related to time. The component accompanying the synchronization one is able to store floating point value such as geoid heights, temperatures, or other physical measures : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_4/streams/unf-stream.png?raw=true" width="192"> 
 </p>
+
+As physical stream, the floating point component are double precision floating point values while synchronization component stores timestamps in unsigned 64-bits binary register.
 
 ### Integer unitary stream
 
