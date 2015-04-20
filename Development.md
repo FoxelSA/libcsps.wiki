@@ -12,6 +12,7 @@ This page gives access to development history. It gives the added features docum
 * [CSPS topology](CSPS topology_beta 0.4)
 * [CSPS query interface](CSPS query interface_beta 0.4)
 * [Module : gps-mod-DSIDE](Module gps-mod-DSIDE_beta 0.4)
+* [Module : gps-mod-SGNQF](Module gps-mod-SGNQF_beta 0.4)
 
 **Beta 0.3 - Release 0.3 (v0.3)**
 
