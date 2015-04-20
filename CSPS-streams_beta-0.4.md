@@ -18,7 +18,9 @@ The three _x_, _y_ and _z_ components of physical quantity carried by the stream
 
 ### Float unitary stream
 
-
+<p align="center">
+<img src="https://github.com/FoxelSA/libcsps/blob/master/doc/image/release-v0_4/streams/unf-stream.png?raw=true" width="192"> 
+</p>
 
 ### Integer unitary stream
 
